@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Verified Research Archive"
+message: "If you use proofs, datasets, or verifiers from this archive, please cite the specific experiment's Zenodo DOI and this repository."
+type: software
+authors:
+  - family-names: Hamilton
+    given-names: Christopher
+    name-suffix: "O.D."
+    email: christopherhamiltonresearch@gmail.com
+    affiliation: Independent Researcher
+repository-code: "https://github.com/hamiltoneyeinc/verified-research"
+url: "https://hamiltoneyeinc.github.io/"
+license: MIT
+abstract: >-
+  Machine-checked mathematical proofs, verified combinatorial and algorithmic
+  constructions, standalone deterministic verifiers, and compiled technical
+  manuscripts published with per-experiment version tags and archival Zenodo DOIs.
