@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Machine-Checked One-Vertex Non-Extendability of Cremer's 134-Vertex R(6,8) Graph"
+message: "Mixed-license release: encoders and verifiers are MIT; proof certificates, Cremer input graph, controls, and technical note are CC-BY-4.0. Please cite this release and its Zenodo DOI."
+type: software
+version: "1.0.0"
+date-released: "2026-11-28"
+authors:
+  - family-names: Hamilton
+    given-names: Christopher
+    name-suffix: "O.D."
+    email: christopherhamiltonresearch@gmail.com
+    affiliation: Independent Researcher
+repository-code: "https://github.com/hamiltoneyeinc/verified-research"
+url: "https://hamiltoneyeinc.github.io/"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Ramsey numbers
+  - R(6,8)
+  - SAT solving
+  - LRAT
+  - cake_lpr
+  - formal verification

@@ -6,56 +6,22 @@
 
 This repository collects standalone, machine-checked research artifacts — formal proofs, combinatorial and quantum-circuit certificates, deterministic clean-room verifiers, and compiled PDF manuscripts. Every experiment published here is independently verified before release and archived with its own immutable git tag and permanent Zenodo DOI.
 
-## Repository Layout
-
-Each published experiment lives in its own self-contained directory under `experiments/<slug>/`:
-
-```text
-experiments/
-  <slug>/
-    README.md          # Summary, exact claims, BibTeX, Zenodo DOI, and replay commands
-    CITATION.cff       # Per-experiment citation metadata
-    SHA256SUMS         # Strict SHA-256 checksums for all experiment deliverables
-    paper/
-      main.pdf         # Compiled manuscript
-      main.tex         # LaTeX source
-    proofs/            # Formal proofs, certificates, or witnesses
-    verify_all.sh      # One-command deterministic verification script (or verify_all.py)
-```
-
-- **Tagging convention:** Each release is tagged `<slug>-v<major>.<minor>.<patch>` (for example, `<slug>-v1.0.0`). Existing tags cited by a Zenodo DOI are never moved.
-- **Archival DOIs:** Every experiment is deposited separately on Zenodo so it receives its own permanent DataCite DOI and citable ZIP archive.
-
-## Verification Standard
-
-No unverified, partial, or speculative claims are published here. Every experiment directory includes:
-
-1. Exact machine-checked certificates or formal proof files checked by independent verifiers (e.g., Lean 4 kernel, `cake_lpr` / LRAT proof checkers, or clean-room deterministic verifiers).
-2. Adversarial / negative controls where applicable.
-3. Strict file integrity manifests verified via:
-
-```bash
-sha256sum -c --strict SHA256SUMS
-```
-
-## Published Experiments
-
-*New verified experiments will be indexed below alongside their release tags, Zenodo DOIs, and technical write-ups on https://hamiltoneyeinc.github.io/.*
+## Published Experiments in This Archive
 
 | Experiment | Tag | Zenodo DOI | Verification Surface |
 |---|---|---|---|
-| *(Initial archive scaffold — ready for first deposit)* | — | — | — |
+| [`experiments/ramsey-n134-ext-unsat/`](experiments/ramsey-n134-ext-unsat/) | `ramsey-n134-ext-unsat-v1.0.0` | *(mint on release)* | `cake_lpr` `s VERIFIED UNSAT` (`59.30 MB` LRAT `65d61425...`) + wrong-CNF & corruption rejection + `kissat 4.0.4` cross-solve/polarity check + dual encoders |
 
 ## Related Standalone Repositories
 
-Earlier standalone releases remain available in their original repositories:
-
-- [`triangular-grid-packing-certs`](https://github.com/hamiltoneyeinc/triangular-grid-packing-certs)
-- [`qarena-circuit-certs`](https://github.com/hamiltoneyeinc/qarena-circuit-certs)
-- [`dna-freebarcodes-certs`](https://github.com/hamiltoneyeinc/dna-freebarcodes-certs)
-- [`lattice-packing-bounds-r4`](https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4)
-- [`packing-c1-addendum`](https://github.com/hamiltoneyeinc/packing-c1-addendum)
-- [`zk-r1cs-auditor`](https://github.com/hamiltoneyeinc/zk-r1cs-auditor)
+| Repository | Scope | Key Verified Artifact |
+|---|---|---|
+| [`triangular-grid-packing-certs`](https://github.com/hamiltoneyeinc/triangular-grid-packing-certs) | Infinite triangular-grid packing coloring | `[15, 21]` for `(2,3)`-packing, `[13, 18]` for `2`-quasi-packing (`212` `cake_lpr` proofs, DOI `10.5281/zenodo.24570796`) |
+| [`packing-c1-addendum`](https://github.com/hamiltoneyeinc/packing-c1-addendum) | Symmetry-free `B5(k=9)` proof + wrong-origin controls | `72/72` `cake_lpr` leaves + cover (DOI `10.5281/zenodo.24598982`) |
+| [`lattice-packing-bounds-r4`](https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4) | Hexagonal & triangular `(d,n)`-packing bounds | `11` certified lower bounds in `0.06 s` `cake_lpr` (DOI `10.5281/zenodo.24598975`) |
+| [`qarena-circuit-certs`](https://github.com/hamiltoneyeinc/qarena-circuit-certs) | Fault-tolerant arithmetic & coherent AES-128/192/256 | `18/18` dual-verified circuits (DOI `10.5281/zenodo.24598971`) |
+| [`dna-freebarcodes-certs`](https://github.com/hamiltoneyeinc/dna-freebarcodes-certs) | Lab-constrained FREE-divergence DNA barcodes | `10/10` strict gains over *PNAS* 2018 (DOI `10.5281/zenodo.24598974`) |
+| [`zk-r1cs-auditor`](https://github.com/hamiltoneyeinc/zk-r1cs-auditor) | BN254 R1CS output-uniqueness SMT auditor (`Z0` suite) | `3/3` synthetic catches, `0` FP (DOI `10.5281/zenodo.24598985`) |
 
 ## Licensing
 

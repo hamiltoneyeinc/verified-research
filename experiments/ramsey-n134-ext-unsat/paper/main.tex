@@ -1,0 +1,83 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\hypersetup{
+  pdftitle={A Machine-Checked One-Vertex Non-Extendability Certificate for Cremer's 134-Vertex R(6,8) Graph},
+  pdfauthor={Christopher Hamilton}
+}
+\usepackage{microtype}
+\emergencystretch=2em
+\sloppy
+
+\newtheorem{theorem}{Theorem}
+
+\title{A Machine-Checked One-Vertex Non-Extendability Certificate for Cremer's 134-Vertex $R(6,8)$ Graph}
+\author{Christopher Hamilton, O.D.\\
+\small Independent Researcher\\
+\small \texttt{christopherhamiltonresearch@gmail.com}}
+\date{November 28, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Cremer (\texttt{arXiv:2610.12122}, 2026) established the Ramsey lower bound $R(6,8) \ge 135$ via an explicit 134-vertex red/blue edge coloring (\texttt{n134-gpt-6.1-sol.txt}, 3,913 red edges). A natural first attempt to prove $R(6,8) \ge 136$ is to append a 135th vertex to Cremer's graph while keeping all $\binom{134}{2}$ existing edges fixed. We encode exact one-vertex extendability as a 134-variable, 312,826-clause Boolean satisfiability formula (57,919 red-$K_5$ clauses and 254,907 blue-$K_7$ clauses), cross-check canonical clause-multiset equality on both the 133-vertex positive control (291,611 clauses) and the 134-vertex target using independent C++ and Python encoders, generate a 59.30\,MB canonical LRAT refutation with \texttt{CaDiCaL 3.1.0} formally verified as \texttt{s VERIFIED UNSAT} by HOL4/CakeML \texttt{cake\_lpr} (which rejects both the satisfiable 133-vertex control CNF and a 1-byte corrupted proof), and independently cross-solve both formulas with \texttt{kissat 4.0.4} (\texttt{UNSAT} on $n=134$; \texttt{SAT} on $n=133$, decoding the SAT model back into a 134-vertex witness verified valid under both \texttt{ramsey\_v1} and blind \texttt{ramsey\_v2} for end-to-end polarity confirmation). Thus, Cremer's fixed 134-vertex coloring admits no one-vertex extension avoiding red $K_6$ and blue $K_8$. This is strictly a fixed-edge non-extendability result, not an upper bound on $R(6,8)$.
+\end{abstract}
+
+\noindent\textbf{Distribution license.} Code and verifiers: MIT License. Proof certificate and note: CC-BY-4.0. Cremer's input graph \texttt{n134-gpt-6.1-sol.txt} is redistributed under its upstream CC-BY-4.0 license \cite{cremer2026}.
+
+\section{Exact One-Vertex Extension Encoding}
+Let $G = (V, E_R)$ be a 2-coloring of $K_n$ with vertex set $V = \{0,\dots,n-1\}$, red edge set $E_R$, and blue edge set $E_B = \binom{V}{2} \setminus E_R$, having neither a red $K_s$ nor a blue $K_t$. Appending a new vertex $v^\star$ with fixed $G$ is represented by Boolean variables $x_0, \dots, x_{n-1}$, where $x_i = \mathrm{true}$ denotes a red edge $\{v^\star, i\}$ and $x_i = \mathrm{false}$ denotes a blue edge $\{v^\star, i\}$. The extended graph $G + \{v^\star\}$ is $(K_s, K_t)$-free if and only if every $(s-1)$-clique in $E_R$ has at least one blue edge to $v^\star$ and every $(t-1)$-clique in $E_B$ has at least one red edge to $v^\star$:
+\begin{equation}
+  \Phi(G; s, t) =
+  \left(\bigwedge_{\substack{C \subseteq V,\ |C|=s-1 \\ C \text{ red clique in } G}} \bigvee_{i \in C} \neg x_i\right)
+  \;\wedge\;
+  \left(\bigwedge_{\substack{C \subseteq V,\ |C|=t-1 \\ C \text{ blue clique in } G}} \bigvee_{i \in C} x_i\right).
+\end{equation}
+
+\section{Theorem, Controls, and Machine-Checked Verification}
+\begin{theorem}
+Let $G_{134}$ denote Cremer's 134-vertex $(K_6, K_8)$-free graph \texttt{R6\_8/n134-gpt-6.1-sol.txt} \cite{cremer2026} (3,913 red edges; SHA-256 \texttt{8ef378ad4d66478c33939e438d3a6457}\allowbreak\texttt{2ec2cf7d1647ae29d3568817fedfc982}). There is no 2-coloring of the 134 edges incident to a 135th vertex $v^\star$ such that $G_{134} + \{v^\star\}$ (with all edges of $G_{134}$ fixed) contains neither a red $K_6$ nor a blue $K_8$.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\caption{Exact CNF statistics, positive/negative controls, and \texttt{cake\_lpr} proof verification.}
+\label{tab:ramsey}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Instance / Control & Vars & Red $K_5$ Cl. & Blue $K_7$ Cl. & Total Cl. & Verified Outcome \\
+\midrule
+Positive control ($G_{134} \setminus \{133\} \to 134$) & 133 & 57,509 & 234,102 & 291,611 & \texttt{SAT} (\texttt{CaDiCaL} + \texttt{kissat}); decoded $V_1 = V_2$ valid \\
+Negative control ($G_{134}$ + planted $K_6$) & --- & --- & --- & --- & Rejected by $V_1$ and blind $V_2$ \\
+\textbf{Live theorem ($G_{134} \to 135$)} & \textbf{134} & \textbf{57,919} & \textbf{254,907} & \textbf{312,826} & \textbf{\texttt{cake\_lpr}: \texttt{s VERIFIED UNSAT}; \texttt{kissat} \texttt{UNSAT}} \\
+Wrong-CNF \& corrupted-LRAT controls & 133/134 & --- & --- & --- & Both rejected by \texttt{cake\_lpr} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\paragraph{Verification chain.}
+\begin{enumerate}
+  \item \textbf{Graph validity:} Both independent clique verifiers (\texttt{ramsey\_v1.py} and blind \texttt{ramsey\_v2.py}) confirm $G_{134}$ has 0 red $K_6$ and 0 blue $K_8$, accept the recovered 134-vertex control witness, and reject a planted-$K_6$ tamper control.
+  \item \textbf{Encoder independence:} Both \texttt{encode\_n134\_ext.cpp} and an independent Python bitmask clique enumerator generate identical canonical clause multisets on both $n=133$ (291,611 clauses, CNF SHA-256 \texttt{5b27b00983d68f671e49803fd4919fcb}\allowbreak\texttt{538bace6ecb522a909fac8b879ea201e}) and $n=134$ (57,919 red-$K_5$ + 254,907 blue-$K_7$ = 312,826 clauses, CNF SHA-256 \texttt{3bfc4b7ceacf06a58b3a86789abf7bc0}\allowbreak\texttt{fc019524f43a286de8d6c3febb9c4fe7}).
+  \item \textbf{Formally verified proof checking and independent cross-solve:} \texttt{CaDiCaL 3.1.0} (\texttt{--lrat --binary=false}) emits a 59,300,872-byte canonical LRAT certificate (SHA-256 \texttt{65d614252a72401518a60f5210c4780b}\allowbreak\texttt{45d04bf6e94fc50c10335cfd4b961636}), which HOL4/CakeML \texttt{cake\_lpr} \cite{tan2023} verifies as \texttt{s VERIFIED UNSAT} while rejecting both the satisfiable $n=133$ control CNF and a 1-byte corrupted proof. Independently, \texttt{kissat 4.0.4} returns \texttt{UNSAT} (\texttt{rc=20}) on $n=134$ and \texttt{SAT} (\texttt{rc=10}) on $n=133$; decoding \texttt{kissat}'s SAT model and appending vertex 134 yields a valid 134-vertex $(K_6, K_8)$-free graph confirmed by both $V_1$ and blind $V_2$ (end-to-end clause-polarity check).
+\end{enumerate}
+
+\noindent\textbf{Trusted computing base.} \texttt{cake\_lpr} formally proves that the DIMACS CNF formula is unsatisfiable; the correspondence between that CNF and the graph-theoretic non-extendability statement rests on the two independently implemented encoders (\texttt{encode\_n134\_ext.cpp} and \texttt{encode\_n134\_ext\_ref.py}) plus the positive SAT and negative planted-$K_6$ controls.
+
+\noindent\textbf{Implication for search.} Any effort to improve $R(6,8) \ge 135$ \cite{radziszowski2026} using Cremer's witness must modify internal edges of $G_{134}$ (multi-edge surgery) or search an independent 135-vertex construction.
+
+\section*{Acknowledgments}
+We thank Fritz Cremer for releasing \texttt{ramsey-lower-bounds} under CC-BY-4.0. Cloud-hosted AI systems (Gemini 4 Neon, OpenAI Codex/GPT-6.2, and Claude Opus 5.5) assisted with encoding, clean-room verification, and drafting; the author takes full responsibility for all claims.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

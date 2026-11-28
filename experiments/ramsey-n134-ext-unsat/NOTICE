@@ -1,0 +1,21 @@
+Third-party attribution for files redistributed under CC-BY-4.0
+================================================================
+
+This experiment redistributes the following file unmodified from
+Fritz Cremer's public repository `fritzcremer/ramsey-lower-bounds`:
+
+    controls/n134-gpt-6.1-sol.txt  (from R6_8/n134-gpt-6.1-sol.txt)
+    SHA-256: 8ef378ad4d66478c33939e438d3a64572ec2cf7d1647ae29d3568817fedfc982
+
+Upstream source:
+    Fritz Cremer, "Lower bounds for Ramsey numbers: R(6,8) >= 135 and R(8,10) >= 345"
+    arXiv:2610.12122 (2026)
+    https://github.com/fritzcremer/ramsey-lower-bounds
+
+License:
+    Creative Commons Attribution 4.0 International (CC BY 4.0)
+    https://creativecommons.org/licenses/by/4.0/
+
+The file above is redistributed unmodified with attribution and license link.
+All encoders, verifiers, controls, and proof artifacts outside that file are
+original work under MIT (code) and CC-BY-4.0 (proofs and documentation).

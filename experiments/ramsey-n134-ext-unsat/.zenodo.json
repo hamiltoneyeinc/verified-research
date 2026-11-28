@@ -1,0 +1,39 @@
+{
+  "title": "Machine-Checked One-Vertex Non-Extendability Certificate for Cremer's 134-Vertex R(6,8) Graph",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "HOL4/CakeML cake_lpr-verified (s VERIFIED UNSAT) canonical LRAT refutation (59.30 MB raw / 15.6 MB zipped, SHA-256 65d61425...) plus independent kissat 4.0.4 cross-solve and end-to-end clause-polarity check proving that Fritz Cremer's fixed 134-vertex R(6,8) graph (arXiv:2610.12122, CC-BY-4.0) admits no one-vertex extension preserving its existing edges without creating a red K6 or blue K8. Includes independent C++ and Python CNF encoders (291,611-clause n133 control + 312,826-clause n134 theorem), dual Ramsey clique verifiers (V1 and blind V2), positive SAT and negative planted-K6/wrong-CNF/corrupted-LRAT controls, and technical note PDF. Code/verifiers: MIT License; proof, controls, and note: CC-BY-4.0. Archive index: https://github.com/hamiltoneyeinc/verified-research",
+  "creators": [
+    {
+      "name": "Hamilton, Christopher",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "license": "other-open",
+  "notes": "Mixed-license archive: encoders and verifiers under MIT (LICENSE); proof certificates, proof metadata, transcripts, Cremer input graph, controls, and technical note under CC-BY-4.0 (LICENSE-DATA, NOTICE).",
+  "keywords": [
+    "Ramsey numbers",
+    "R(6,8)",
+    "SAT solving",
+    "LRAT",
+    "cake_lpr",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/fritzcremer/ramsey-lower-bounds",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2610.12122",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

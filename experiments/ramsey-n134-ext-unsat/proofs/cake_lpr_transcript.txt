@@ -1,0 +1,41 @@
+# Machine-Checked Proof Verification Transcript (`2026-11-28`)
+# Input graph: controls/n134-gpt-6.1-sol.txt (Cremer, arXiv:2610.12122, CC-BY-4.0)
+#   SHA-256: 8ef378ad4d66478c33939e438d3a64572ec2cf7d1647ae29d3568817fedfc982
+#   Vertices: 134, Red edges: 3,913
+#
+# Encoded DIMACS CNFs (C++ encoder == independent Python bitmask clique enumerator):
+#   n133_control.cnf: 133 vars, 291,611 clauses (57,509 red-K5 + 234,102 blue-K7)
+#     SHA-256: 5b27b00983d68f671e49803fd4919fcb538bace6ecb522a909fac8b879ea201e
+#     Canonical multiset SHA-256 prefix: 91a600fb755c59ee
+#   n134_ext.cnf: 134 vars, 312,826 clauses (57,919 red-K5 + 254,907 blue-K7)
+#     Bytes: 7,631,608
+#     SHA-256: 3bfc4b7ceacf06a58b3a86789abf7bc0fc019524f43a286de8d6c3febb9c4fe7
+#     Canonical multiset SHA-256 prefix: d0d351caf97c7015
+#
+# Primary SAT Solver: CaDiCaL 3.1.0 (`cadical --lrat --binary=false n134_ext.cnf n134_ext.lrat`)
+#   Exit code: 20 (UNSAT)
+#   Canonical LRAT proof: n134_ext.lrat (59,300,872 bytes)
+#   SHA-256: 65d614252a72401518a60f5210c4780b45d04bf6e94fc50c10335cfd4b961636
+#
+# Formally Verified Proof Checker: HOL4/CakeML cake_lpr
+#   Positive check (`cake_lpr n134_ext.cnf n134_ext.lrat`):
+#     Exit code: 0
+#     Output: s VERIFIED UNSAT
+#   Negative check A (`cake_lpr n133_control.cnf n134_ext.lrat`):
+#     Rejected (Checking failed)
+#   Negative check B (`cake_lpr n134_ext.cnf <1-byte corrupted lrat>`):
+#     Rejected (nonzero exit / Checking failed)
+#
+# Independent Second Solver Cross-Solve: Kissat 4.0.4
+#   n134_ext.cnf: rc=20 (s UNSATISFIABLE)
+#   n133_control.cnf: rc=10 (s SATISFIABLE)
+#   End-to-end clause-polarity check: decoded Kissat n133 SAT model appended to Cremer[:133]
+#   yields a 134-vertex R(6,8) witness verified valid=True by both ramsey_v1.py and blind ramsey_v2.py.
+#
+# Companion binary LRAT check (separate CaDiCaL run):
+#   n134_ext.blrat (26,452,776 bytes, SHA-256 07d60bc33af918d3f03692c46a11ea03086b0da43cec857fcc64892a3c624e6c)
+#   cake_lpr: s VERIFIED UNSAT in 1.55 s
+#
+# Companion DRAT check (separate CaDiCaL run):
+#   n134_ext.drat SHA-256: 09653e4bb3a435e146d9ba65aac4810c6c47a4367f0039ff1f6bcabbae8934cb
+#   drat-trim exit code: 0 (s VERIFIED)
