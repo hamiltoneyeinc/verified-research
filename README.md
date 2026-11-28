@@ -10,7 +10,7 @@ This repository collects standalone, machine-checked research artifacts — form
 
 | Experiment | Tag | Zenodo DOI | Verification Surface |
 |---|---|---|---|
-| [`experiments/ramsey-n134-ext-unsat/`](experiments/ramsey-n134-ext-unsat/) | `ramsey-n134-ext-unsat-v1.0.0` | *(mint on release)* | `cake_lpr` `s VERIFIED UNSAT` (`59.30 MB` LRAT `65d61425...`) + wrong-CNF & corruption rejection + `kissat 4.0.4` cross-solve/polarity check + dual encoders |
+| [`experiments/ramsey-n134-ext-unsat/`](experiments/ramsey-n134-ext-unsat/) | `ramsey-n134-ext-unsat-v1.0.0` | [`10.5281/zenodo.24636966`](https://doi.org/10.5281/zenodo.24636966) | `cake_lpr` `s VERIFIED UNSAT` (`59.30 MB` LRAT `65d61425...`) + wrong-CNF & corruption rejection + `kissat 4.0.4` cross-solve/polarity check + dual encoders |
 
 ## Related Standalone Repositories
 
