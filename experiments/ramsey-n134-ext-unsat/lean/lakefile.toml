@@ -1,0 +1,6 @@
+name = "ramsey_n134_certs"
+version = "1.1.0"
+defaultTargets = ["RamseyN134Certs"]
+
+[[lean_lib]]
+name = "RamseyN134Certs"

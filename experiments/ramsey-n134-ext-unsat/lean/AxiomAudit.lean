@@ -1,0 +1,13 @@
+import RamseyN134Certs
+
+#print axioms RamseyN134Certs.noUnorderedClique_of_noOrderedClique
+#print axioms RamseyN134Certs.no_oneVertexExt_of_cnf_unsat
+#print axioms RamseyN134Certs.checkCert_sound
+#print axioms RamseyN134Certs.checkBranchChunk_sound
+#print axioms RamseyN134Certs.Cremer.cremer_masks_valid
+#print axioms RamseyN134Certs.Cremer.cremer_blue_complement
+#print axioms RamseyN134Certs.Cremer.cremer_red_edges_eq_3913
+#print axioms RamseyN134Certs.cremer_no_red_k6
+#print axioms RamseyN134Certs.cremer_no_blue_k8
+#print axioms RamseyN134Certs.ramsey_6_8_gt_134
+#print axioms RamseyN134Certs.cremer_no_oneVertexExt_of_cnf_unsat

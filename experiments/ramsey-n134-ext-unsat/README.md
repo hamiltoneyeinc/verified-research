@@ -21,6 +21,21 @@ A `cake_lpr`-verified (`s VERIFIED UNSAT`) LRAT certificate plus independent `ki
 
 *(The canonical `59.30 MB` LRAT proof `n134_ext.lrat` — `15.6 MB` compressed — is archived in the companion Zenodo deposit and SHA-256 locked in `proofs/n134_ext.lrat.sha256`.)*
 
+## Lean 4 Kernel Verification (`v1.1.0`, Zero Mathlib)
+
+The standalone pure Lean 4 (`v4.33.1`, `Init` + `Std` only — zero Mathlib, zero `sorry`, zero `native_decide`, standard axioms only) package in [`lean/`](lean/) formally proves:
+- `cremer_masks_valid`, `cremer_blue_complement`, and `cremer_red_edges_eq_3913`: exact symmetry, complementation, and red-edge count (`3,913`) of Cremer's 134-vertex graph;
+- `cremer_no_red_k6`, `cremer_no_blue_k8`, and **`ramsey_6_8_gt_134`**: Cremer's 134-vertex graph contains no red $K_6$ and no blue $K_8$, formally certifying **$R(6, 8) \ge 135$** directly in Lean 4's kernel via verified independent-set color-cover certificates (`CliqueCert.checkBranchChunk_sound` across 5 red and 18 blue cover modules, building in ~13 seconds);
+- **`cremer_no_oneVertexExt_of_cnf_unsat`** (`no_oneVertexExt_of_cnf_unsat`): formal soundness linking UNSAT of the `(K_5, K_7)` 1-vertex extension CNF (`n134_ext.cnf`, certified by `cake_lpr` on `n134_ext.lrat`) to non-existence of any valid 1-vertex `(6, 8)`-Ramsey extension of Cremer's graph.
+
+```bash
+cd lean
+lake build
+lake env lean AxiomAudit.lean
+```
+
+Full axiom output across all 11 audited theorems is recorded in [`lean/AXIOM_AUDIT.txt`](lean/AXIOM_AUDIT.txt).
+
 ## One-Command Verification
 
 ```bash
@@ -43,7 +58,7 @@ python3 verify_all.py --graph-only
   author  = {Hamilton, Christopher},
   title   = {Machine-Checked One-Vertex Non-Extendability Certificate for Cremer's 134-Vertex R(6,8) Graph},
   year    = {2026},
-  version = {1.0.0},
-  url     = {https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.0.0}
+  version = {1.1.0},
+  url     = {https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.1.0}
 }
 ```

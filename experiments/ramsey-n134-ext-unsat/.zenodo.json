@@ -1,8 +1,9 @@
 {
   "title": "Machine-Checked One-Vertex Non-Extendability Certificate for Cremer's 134-Vertex R(6,8) Graph",
   "upload_type": "software",
-  "version": "1.0.0",
-  "description": "HOL4/CakeML cake_lpr-verified (s VERIFIED UNSAT) canonical LRAT refutation (59.30 MB raw / 15.6 MB zipped, SHA-256 65d61425...) plus independent kissat 4.0.4 cross-solve and end-to-end clause-polarity check proving that Fritz Cremer's fixed 134-vertex R(6,8) graph (arXiv:2610.12122, CC-BY-4.0) admits no one-vertex extension preserving its existing edges without creating a red K6 or blue K8. Includes independent C++ and Python CNF encoders (291,611-clause n133 control + 312,826-clause n134 theorem), dual Ramsey clique verifiers (V1 and blind V2), positive SAT and negative planted-K6/wrong-CNF/corrupted-LRAT controls, and technical note PDF. Code/verifiers: MIT License; proof, controls, and note: CC-BY-4.0. Archive index: https://github.com/hamiltoneyeinc/verified-research",
+  "version": "1.1.0",
+  "publication_date": "2026-11-30",
+  "description": "Standalone Lean 4 (v4.33.1, zero Mathlib, zero sorry, zero native_decide, standard axioms only; 11 audited theorems) kernel proof of R(6,8) >= 135 on Fritz Cremer's 134-vertex graph (ramsey_6_8_gt_134 via verified independent-set color-cover certificates, cremer_red_edges_eq_3913) plus formal 1-vertex extension CNF soundness (cremer_no_oneVertexExt_of_cnf_unsat), paired with HOL4/CakeML cake_lpr-verified (s VERIFIED UNSAT) canonical LRAT refutation (59.30 MB raw / 15.6 MB zipped, SHA-256 65d61425...) and independent kissat 4.0.4 cross-solve proving Cremer's fixed 134-vertex R(6,8) graph (arXiv:2610.12122, CC-BY-4.0) admits no one-vertex extension preserving its existing edges without creating a red K6 or blue K8. Code/verifiers/Lean proofs: MIT License; proof, controls, and note: CC-BY-4.0. Archive index: https://github.com/hamiltoneyeinc/verified-research",
   "creators": [
     {
       "name": "Hamilton, Christopher",
@@ -21,7 +22,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.0.0",
+      "identifier": "https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.1.0",
       "relation": "isSupplementTo",
       "scheme": "url"
     },
