@@ -1,0 +1,9 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+All original QArena submission artifacts in artifacts/ and the verified ledger
+(records.json, records.csv, README.md) are licensed under CC-BY-4.0:
+https://creativecommons.org/licenses/by/4.0/
+
+Artifacts derived from prior CC-BY-4.0 or Apache-2.0 QArena submissions carry
+explicit X-QArena-Builds-On references in both the live QArena metadata and
+NOTICE. No artifact was derived from any NOASSERTION submission.

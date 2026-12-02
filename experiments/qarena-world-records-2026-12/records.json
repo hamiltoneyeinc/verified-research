@@ -1,0 +1,3727 @@
+{
+  "account": "christopherhamilton_r",
+  "sprint_window_et": "2026-12-01 22:14 ET to 2026-12-02 00:58 ET",
+  "audited_utc": "2026-12-02T05:58:32Z",
+  "total_accepted_submissions": 112,
+  "unique_ranked_cells": 112,
+  "live_rank_1_held": 112,
+  "distinct_boards": 44,
+  "rejected_submissions": 0,
+  "embedded_artifacts": 108,
+  "external_large_artifacts": 4,
+  "records": [
+    {
+      "board": "aes",
+      "instance": "aes128-exact-wide-v1",
+      "submission_id": 4243,
+      "submission_number": 47,
+      "url": "https://qarena.ai/b/aes/s/47",
+      "file_url": "https://qarena.ai/a/4243.json",
+      "created_utc": "2026-12-02T04:23:39Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "a67710f2914013a67bbb021dd3e38a2273c6eb04fbd22b8b0839fdf359a71959",
+      "size_bytes": 725619,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 5600,
+        "toffoli_depth": 43,
+        "qubits": 7568,
+        "gates": 352256
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 34,
+      "prev_top_score": {
+        "toffoli": 6400,
+        "toffoli_depth": 60,
+        "qubits": 9344,
+        "gates": 394672
+      },
+      "builds_on": [
+        "aessamp#26"
+      ],
+      "repo_artifact": "artifacts/aes/aes128-exact-wide-v1.json"
+    },
+    {
+      "board": "aes",
+      "instance": "aes192-exact-wide-v1",
+      "submission_id": 4244,
+      "submission_number": 48,
+      "url": "https://qarena.ai/b/aes/s/48",
+      "file_url": "https://qarena.ai/a/4244.json",
+      "created_utc": "2026-12-02T04:23:42Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "0287f1c309cb913a64905786dc39b08db0576c7429b11e2345b2785bbbb3cf5e",
+      "size_bytes": 868371,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 6272,
+        "toffoli_depth": 49,
+        "qubits": 8492,
+        "gates": 398746
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 39,
+      "prev_top_score": {
+        "toffoli": 7168,
+        "toffoli_depth": 72,
+        "qubits": 10304,
+        "gates": 445088
+      },
+      "builds_on": [
+        "aessamp#27"
+      ],
+      "repo_artifact": "artifacts/aes/aes192-exact-wide-v1.json"
+    },
+    {
+      "board": "aes",
+      "instance": "aes256-exact-wide-v1",
+      "submission_id": 4245,
+      "submission_number": 49,
+      "url": "https://qarena.ai/b/aes/s/49",
+      "file_url": "https://qarena.ai/a/4245.json",
+      "created_utc": "2026-12-02T04:23:48Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "b94f6d383128910f963c26b9d08175b68857722aeb67a5cc4d360542a93db70c",
+      "size_bytes": 1026088,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 7728,
+        "toffoli_depth": 57,
+        "qubits": 10268,
+        "gates": 491056
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 40,
+      "prev_top_score": {
+        "toffoli": 8832,
+        "toffoli_depth": 84,
+        "qubits": 12288,
+        "gates": 546030
+      },
+      "builds_on": [
+        "aessamp#28"
+      ],
+      "repo_artifact": "artifacts/aes/aes256-exact-wide-v1.json"
+    },
+    {
+      "board": "aessamp",
+      "instance": "aes128-sampled-wide-v1",
+      "submission_id": 4240,
+      "submission_number": 30,
+      "url": "https://qarena.ai/b/aessamp/s/30",
+      "file_url": "https://qarena.ai/a/4240.json",
+      "created_utc": "2026-12-02T04:23:05Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "a67710f2914013a67bbb021dd3e38a2273c6eb04fbd22b8b0839fdf359a71959",
+      "size_bytes": 725619,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 5600,
+        "toffoli_depth": 43,
+        "qubits": 7568,
+        "gates": 352256
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 26,
+      "prev_top_score": {
+        "toffoli": 10940,
+        "toffoli_depth": 82,
+        "qubits": 7568,
+        "gates": 341576
+      },
+      "builds_on": [
+        "aessamp#26"
+      ],
+      "repo_artifact": "artifacts/aessamp/aes128-sampled-wide-v1.json"
+    },
+    {
+      "board": "aessamp",
+      "instance": "aes192-sampled-wide-v1",
+      "submission_id": 4241,
+      "submission_number": 31,
+      "url": "https://qarena.ai/b/aessamp/s/31",
+      "file_url": "https://qarena.ai/a/4241.json",
+      "created_utc": "2026-12-02T04:23:17Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "0287f1c309cb913a64905786dc39b08db0576c7429b11e2345b2785bbbb3cf5e",
+      "size_bytes": 868371,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 6272,
+        "toffoli_depth": 49,
+        "qubits": 8492,
+        "gates": 398746
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 27,
+      "prev_top_score": {
+        "toffoli": 12284,
+        "toffoli_depth": 96,
+        "qubits": 8492,
+        "gates": 386722
+      },
+      "builds_on": [
+        "aessamp#27"
+      ],
+      "repo_artifact": "artifacts/aessamp/aes192-sampled-wide-v1.json"
+    },
+    {
+      "board": "aessamp",
+      "instance": "aes256-sampled-wide-v1",
+      "submission_id": 4242,
+      "submission_number": 32,
+      "url": "https://qarena.ai/b/aessamp/s/32",
+      "file_url": "https://qarena.ai/a/4242.json",
+      "created_utc": "2026-12-02T04:23:27Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "b94f6d383128910f963c26b9d08175b68857722aeb67a5cc4d360542a93db70c",
+      "size_bytes": 1026088,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 7728,
+        "toffoli_depth": 57,
+        "qubits": 10268,
+        "gates": 491056
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 28,
+      "prev_top_score": {
+        "toffoli": 15196,
+        "toffoli_depth": 112,
+        "qubits": 10268,
+        "gates": 476120
+      },
+      "builds_on": [
+        "aessamp#28"
+      ],
+      "repo_artifact": "artifacts/aessamp/aes256-sampled-wide-v1.json"
+    },
+    {
+      "board": "andcount",
+      "instance": "mult-163",
+      "submission_id": 4301,
+      "submission_number": 123,
+      "url": "https://qarena.ai/b/andcount/s/123",
+      "file_url": "https://qarena.ai/a/4301.json",
+      "created_utc": "2026-12-02T05:52:44Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "716d956150840e69161ebf38c7c69775c5ad24817855270a68449efb0fe6b134",
+      "size_bytes": 117266,
+      "live_rank": 1,
+      "score": {
+        "r": 906,
+        "xor": 211284
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 119,
+      "prev_top_score": {
+        "r": 906,
+        "xor": 211609
+      },
+      "builds_on": [
+        "andcount#119"
+      ],
+      "repo_artifact": "artifacts/andcount/mult-163.json"
+    },
+    {
+      "board": "andcount",
+      "instance": "mult-233",
+      "submission_id": 4302,
+      "submission_number": 124,
+      "url": "https://qarena.ai/b/andcount/s/124",
+      "file_url": "https://qarena.ai/a/4302.json",
+      "created_utc": "2026-12-02T05:53:00Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "1b6ca6cf2ff271cef8df0ec25bdceb7fb80062c4c8fd84e8be35d47279051afa",
+      "size_bytes": 245319,
+      "live_rank": 1,
+      "score": {
+        "r": 1341,
+        "xor": 452566
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 122,
+      "prev_top_score": {
+        "r": 1341,
+        "xor": 452572
+      },
+      "builds_on": [
+        "andcount#122"
+      ],
+      "repo_artifact": "artifacts/andcount/mult-233.json"
+    },
+    {
+      "board": "andcount",
+      "instance": "mult-283",
+      "submission_id": 4303,
+      "submission_number": 125,
+      "url": "https://qarena.ai/b/andcount/s/125",
+      "file_url": "https://qarena.ai/a/4303.json",
+      "created_utc": "2026-12-02T05:53:24Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "fdafdf12ad3bf4af6ad3db7f15a9e76085a10c30862f7275a5fb7d26370c9aa6",
+      "size_bytes": 365624,
+      "live_rank": 1,
+      "score": {
+        "r": 1667,
+        "xor": 684484
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 121,
+      "prev_top_score": {
+        "r": 1667,
+        "xor": 684845
+      },
+      "builds_on": [
+        "andcount#121"
+      ],
+      "repo_artifact": "artifacts/andcount/mult-283.json"
+    },
+    {
+      "board": "asin",
+      "instance": "asin-hhl21",
+      "submission_id": 4287,
+      "submission_number": 28,
+      "url": "https://qarena.ai/b/asin/s/28",
+      "file_url": "https://qarena.ai/a/4287.json",
+      "created_utc": "2026-12-02T05:23:33Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "d15c456a8e670a7a840366836aa8c70ecd546b727e5b73d58062841ef26d80eb",
+      "size_bytes": 218896,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 1548,
+        "qubits": 123,
+        "gates": 16285
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 27,
+      "prev_top_score": {
+        "toffoli": 2500,
+        "qubits": 115,
+        "gates": 18369
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/asin/asin-hhl21.json"
+    },
+    {
+      "board": "asin",
+      "instance": "asin-hhl21-mx",
+      "submission_id": 4288,
+      "submission_number": 29,
+      "url": "https://qarena.ai/b/asin/s/29",
+      "file_url": "https://qarena.ai/a/4288.json",
+      "created_utc": "2026-12-02T05:23:47Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "fd2fea6751c5450b28460bdb4fc5786004c8f1704efcf6b49048d9ee339099de",
+      "size_bytes": 198837,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 821,
+        "qubits": 128,
+        "gates": 13784
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 24,
+      "prev_top_score": {
+        "toffoli": 1252,
+        "qubits": 115,
+        "gates": 16798
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/asin/asin-hhl21-mx.json"
+    },
+    {
+      "board": "bicycle",
+      "instance": "bi-adder28-m3",
+      "submission_id": 4285,
+      "submission_number": 17,
+      "url": "https://qarena.ai/b/bicycle/s/17",
+      "file_url": "https://qarena.ai/a/4285.json",
+      "created_utc": "2026-12-02T05:20:42Z",
+      "verifier_version": "3078b825d290d8f9",
+      "license": "CC-BY-4.0",
+      "sha256": "6343b349375705ff62bdc09921588ec0872464605abb451dbc0e07992427f99c",
+      "size_bytes": 106940,
+      "live_rank": 1,
+      "score": {
+        "loss": {
+          "num": "db15af3f",
+          "den": "2540be400"
+        },
+        "loss_e12": 367563142300,
+        "makespan": 200382,
+        "instructions": 3121
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 14,
+      "prev_top_score": {
+        "loss": {
+          "num": "399316727",
+          "den": "9502f9000"
+        },
+        "loss_e12": 386376340175,
+        "makespan": 217715,
+        "instructions": 4834
+      },
+      "builds_on": [
+        "bicycle#14"
+      ],
+      "repo_artifact": "artifacts/bicycle/bi-adder28-m3.json"
+    },
+    {
+      "board": "bicycle",
+      "instance": "bi-mult45-m5",
+      "submission_id": 4286,
+      "submission_number": 18,
+      "url": "https://qarena.ai/b/bicycle/s/18",
+      "file_url": "https://qarena.ai/a/4286.json",
+      "created_utc": "2026-12-02T05:21:30Z",
+      "verifier_version": "3078b825d290d8f9",
+      "license": "CC-BY-4.0",
+      "sha256": "f1ee949a7d498341a875209e1f0c59bee8b8e315e4b4b6588e5b8294ca668216",
+      "size_bytes": 871584,
+      "live_rank": 1,
+      "score": {
+        "loss": {
+          "num": "7641b71811",
+          "den": "2e90edd000"
+        },
+        "loss_e12": 2539543296085,
+        "makespan": 969587,
+        "instructions": 17908
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 16,
+      "prev_top_score": {
+        "loss": {
+          "num": "897be8c7cd",
+          "den": "2e90edd000"
+        },
+        "loss_e12": 2952446863105,
+        "makespan": 1428611,
+        "instructions": 39509
+      },
+      "builds_on": [
+        "bicycle#16"
+      ],
+      "repo_artifact": "artifacts/bicycle/bi-mult45-m5.json"
+    },
+    {
+      "board": "blockwidth",
+      "instance": "q102-lw3",
+      "submission_id": 4284,
+      "submission_number": 10,
+      "url": "https://qarena.ai/b/blockwidth/s/10",
+      "file_url": "https://qarena.ai/a/4284.json",
+      "created_utc": "2026-12-02T05:19:04Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "f0e82f318340109f5d872b96210c1ac8ce9db05cf30dc92ab78d06f195e0799b",
+      "size_bytes": 4595767,
+      "live_rank": 1,
+      "score": {
+        "block_width": 29,
+        "total_weight": 1006628
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 9,
+      "prev_top_score": {
+        "block_width": 29,
+        "total_weight": 1006636
+      },
+      "builds_on": [
+        "blockwidth#9"
+      ],
+      "repo_artifact": "artifacts/blockwidth/q102-lw3.json"
+    },
+    {
+      "board": "catldpc",
+      "instance": "n192-grid12x16",
+      "submission_id": 4272,
+      "submission_number": 31,
+      "url": "https://qarena.ai/b/catldpc/s/31",
+      "file_url": "https://qarena.ai/a/4272.json",
+      "created_utc": "2026-12-02T05:06:37Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "9ac3f4e35d781f839eb0f5b5b9fc4051450d301420cda35cb965966766ac74d2",
+      "size_bytes": 3732,
+      "live_rank": 1,
+      "score": {
+        "efficiency": {
+          "num": "27",
+          "den": "7"
+        },
+        "n": 168,
+        "maxdeg": 4,
+        "k": 18,
+        "d": 52
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 28,
+      "prev_top_score": {
+        "efficiency": {
+          "num": "108",
+          "den": "31"
+        },
+        "n": 147,
+        "maxdeg": 4,
+        "k": 18,
+        "d": 44
+      },
+      "builds_on": [
+        "catldpc#28"
+      ],
+      "repo_artifact": "artifacts/catldpc/n192-grid12x16.json"
+    },
+    {
+      "board": "catldpc",
+      "instance": "n256-grid16x24",
+      "submission_id": 4273,
+      "submission_number": 32,
+      "url": "https://qarena.ai/b/catldpc/s/32",
+      "file_url": "https://qarena.ai/a/4273.json",
+      "created_utc": "2026-12-02T05:06:49Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "50279873e639e133b77ae62a9dca70a923cca1870f532c8a0a5496c1a5ffe62c",
+      "size_bytes": 5405,
+      "live_rank": 1,
+      "score": {
+        "efficiency": {
+          "num": "2be",
+          "den": "73"
+        },
+        "n": 230,
+        "maxdeg": 4,
+        "k": 18,
+        "d": 78
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 26,
+      "prev_top_score": {
+        "efficiency": {
+          "num": "510",
+          "den": "d9"
+        },
+        "n": 217,
+        "maxdeg": 4,
+        "k": 18,
+        "d": 72
+      },
+      "builds_on": [
+        "catldpc#26"
+      ],
+      "repo_artifact": "artifacts/catldpc/n256-grid16x24.json"
+    },
+    {
+      "board": "catldpc",
+      "instance": "n429-grid60x8",
+      "submission_id": 4274,
+      "submission_number": 33,
+      "url": "https://qarena.ai/b/catldpc/s/33",
+      "file_url": "https://qarena.ai/a/4274.json",
+      "created_utc": "2026-12-02T05:06:58Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "0d77a9d8cd0fd487c695769fbdd295caf5a93d65ede726657535ca5daa3238ab",
+      "size_bytes": 10799,
+      "live_rank": 1,
+      "score": {
+        "efficiency": {
+          "num": "ac0",
+          "den": "1a7"
+        },
+        "n": 423,
+        "maxdeg": 4,
+        "k": 16,
+        "d": 172
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 27,
+      "prev_top_score": {
+        "efficiency": {
+          "num": "aa0",
+          "den": "1a5"
+        },
+        "n": 421,
+        "maxdeg": 4,
+        "k": 16,
+        "d": 170
+      },
+      "builds_on": [
+        "catldpc#27"
+      ],
+      "repo_artifact": "artifacts/catldpc/n429-grid60x8.json"
+    },
+    {
+      "board": "catldpck",
+      "instance": "n192-grid12x16",
+      "submission_id": 4275,
+      "submission_number": 21,
+      "url": "https://qarena.ai/b/catldpck/s/21",
+      "file_url": "https://qarena.ai/a/4275.json",
+      "created_utc": "2026-12-02T05:07:09Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "38789a423d60ad1b20d535c58b550eeb0acb2654f9c5b585721228a1253e440c",
+      "size_bytes": 3732,
+      "live_rank": 1,
+      "score": {
+        "efficiency": {
+          "num": "70",
+          "den": "1d"
+        },
+        "n": 174,
+        "maxdeg": 4,
+        "k": 42,
+        "d": 16
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 18,
+      "prev_top_score": {
+        "efficiency": {
+          "num": "150",
+          "den": "5f"
+        },
+        "n": 190,
+        "maxdeg": 4,
+        "k": 42,
+        "d": 16
+      },
+      "builds_on": [
+        "catldpck#18"
+      ],
+      "repo_artifact": "artifacts/catldpck/n192-grid12x16.json"
+    },
+    {
+      "board": "catldpck",
+      "instance": "n256-grid16x24",
+      "submission_id": 4277,
+      "submission_number": 22,
+      "url": "https://qarena.ai/b/catldpck/s/22",
+      "file_url": "https://qarena.ai/a/4277.json",
+      "created_utc": "2026-12-02T05:07:19Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "8fc66476eade05016f283d21ed9d993cd3a3e21a7421572681a3a5954f3b0b2e",
+      "size_bytes": 5736,
+      "live_rank": 1,
+      "score": {
+        "efficiency": {
+          "num": "226",
+          "den": "7f"
+        },
+        "n": 254,
+        "maxdeg": 4,
+        "k": 50,
+        "d": 22
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 4,
+      "prev_top_score": {
+        "efficiency": {
+          "num": "210",
+          "den": "7d"
+        },
+        "n": 250,
+        "maxdeg": 4,
+        "k": 48,
+        "d": 22
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/catldpck/n256-grid16x24.json"
+    },
+    {
+      "board": "catldpck",
+      "instance": "n429-grid60x8",
+      "submission_id": 4278,
+      "submission_number": 23,
+      "url": "https://qarena.ai/b/catldpck/s/23",
+      "file_url": "https://qarena.ai/a/4278.json",
+      "created_utc": "2026-12-02T05:07:25Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "c2fa8d5503b927f38988148f8c6e29c91245cae5809ed35647686ac30a3e3b6e",
+      "size_bytes": 9964,
+      "live_rank": 1,
+      "score": {
+        "efficiency": {
+          "num": "898",
+          "den": "1ab"
+        },
+        "n": 427,
+        "maxdeg": 4,
+        "k": 100,
+        "d": 22
+      },
+      "prev_top_user": "lit-ruiz-ldpc-cat",
+      "prev_top_number": 8,
+      "prev_top_score": {
+        "efficiency": {
+          "num": "c8",
+          "den": "27"
+        },
+        "n": 429,
+        "maxdeg": 4,
+        "k": 100,
+        "d": 22
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/catldpck/n429-grid60x8.json"
+    },
+    {
+      "board": "chemcx",
+      "instance": "h4-r150",
+      "submission_id": 4279,
+      "submission_number": 27,
+      "url": "https://qarena.ai/b/chemcx/s/27",
+      "file_url": "https://qarena.ai/a/4279.json",
+      "created_utc": "2026-12-02T05:07:26Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "5d0b69545155eaa52a83f1fdb1004e93ba95f0d33fbe02764e4d2960392f112b",
+      "size_bytes": 560,
+      "live_rank": 1,
+      "score": {
+        "cx": 14,
+        "depth": 12,
+        "gates": 27
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 21,
+      "prev_top_score": {
+        "cx": 15,
+        "depth": 21,
+        "gates": 53
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/chemcx/h4-r150.json"
+    },
+    {
+      "board": "chemcx",
+      "instance": "h6-r150",
+      "submission_id": 4276,
+      "submission_number": 26,
+      "url": "https://qarena.ai/b/chemcx/s/26",
+      "file_url": "https://qarena.ai/a/4276.json",
+      "created_utc": "2026-12-02T05:07:15Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "4ea5087063ea36afb1cdb9f9b10669458dbecdc16198fb082122c1537a5f2b8d",
+      "size_bytes": 7657,
+      "live_rank": 1,
+      "score": {
+        "cx": 206,
+        "depth": 277,
+        "gates": 375
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 25,
+      "prev_top_score": {
+        "cx": 548,
+        "depth": 715,
+        "gates": 1656
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/chemcx/h6-r150.json"
+    },
+    {
+      "board": "constadd",
+      "instance": "add12-c29-a3",
+      "submission_id": 4224,
+      "submission_number": 124,
+      "url": "https://qarena.ai/b/constadd/s/124",
+      "file_url": "https://qarena.ai/a/4224.json",
+      "created_utc": "2026-12-02T04:14:06Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "35738d15a93a17bde2c357fec9ff4962532a3d3fe1ad5351f9099439e01a4e35",
+      "size_bytes": 1280,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 20,
+        "gates": 96,
+        "ancillas": 3
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 119,
+      "prev_top_score": {
+        "toffoli": 26,
+        "gates": 84,
+        "ancillas": 3
+      },
+      "builds_on": [
+        "constadd#119"
+      ],
+      "repo_artifact": "artifacts/constadd/add12-c29-a3.json"
+    },
+    {
+      "board": "constadd",
+      "instance": "add20-d6b5b-a10",
+      "submission_id": 4222,
+      "submission_number": 122,
+      "url": "https://qarena.ai/b/constadd/s/122",
+      "file_url": "https://qarena.ai/a/4222.json",
+      "created_utc": "2026-12-02T04:13:45Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "8953b89dd7175c50a27ddb15a50582321a4c6bb2e7b0f6d498a8dea80e93ed85",
+      "size_bytes": 1960,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 25,
+        "gates": 156,
+        "ancillas": 10
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 100,
+      "prev_top_score": {
+        "toffoli": 42,
+        "gates": 129,
+        "ancillas": 10
+      },
+      "builds_on": [
+        "constadd#100"
+      ],
+      "repo_artifact": "artifacts/constadd/add20-d6b5b-a10.json"
+    },
+    {
+      "board": "constadd",
+      "instance": "cadd12-945-a3",
+      "submission_id": 4223,
+      "submission_number": 123,
+      "url": "https://qarena.ai/b/constadd/s/123",
+      "file_url": "https://qarena.ai/a/4223.json",
+      "created_utc": "2026-12-02T04:13:56Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "501fbff467daee3d14d8f885e5c3964ae7b54740d4d2a171f208d90ecd02bd77",
+      "size_bytes": 1782,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 23,
+        "gates": 135,
+        "ancillas": 3
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 89,
+      "prev_top_score": {
+        "toffoli": 30,
+        "gates": 121,
+        "ancillas": 3
+      },
+      "builds_on": [
+        "constadd#89"
+      ],
+      "repo_artifact": "artifacts/constadd/cadd12-945-a3.json"
+    },
+    {
+      "board": "croute",
+      "instance": "cr1024-grid32",
+      "submission_id": 4200,
+      "submission_number": 47,
+      "url": "https://qarena.ai/b/croute/s/47",
+      "file_url": "https://qarena.ai/a/4200.json",
+      "created_utc": "2026-12-02T03:53:53Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "c3251b5cd4236d12099605ee5f7a84cb095c63c658ddd0855cce16f0fd8c05ac",
+      "size_bytes": 589675,
+      "live_rank": 1,
+      "score": {
+        "cx": 125113,
+        "two_qubit_depth": 4997
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 42,
+      "prev_top_score": {
+        "cx": 125263,
+        "two_qubit_depth": 5000
+      },
+      "builds_on": [
+        "croute#42"
+      ],
+      "repo_artifact": "artifacts/croute/cr1024-grid32.json"
+    },
+    {
+      "board": "croute",
+      "instance": "cr256-grid16",
+      "submission_id": 4199,
+      "submission_number": 46,
+      "url": "https://qarena.ai/b/croute/s/46",
+      "file_url": "https://qarena.ai/a/4199.json",
+      "created_utc": "2026-12-02T03:53:49Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "57a27c0ab18837f0dfb31bb053d1fdeb378e1d2795e43085a09144c092fab400",
+      "size_bytes": 59703,
+      "live_rank": 1,
+      "score": {
+        "cx": 13137,
+        "two_qubit_depth": 930
+      },
+      "prev_top_user": "wrigleyadam",
+      "prev_top_number": 39,
+      "prev_top_score": {
+        "cx": 13157,
+        "two_qubit_depth": 932
+      },
+      "builds_on": [
+        "croute#39"
+      ],
+      "repo_artifact": "artifacts/croute/cr256-grid16.json"
+    },
+    {
+      "board": "croute",
+      "instance": "cr4096-grid64",
+      "submission_id": 4201,
+      "submission_number": 48,
+      "url": "https://qarena.ai/b/croute/s/48",
+      "file_url": "https://qarena.ai/a/4201.json",
+      "created_utc": "2026-12-02T03:54:05Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "5e90f3648a37cedc09ac75a25592acab027003dcf7784e4cac3f3cb33ab5043c",
+      "size_bytes": 6010211,
+      "live_rank": 1,
+      "score": {
+        "cx": 1139942,
+        "two_qubit_depth": 23058
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 35,
+      "prev_top_score": {
+        "cx": 1143336,
+        "two_qubit_depth": 23124
+      },
+      "builds_on": [
+        "croute#35"
+      ],
+      "repo_artifact": null
+    },
+    {
+      "board": "crystalsu3",
+      "instance": "sigma216x3",
+      "submission_id": 4217,
+      "submission_number": 17,
+      "url": "https://qarena.ai/b/crystalsu3/s/17",
+      "file_url": "https://qarena.ai/a/4217.json",
+      "created_utc": "2026-12-02T04:11:12Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "9525b5d8c248975948fd118b5a7fcddd2e8198f9714534e9f10c00bb569a1094",
+      "size_bytes": 8814,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 852,
+        "gates": 4776,
+        "workspace": 3,
+        "mul_toffoli": 57,
+        "inv_toffoli": 28
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 13,
+      "prev_top_score": {
+        "toffoli": 960,
+        "gates": 4584,
+        "workspace": 3,
+        "mul_toffoli": 65,
+        "inv_toffoli": 30
+      },
+      "builds_on": [
+        "crystalsu3#13"
+      ],
+      "repo_artifact": "artifacts/crystalsu3/sigma216x3.json"
+    },
+    {
+      "board": "crystalsu3",
+      "instance": "sigma360x3",
+      "submission_id": 4218,
+      "submission_number": 18,
+      "url": "https://qarena.ai/b/crystalsu3/s/18",
+      "file_url": "https://qarena.ai/a/4218.json",
+      "created_utc": "2026-12-02T04:11:22Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "b507b17b30692a49d53a9184b51791e9efb670157d0e316df2d6475439cfbc2f",
+      "size_bytes": 41414,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 2658,
+        "gates": 26640,
+        "workspace": 22,
+        "mul_toffoli": 168,
+        "inv_toffoli": 107
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 14,
+      "prev_top_score": {
+        "toffoli": 3120,
+        "gates": 25716,
+        "workspace": 22,
+        "mul_toffoli": 189,
+        "inv_toffoli": 142
+      },
+      "builds_on": [
+        "crystalsu3#14"
+      ],
+      "repo_artifact": "artifacts/crystalsu3/sigma360x3.json"
+    },
+    {
+      "board": "distill",
+      "instance": "tri96-ccz2-p100",
+      "submission_id": 4292,
+      "submission_number": 41,
+      "url": "https://qarena.ai/b/distill/s/41",
+      "file_url": "https://qarena.ai/a/4292.json",
+      "created_utc": "2026-12-02T05:34:19Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "0d5cd043ba87b7195a334e528cc7c436a889ef4020def14585bbf9cfb680575c",
+      "size_bytes": 812,
+      "live_rank": 1,
+      "score": {
+        "cost": {
+          "num": "a71f3ae397d6735f40348055c76014a3f99526e000000000",
+          "den": "37fed3353a4641799032ada91736699b8590de385b9a507"
+        },
+        "q_bad": {
+          "num": "b72e699b4c93c4d0fc0961f8b0b9881d800b30e1833f1ba8f993095f",
+          "den": "31bbe1daa7a0c0cae411242d69cc671023c9e9c0d70c1bbcca73c7b6000"
+        },
+        "n": 55,
+        "rank": 12
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 12,
+      "prev_top_score": {
+        "cost": {
+          "num": "bf6e3eccd7d06839e7cc6dc4004d796363b427e000000000",
+          "den": "33a9b617c530a61934a58e625a4c0cd0adbf9686e220a3f"
+        },
+        "q_bad": {
+          "num": "3037118ac7431b434ac2d76c0ce48a4c797a5541da7acb9a281423aae98c8c6d757d",
+          "den": "feb7ca8aa35b2528a54c8794bf4686304cec7efee0792b7c7e4997e07e40bfabf00000"
+        },
+        "n": 63,
+        "rank": 12
+      },
+      "builds_on": [
+        "distill#12"
+      ],
+      "repo_artifact": "artifacts/distill/tri96-ccz2-p100.json"
+    },
+    {
+      "board": "distill",
+      "instance": "tri96-k1-d5-p100",
+      "submission_id": 4294,
+      "submission_number": 43,
+      "url": "https://qarena.ai/b/distill/s/43",
+      "file_url": "https://qarena.ai/a/4294.json",
+      "created_utc": "2026-12-02T05:34:38Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "694d9e62777af442f76378cc49c2cd10ba1cabbd834a25f8d6015ca00bd4d2d0",
+      "size_bytes": 740,
+      "live_rank": 1,
+      "score": {
+        "cost": {
+          "num": "4a71fbfa53ed7ddda14147218e57048a34fef3100000000",
+          "den": "edb0230276cd7cb12c113e78be9d0825b37fe8fa55929"
+        },
+        "q_bad": {
+          "num": "2e05da806bf6fc32f8713bb518de310954565b89ef894cf1199a72c98d1309fe9cf",
+          "den": "e4e29fd368f6deab19deaba970251bd1de6882e34e025c106d4bf9a8bdf5049020000000"
+        },
+        "n": 49,
+        "rank": 12
+      },
+      "prev_top_user": "lit-bravyi-haah-49",
+      "prev_top_number": 18,
+      "prev_top_score": {
+        "cost": {
+          "num": "94e3f7f4a7dafbbb42828e431cae091469fde6200000000000",
+          "den": "1db603cc2469c8695e3ae087f002a8f00988b7d3ef243c9fd"
+        },
+        "q_bad": {
+          "num": "8e9e31797fb7a018438fb170839abf03b956de30a1253a9de3df8133e240da1fecf",
+          "den": "3938a6d77ee05d9c1d4cf2196e65d3c1bb98b12bacdbcf36ca92b3002bf73d7de3cd40000"
+        },
+        "n": 49,
+        "rank": 14
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/distill/tri96-k1-d5-p100.json"
+    },
+    {
+      "board": "distill",
+      "instance": "tri96-k8-p100",
+      "submission_id": 4293,
+      "submission_number": 42,
+      "url": "https://qarena.ai/b/distill/s/42",
+      "file_url": "https://qarena.ai/a/4293.json",
+      "created_utc": "2026-12-02T05:34:30Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "104138b2328f8a9f19b42ba581707ee98977ef78c3af328ac9294f97e29c6a63",
+      "size_bytes": 986,
+      "live_rank": 1,
+      "score": {
+        "cost": {
+          "num": "520aad3337eb9a61f5a0c154002134060628a36000000000",
+          "den": "71210914a50d342cf94a0678c3ffb2e72f9b023e49ce901"
+        },
+        "q_bad": {
+          "num": "160a10bcc8d882f79bc37a5d66c4aaa03602676719ade067a23723561797f3c6c20885f7",
+          "den": "5894fac78a401d540dc351af26bc66b28e2e1581de041c96dcd5e106ad36acbb0e40000000"
+        },
+        "n": 54,
+        "rank": 15
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 3,
+      "prev_top_score": {
+        "cost": {
+          "num": "11041c5679955e990eea5966c172f9b930af4d8000000000",
+          "den": "1628eb4200e95990067207626aa27ec24329f6518ff5a07"
+        },
+        "q_bad": {
+          "num": "9fb8c5214e2863bc193c74bcbfc0865a78c759aa0bc3dad61c9718cdae110896ec1f",
+          "den": "93d2db2b6da08d8583f3e5f4720c7821721a4c5a171904410de6c123228300300000000"
+        },
+        "n": 56,
+        "rank": 15
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/distill/tri96-k8-p100.json"
+    },
+    {
+      "board": "ecdlp",
+      "instance": "ec4093-offset",
+      "submission_id": 4250,
+      "submission_number": 52,
+      "url": "https://qarena.ai/b/ecdlp/s/52",
+      "file_url": "https://qarena.ai/a/4250.json",
+      "created_utc": "2026-12-02T04:32:44Z",
+      "verifier_version": "7e76b73fb301b293",
+      "license": "CC-BY-4.0",
+      "sha256": "0b12ef302da86a6f24e8e87ca12868ad0867d666efc6a6c03dd406e638c52874",
+      "size_bytes": 1055436,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 1092,
+        "gates": 42362,
+        "ancillas": 443
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 36,
+      "prev_top_score": {
+        "toffoli": 2239,
+        "gates": 221460,
+        "ancillas": 461
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/ecdlp/ec4093-offset.json"
+    },
+    {
+      "board": "ecdlp",
+      "instance": "ec4093-offset-plane",
+      "submission_id": 4248,
+      "submission_number": 50,
+      "url": "https://qarena.ai/b/ecdlp/s/50",
+      "file_url": "https://qarena.ai/a/4248.json",
+      "created_utc": "2026-12-02T04:30:57Z",
+      "verifier_version": "7e76b73fb301b293",
+      "license": "CC-BY-4.0",
+      "sha256": "f04448d40c5083421e16d3b81d0e748e4d621cddc2958d2fa4948fa15610db32",
+      "size_bytes": 1578977,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 2387,
+        "gates": 85468,
+        "ancillas": 427
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 47,
+      "prev_top_score": {
+        "toffoli": 4575,
+        "gates": 153675,
+        "ancillas": 488
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/ecdlp/ec4093-offset-plane.json"
+    },
+    {
+      "board": "ecdlp",
+      "instance": "ec4093-quantum",
+      "submission_id": 4249,
+      "submission_number": 51,
+      "url": "https://qarena.ai/b/ecdlp/s/51",
+      "file_url": "https://qarena.ai/a/4249.json",
+      "created_utc": "2026-12-02T04:31:58Z",
+      "verifier_version": "7e76b73fb301b293",
+      "license": "CC-BY-4.0",
+      "sha256": "4e8a2cf847523d44d5ad50d8692a4a9825067f0328c80e5d86c7bc546d4d5b4a",
+      "size_bytes": 1644469,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 2506,
+        "gates": 89435,
+        "ancillas": 439
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 49,
+      "prev_top_score": {
+        "toffoli": 4502,
+        "gates": 96074,
+        "ancillas": 464
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/ecdlp/ec4093-quantum.json"
+    },
+    {
+      "board": "energy",
+      "instance": "j1j2-10x10-11of20",
+      "submission_id": 4300,
+      "submission_number": 23,
+      "url": "https://qarena.ai/b/energy/s/23",
+      "file_url": "https://qarena.ai/a/4300.json",
+      "created_utc": "2026-12-02T05:45:22Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "da00aefa859bc6cf976c5803a0418dca8c3405e0806c3326057c091f149e1996",
+      "size_bytes": 3950932,
+      "live_rank": 1,
+      "score": {
+        "neg_bound": {
+          "num": "43bf",
+          "den": "7d00"
+        },
+        "products": 1555234,
+        "terms": 32752
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 19,
+      "prev_top_score": {
+        "neg_bound": {
+          "num": "23c9",
+          "den": "3e80"
+        },
+        "products": 818513,
+        "terms": 32177
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/energy/j1j2-10x10-11of20.json"
+    },
+    {
+      "board": "energy",
+      "instance": "j1j2-10x10-half",
+      "submission_id": 4299,
+      "submission_number": 22,
+      "url": "https://qarena.ai/b/energy/s/22",
+      "file_url": "https://qarena.ai/a/4299.json",
+      "created_utc": "2026-12-02T05:45:11Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "85083ea614bd503298fc2a63d36f0861b1b142ad1687feee32a9c1ecf09fbbba",
+      "size_bytes": 3958582,
+      "live_rank": 1,
+      "score": {
+        "neg_bound": {
+          "num": "ccd7",
+          "den": "17700"
+        },
+        "products": 1555234,
+        "terms": 32752
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 20,
+      "prev_top_score": {
+        "neg_bound": {
+          "num": "486d",
+          "den": "7d00"
+        },
+        "products": 844577,
+        "terms": 32609
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/energy/j1j2-10x10-half.json"
+    },
+    {
+      "board": "energy",
+      "instance": "j1j2-8x8-half",
+      "submission_id": 4298,
+      "submission_number": 21,
+      "url": "https://qarena.ai/b/energy/s/21",
+      "file_url": "https://qarena.ai/a/4298.json",
+      "created_utc": "2026-12-02T05:44:59Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "a053e76c2411fabb0309c7b79c380f70bb6a00e16aa1bb9325341f26322bf1b2",
+      "size_bytes": 2488358,
+      "live_rank": 1,
+      "score": {
+        "neg_bound": {
+          "num": "2167",
+          "den": "3e80"
+        },
+        "products": 3969376,
+        "terms": 29458
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 18,
+      "prev_top_score": {
+        "neg_bound": {
+          "num": "6c1f",
+          "den": "bb80"
+        },
+        "products": 1866805,
+        "terms": 31561
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/energy/j1j2-8x8-half.json"
+    },
+    {
+      "board": "erasure",
+      "instance": "em-20-4-p10",
+      "submission_id": 4310,
+      "submission_number": 8,
+      "url": "https://qarena.ai/b/erasure/s/8",
+      "file_url": "https://qarena.ai/a/4310.json",
+      "created_utc": "2026-12-02T05:56:22Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "6ce43ea45d3cff1dcefefc26fe0e3ce9b30b3931b91908cd1d67640c211a0a8e",
+      "size_bytes": 435,
+      "live_rank": 1,
+      "score": {
+        "p_survive": {
+          "num": "2b5b2ee8bdceb08cb",
+          "den": "2b5e3af16b1880000"
+        },
+        "p_loss": {
+          "num": "30c08ad49cf735",
+          "den": "2b5e3af16b1880000"
+        },
+        "d": 6
+      },
+      "prev_top_user": "lit-grassl-20-4-6",
+      "prev_top_number": 4,
+      "prev_top_score": {
+        "p_survive": {
+          "num": "2b5b0730295bed873",
+          "den": "2b5e3af16b1880000"
+        },
+        "p_loss": {
+          "num": "333c141bc9278d",
+          "den": "2b5e3af16b1880000"
+        },
+        "d": 6
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/erasure/em-20-4-p10.json"
+    },
+    {
+      "board": "factorymove",
+      "instance": "factory-move-f3-n2",
+      "submission_id": 4237,
+      "submission_number": 6,
+      "url": "https://qarena.ai/b/factorymove/s/6",
+      "file_url": "https://qarena.ai/a/4237.json",
+      "created_utc": "2026-12-02T04:22:24Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "da14b73bb89331677a41780047af2f88f0fc3766402c6bb1f04e5869d22a42af",
+      "size_bytes": 31414,
+      "live_rank": 1,
+      "score": {
+        "time_ns": 8874610,
+        "jobs": 72,
+        "moves": 2706
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 5,
+      "prev_top_score": {
+        "time_ns": 9008399,
+        "jobs": 72,
+        "moves": 2727
+      },
+      "builds_on": [
+        "factorymove#5"
+      ],
+      "repo_artifact": "artifacts/factorymove/factory-move-f3-n2.json"
+    },
+    {
+      "board": "factorymove",
+      "instance": "factory-move-f3-n4",
+      "submission_id": 4239,
+      "submission_number": 7,
+      "url": "https://qarena.ai/b/factorymove/s/7",
+      "file_url": "https://qarena.ai/a/4239.json",
+      "created_utc": "2026-12-02T04:22:32Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "4d434a6937a6dfa0bf2bf3fe69a0a2a1fcb44eb54c9ce51a2292498c14982adc",
+      "size_bytes": 27237,
+      "live_rank": 1,
+      "score": {
+        "time_ns": 5747785,
+        "jobs": 75,
+        "moves": 2298
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 4,
+      "prev_top_score": {
+        "time_ns": 5806150,
+        "jobs": 73,
+        "moves": 2349
+      },
+      "builds_on": [
+        "factorymove#4"
+      ],
+      "repo_artifact": "artifacts/factorymove/factory-move-f3-n4.json"
+    },
+    {
+      "board": "ftprep",
+      "instance": "bga24-t2",
+      "submission_id": 4257,
+      "submission_number": 242,
+      "url": "https://qarena.ai/b/ftprep/s/242",
+      "file_url": "https://qarena.ai/a/4257.json",
+      "created_utc": "2026-12-02T04:44:44Z",
+      "verifier_version": "1ad3583529234309",
+      "license": "CC-BY-4.0",
+      "sha256": "6589b8ca919a2dd912ead0aa5fa44243076f36173a96aa0e6d5db2d380107201",
+      "size_bytes": 2078,
+      "live_rank": 1,
+      "score": {
+        "cost": {
+          "num": "27f64b17261b6ad5f62a27dae78b36141b4b7366e849edc08fea2312bbd21c0c9d3cf7e6095498dcd7db09519fc5c8c9a9033b32138680a61108e9854bfe230e8a0f72171807d1582303b0d65d8c1334fee0ec2d07b467f08387cb2fba560d93dec34c2501b20474250e6b4b9e0244176bc627920f32010cd93cf30241e0ca43e708adbc3956368e55000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "den": "58bc0f147d5927c6a3f0b57133edeb237c566ddd79c09594f6f8f2a01056bb56be550c996ae77bb3bf4f9e81334834df38c6706a4102ddbbb477c43002276ffca48af39ed300ca9a38c50dd729cf4801f7b0122023dd5df0f200dbcf81791a914359362b7924f9b8777e84e912cf7fa16fb6a961b6aef8119282f21feddb533bf7aedc0a3b6c91209eafba59beebf5507135a42c95dc26d0fd9a4f19f442127b56c34ff3620b76bfce882bc72a1a2a22c48741399fe28ab4f37bbb06103fd72218249"
+        },
+        "ancillas": 2,
+        "cx": 101,
+        "p_accept_lower": {
+          "num": "58bc0f147d5927c6a3f0b57133edeb237c566ddd79c09594f6f8f2a01056bb56be550c996ae77bb3bf4f9e81334834df38c6706a4102ddbbb477c43002276ffca48af39ed300ca9a38c50dd729cf4801f7b0122023dd5df0f200dbcf81791a914359362b7924f9b8777e84e912cf7fa16fb6a961b6aef8119282f21feddb533bf7aedc0a3b6c91209eafba59beebf5507135a42c95dc26d0fd9a4f19f442127b56c34ff3620b76bfce882bc72a1a2a22c48741399fe28ab4f37bbb06103fd72218249",
+          "den": "654a3f9874dd9297fb591b838f51a4f398d384d2243794ea9cee9acca1c3722f2e3a37815c15ca6c97b6965a4b769501ac637005433b921e95a1fec8fd7268109329af1ea75d51fb4701c038b04729144420c1145a7fc303d64160ca152115bdc51a19b68307a5e705364a40ee47a4fbff6d61c3519a9fcf7532907f628adfb8c852d43d663d5f31000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "locations": 156,
+        "a1": 4,
+        "a3": 3,
+        "a15": 285
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 240,
+      "prev_top_score": {
+        "cost": {
+          "num": "c253d125ac69b89f964b5e56c9fd3f50d9f5f1f6f50c59b65eceaea8e856efbb0078102579395127efa6580d5add244d30bbaa8fcbf2edfe56efa593a9dadc9ab07ca2d2013073f7d71c59e07f293029aad8f3ab01e45b2daebf2438c7c6ae43fce4d623add3178ca579523fe1785008bff105a5823970ae9a5ffbb1f8dff4317494fd3a8d43fd56420cac0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "den": "1a467093e4840459fff9390b4b1dd6ba5e708ada50bc14dcccb09b31828146e8e49aeeb133f94e00c0316c8a578c47348ecfa9e175cfb6c385223f2d42f1311ad8bd22f83fdd110077f1fe3bde69864cb6aa5e172f25f6cf39f171e38d16e6f2d67945c7e64f7c51b090492d16643385e5942b584691cc17ccb96e57814ac1f749ab4517a7fb1f28a74d62abefcbf9e2757d63fe9d358ba0e6dc55d86fe4bad46bdd11408d8c93350e7b4f7792fd6e3458b564518bb406da3bbf2737b688a0c48707f4b8229"
+        },
+        "ancillas": 15,
+        "cx": 103,
+        "p_accept_lower": {
+          "num": "1a467093e4840459fff9390b4b1dd6ba5e708ada50bc14dcccb09b31828146e8e49aeeb133f94e00c0316c8a578c47348ecfa9e175cfb6c385223f2d42f1311ad8bd22f83fdd110077f1fe3bde69864cb6aa5e172f25f6cf39f171e38d16e6f2d67945c7e64f7c51b090492d16643385e5942b584691cc17ccb96e57814ac1f749ab4517a7fb1f28a74d62abefcbf9e2757d63fe9d358ba0e6dc55d86fe4bad46bdd11408d8c93350e7b4f7792fd6e3458b564518bb406da3bbf2737b688a0c48707f4b8229",
+          "den": "1e2fd0f4744221a675cb161c64f81db80df9779b2d85a58c2c8d7717c0ac929952179f17381cc97ffd75cd0e8071e2d7cbeb717c3d81b2a3c7e99381cfd276c6028fa1fdd3726684f231245494fef11cd76ebff2cc1987f3367c2373b1ac886dfa8bef8e3dcc494019b466409a534f8a0ee74decf8e3a42510863602cab2f1bd1e89795b1d6685ccc72740000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "locations": 158,
+        "a1": 3,
+        "a3": 3,
+        "a15": 232
+      },
+      "builds_on": [
+        "ftprep#240"
+      ],
+      "repo_artifact": "artifacts/ftprep/bga24-t2.json"
+    },
+    {
+      "board": "ftprep",
+      "instance": "color19-t2",
+      "submission_id": 4262,
+      "submission_number": 243,
+      "url": "https://qarena.ai/b/ftprep/s/243",
+      "file_url": "https://qarena.ai/a/4262.json",
+      "created_utc": "2026-12-02T04:45:28Z",
+      "verifier_version": "1ad3583529234309",
+      "license": "CC-BY-4.0",
+      "sha256": "6e59001423bd2ecf72ddc40eb2d029c7c6fb14fa6eb1f6ea8b83680f187b6378",
+      "size_bytes": 1425,
+      "live_rank": 1,
+      "score": {
+        "cost": {
+          "num": "2e037163a07fa5685c8d89eeed692b6c06949ad4af7fb1f01b04da4eacde3ce3934219b683eb8d6a32b53eb0459c700270106da432f84212d20fc7ea0002abcec3a417df6548787c01a010684d1ccd76e86375e48f960c0ac02e67b8ac046c153a400000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "den": "9568051634cf76e6a75523adcd96d4bd6cd86caa921f81375ab8f3ad3da7af6bd4a86786f57eb6eb2e8457060c4da91609bafb1fa251197b35e2cccfb3d0ea3493fa3626d8cc7f926dfb8d6cef9f478dd30b20bea1757883279599ad464dea2d2f314ebe378b1260796949dae7cfe976eb765f25eea71593c319bd364ccd47fe8918a3917617c648ec8d"
+        },
+        "ancillas": 2,
+        "cx": 72,
+        "p_accept_lower": {
+          "num": "540a82dc7db4b2e1be1fe411c3a4d7aa8d39bd1ff231b8af2308091172ae52aca79eba3bea1746e44a2a70f366ebaf1c65792d41cb4d9e554e4f9334d52583bd933cbe75d9f307c25ddd7f8d46c9983fc6b6426b3ad213c9c6442671778bd3b96a8bbc4aff3e3a56444b398b2264f352e4729585563dfc231dbe7a6e8b33787f2d1ddc01d26d5f89050f5",
+          "den": "5c06e2c740ff4ad0b91b13dddad256d80d2935a95eff63e03609b49d59bc79c72684336d07d71ad4656a7d608b38e004e020db4865f08425a41f8fd40005579d87482fbeca90f0f8034020d09a399aedd0c6ebc91f2c1815805ccf715808d82a7480000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "locations": 111,
+        "a1": 6,
+        "a3": 0,
+        "a15": 217
+      },
+      "prev_top_user": "aurora",
+      "prev_top_number": 37,
+      "prev_top_score": {
+        "cost": {
+          "num": "19a082e2d09f978b83ac045645d196e3061a3bcb7c4e4a860dcc4fe5d95f36416f3fcc7a1ab0ec9ea985d98e048504921b91e65077332c2ca36632035f497cd8040e201bb754c0ba7097b9a357128e9ebda584e4efc83d6cecd0d85c662de68242952d000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "den": "51fbe1ca3a7f26a8dedc9abfb71d5ac204dd9fd2f435777204b9381bf48f311acba1cfce6aafe25f8cc798d437f5e0eb98f5dc880d811bc9aeb5144cdb9a72c3bb3a7c2c2bc6e02bec4d0c0a86509daa1d5258de2b90c2733fd8646a385138d3cd1353d1c607d6a08bf8422b1d6409686820ce5894c1688298875e7f1b57f8e3c99353e51084d4177b963b2f"
+        },
+        "ancillas": 2,
+        "cx": 73,
+        "p_accept_lower": {
+          "num": "51fbe1ca3a7f26a8dedc9abfb71d5ac204dd9fd2f435777204b9381bf48f311acba1cfce6aafe25f8cc798d437f5e0eb98f5dc880d811bc9aeb5144cdb9a72c3bb3a7c2c2bc6e02bec4d0c0a86509daa1d5258de2b90c2733fd8646a385138d3cd1353d1c607d6a08bf8422b1d6409686820ce5894c1688298875e7f1b57f8e3c99353e51084d4177b963b2f",
+          "den": "59deb97695794f0fd4c47166a7b168cefcda3e6766c56788f4c57a61a9a20eec7b9d1a3879a810336b09fe7047f58ac4c2e01624b38ce10cc246d2750805378fd61c7ea051d18b52332ca00bb69c414c3de2424268710f84ff5aa294aff8a31975c5000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "locations": 112,
+        "a1": 6,
+        "a3": 0,
+        "a15": 216
+      },
+      "builds_on": [
+        "ftprep#37"
+      ],
+      "repo_artifact": "artifacts/ftprep/color19-t2.json"
+    },
+    {
+      "board": "ftprep",
+      "instance": "color37-t3",
+      "submission_id": 4254,
+      "submission_number": 241,
+      "url": "https://qarena.ai/b/ftprep/s/241",
+      "file_url": "https://qarena.ai/a/4254.json",
+      "created_utc": "2026-12-02T04:44:01Z",
+      "verifier_version": "1ad3583529234309",
+      "license": "CC-BY-4.0",
+      "sha256": "5efa6e3a60c919d36834602a71f50d04b71f0755da7ddc9fe1c8aba1da65cce1",
+      "size_bytes": 7557,
+      "live_rank": 1,
+      "score": {
+        "cost": {
+          "num": "35a36af4f36f149af8809800a2b3d3b3b2ab347fa2c1cb2119de672ce58c1efc10d60830521e7683ed54d001ad37e047e040bf3e1348a47932a740b768f3edbd31c4eeab3147610ed84366fff8c6ecbb445d44aad0e2ebedf6697789a2802c3ac14e7be1d8cf3d02399c9c886b98719f044590f4a4f3b31d379b922969a2eacf1a6f9799f64ec769abfa4f2db7654e6c8e7225b48b86e5ff5e14fab535548733d00ad4fc743cc18801563c3420cf258644ee9977f2835b1b98f88e13e9c258c3f19fdc3425978b67cc41274eea068038599bd05788641dd77041a21c17abcfe8ab9c4e7bb8397ffc2f75e3d22be8ea3ac16775af43ad47412a8cb5b90b9d23fd5f0ba69cc03f45254033d2ad91b8819410dbc2e0d8c7b6dd44b573f946d5fe06e57e7ad376f5a0928d25f8898833ebbf0503bf33d12f7b0b414ba16eacfee9660efcc5fc08a3157b336f14e1842cc462dda291b1ec70cf0569ae251864f652ba5c1271f56f31a12a8169317cf34a6ad4ffc8598fa51126e408001cb9f20eb9e007b4cad010351ef0759d2ff4b873ea3b01060933a073d5470f829100a8eadc60e00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "den": "234da3b29b3d7beea4cc45d7dc379b3efa515a4ade9f8c497f6ea7b35bef3fcb28b4cef9767d440d7b04a5890394af92822218f5e2d3827df4727c988989e22c8d770b8012d4d9c4e352019e3ccf0c3000bc6d06ce137004a0afa368a71ba2fa1d58fae27918096fac1278cd3aad3af18e0e3de0646fbeee939931b3a651062da64f754d42ab00ca4ed0833f2abe873a8023e7cfc6c8cfa62ff4b20dad2775f57e215495f0710d1f6a11169827e8660b8ed02a82bf020dfa58d4c189b3d5c6a56d71154c59b10829b6b47f414cfee2ada22ba5184a7785dfb6fc48ea4fb149dbe8b59026c11b3e62927e7d66a24ccd3e29c34e09e17bb1ac93f03ae0b77b3015424c95b8cbacdcaea860ad272841671854ca26a7f8f60a730c8849aca9a93988b5ab82ba99407443dbd3bd453bc88b6891b5ab093e022cb03725e1adbe1381029d511ae07c2e6f2b56bf4b94da529213b58e2d3a3b991e4484125874359e1f288029a100a453d2b8078e780080004e4bca1eda5d5a4c8d6c4ff8fd4b4a753e2990164fb6c03aa0b1d1360968368711ca3a61902945e6615e8125f56509d382e259f21bc2da0750702a824d498871d4647284f62d6c5c8fd06b05e0115d6f1c0576a05779eca2c575abad19bb33f0db395a3365d6a3550263cd9a39e69e00a2247eeae9895c271a1622dc1051e2d574b09f472febe3465fef721dfbd40634db1aae29ab0a436876d83a35907e18a970828ccdf95ca03402bea709abf82eb743e153061d0eb28b6d3cd1e03926e13274b3ab2098c6ffdb1b6052b53cdb2e9dbafb1f46147f0dc194585c365e2114ef83d418f"
+        },
+        "ancillas": 35,
+        "cx": 268,
+        "p_accept_lower": {
+          "num": "234da3b29b3d7beea4cc45d7dc379b3efa515a4ade9f8c497f6ea7b35bef3fcb28b4cef9767d440d7b04a5890394af92822218f5e2d3827df4727c988989e22c8d770b8012d4d9c4e352019e3ccf0c3000bc6d06ce137004a0afa368a71ba2fa1d58fae27918096fac1278cd3aad3af18e0e3de0646fbeee939931b3a651062da64f754d42ab00ca4ed0833f2abe873a8023e7cfc6c8cfa62ff4b20dad2775f57e215495f0710d1f6a11169827e8660b8ed02a82bf020dfa58d4c189b3d5c6a56d71154c59b10829b6b47f414cfee2ada22ba5184a7785dfb6fc48ea4fb149dbe8b59026c11b3e62927e7d66a24ccd3e29c34e09e17bb1ac93f03ae0b77b3015424c95b8cbacdcaea860ad272841671854ca26a7f8f60a730c8849aca9a93988b5ab82ba99407443dbd3bd453bc88b6891b5ab093e022cb03725e1adbe1381029d511ae07c2e6f2b56bf4b94da529213b58e2d3a3b991e4484125874359e1f288029a100a453d2b8078e780080004e4bca1eda5d5a4c8d6c4ff8fd4b4a753e2990164fb6c03aa0b1d1360968368711ca3a61902945e6615e8125f56509d382e259f21bc2da0750702a824d498871d4647284f62d6c5c8fd06b05e0115d6f1c0576a05779eca2c575abad19bb33f0db395a3365d6a3550263cd9a39e69e00a2247eeae9895c271a1622dc1051e2d574b09f472febe3465fef721dfbd40634db1aae29ab0a436876d83a35907e18a970828ccdf95ca03402bea709abf82eb743e153061d0eb28b6d3cd1e03926e13274b3ab2098c6ffdb1b6052b53cdb2e9dbafb1f46147f0dc194585c365e2114ef83d418f",
+          "den": "333c9404baaee202d67331ac8c2239075a6e0bf05e55c5dad7c15717c82a253d3278638609aa78d9b8acb768c40785ffe1aca765536022d71d47e21e00e901a942a53066649099d8b0033ffff919b81a0bcf8a308a6622521d0cdd2b976754476869897091f7a170ee6f63da3149055e954645b0606e84e2987609b4ee7569d8ef38ec83c8e4165d4c658c96a78accd2ae46d3c7350a691280140a3a77b7e8500f52f1a88d998ed5f9a29cd9e9d8f9d07efad75f78d92cff9d958b897820cf0f3add7a7696891dffce924bc1d4157e4cc094d64bf8bb55d19ce6d057f80b48828d004af81723d22290adbedfafacd075424be6dce8c416369b457445c651540cc5c65a603d5ed33e5440c93ea21f0cf86bce19acbfca3c0cac9e0b700687a269ee529b890a78008bfd46a8a1f0e8ffc1eddd5ec2b0e4c1f3d362fd8c1bb28ae36632690f50d8ea7d5384daa1ed1004309693a5eae97edcad4a33b87300eb4b33ecf6df7ba38749b5f9b4b8d30e9b2517e139a5ca2b0c90226afc494a74979e72a7d6ba16fc6097d2968e81de4cd9b5b6739ac7d59d16c416072c7b39f197bf680000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "locations": 477,
+        "a1": 37,
+        "a3": 0,
+        "a15": 1100
+      },
+      "prev_top_user": "lit-weilandt-color37",
+      "prev_top_number": 176,
+      "prev_top_score": {
+        "cost": {
+          "num": "5df2beb2608dd6d79876fc77d7789cd536cd12fb9c5f99b9a9a9632739a1067b75c82461572bca5f7e63e78133f24c71464784e2c5345ca857a37c0e81b2ff81a85dc1291d4915f659d6077d840341104ec9c674a4c84ce724bf39f9487453d90dfd232e476ad29d9e2e372ed5be173ef9ce49fdda46376eb0aaccad1111a3c7e29c545cce9ca2e2092b3efff944197d4c9ac4de227757c03087e75532afa4acd42dc773f2baaee3267672e0b0915992225e9114c53f025d2fd10f3a1ec579b8f39e70ffb0ab40df599b79807680decba3a424472a0653301873b9c7941919ef3898056e1e31949706eb914a0f3cf510b218ee980d3a97d0dc9a4d264addda9f6557c2ca1328869489cf8e27c92adabf000b73f192cc464d3dceb82bc0e889b3ad9f0332e50042aa57ee57d303a8750a46ff9d4bc14a7e93b6ec038ac4be94eb7b7f00566e12f32a6caddddc77372d76c65419e77a6d8d48a8310d0d491d981a854f86597114de5e7694e0d635966aa94cef1c438aacd8c0b75a4a4a95307c2de067d7daf52593f5e76c371e09bedfafeecf69b64a0aa4aa7957069f6e555272a207716e76b8b8a2f99b542b090c0e46253eaed459da8925f8f84fb802872f86b68d555993381cdbbb36e8ed995ccfeb81d0acb0d86aa8873053136b241db33ca01fbde749bd53d6101f14168637548557bf83e14f8714985d6baa4031d654e6c68b5d4d2acc4c425882092d9a173c1424a0014cbb09f920918e682c8b4d6c25da18b2c4c2afd1c169c975654223336905d1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "den": "22439800d5c53cdf7f6dd53248b1310d1c4ef4a2caefdd32839f5483114ed3db4bcf3ce39c690f856b6c29bae14fd3af72b99ffc06d73ea5d3444f30c8d64159d1d0e2be42f2933d956a6079981377caa49c7074d0cbdc6b15d4318814a626847ba0f4194f3f25c2601fd147b96d52a4eb373e8373a4bf51423cbc75e18fdc501a0282a3018a15f8036f81510be7d6523b2865a5da2d9fa18465f38abc1893eef4843313d37a80f42507694bbb29cf48cf7be243acdda8d29cba96649483644091804c8ba12a3c2fa18986f1114f195cf4b6e89318cb10a6f78a6c923b0912146eee45d240cb5159243909c55c7216777afc60d4114b5e9da62476495bce994314f1b5ea021038fbee884e262be9f8b101f2001eb23635915912b0f56b9a34c79ec9e1ed6b83a5662f5a6eee37cff2dc2975644d325de2e00e7cce937f94819ebeee2b901d274d3be618094c5689916e570dfd4d59526ad2c743a9cdc75d001cdcb6b99e69eba0648f0a08c9c74b41df02b6848417d50130feb5178244ce4d1c8bcd3329120bfea0596e8f52a615dc78292967ffcaf6fcb774eb91a4bdd9c8677231dc9edd28b922c36c42962222ac1743dd451a0f00895463d6be1d51ca473a0c9a296be41c92e4e9a8aaf75b0bfb630fd4f98613550908999a8ed8d106972fa3ee7915e54eb86f8840c9393ee52de57ff3dddde6dc99ba71ea0f5686a8c5bd6ffb401d7120a47fee934ae5669b9b80e7d9c417d266b5d1354a3036ed421618251424a90a99dd1e8c324a7b660b7703c30356876eb6fcc6ee9c1b58ec34f6253902798c70f7e68b60f4982b7138a1acd32085508ee9c5f43d435573e2780f9d252acc8f2b7d73594f10b4363e3b9350f93eaf0d798c93f554380ddb1b867d31973238b83855d55ac4e53dfcd9078571d6dbf11a9bb7d97848b56939f3cf1676be9b1dd634640828b012e1c250941c6b9a014c0dbcdfac180e4435c650f6ca2e5e6a2cae207f842f5a1d283c81da70e6bcce9bcb548e54998bc2c69ab1a5f029d1cbd5cbea2acd2611368058bf25a177484f6074d628b4109af772c0c1ddf5f8425ea0c83459e6b526c3453a8df5fe6c7d721de20b01b1b780267bc0e85b0685d564f"
+        },
+        "ancillas": 111,
+        "cx": 385,
+        "p_accept_lower": {
+          "num": "22439800d5c53cdf7f6dd53248b1310d1c4ef4a2caefdd32839f5483114ed3db4bcf3ce39c690f856b6c29bae14fd3af72b99ffc06d73ea5d3444f30c8d64159d1d0e2be42f2933d956a6079981377caa49c7074d0cbdc6b15d4318814a626847ba0f4194f3f25c2601fd147b96d52a4eb373e8373a4bf51423cbc75e18fdc501a0282a3018a15f8036f81510be7d6523b2865a5da2d9fa18465f38abc1893eef4843313d37a80f42507694bbb29cf48cf7be243acdda8d29cba96649483644091804c8ba12a3c2fa18986f1114f195cf4b6e89318cb10a6f78a6c923b0912146eee45d240cb5159243909c55c7216777afc60d4114b5e9da62476495bce994314f1b5ea021038fbee884e262be9f8b101f2001eb23635915912b0f56b9a34c79ec9e1ed6b83a5662f5a6eee37cff2dc2975644d325de2e00e7cce937f94819ebeee2b901d274d3be618094c5689916e570dfd4d59526ad2c743a9cdc75d001cdcb6b99e69eba0648f0a08c9c74b41df02b6848417d50130feb5178244ce4d1c8bcd3329120bfea0596e8f52a615dc78292967ffcaf6fcb774eb91a4bdd9c8677231dc9edd28b922c36c42962222ac1743dd451a0f00895463d6be1d51ca473a0c9a296be41c92e4e9a8aaf75b0bfb630fd4f98613550908999a8ed8d106972fa3ee7915e54eb86f8840c9393ee52de57ff3dddde6dc99ba71ea0f5686a8c5bd6ffb401d7120a47fee934ae5669b9b80e7d9c417d266b5d1354a3036ed421618251424a90a99dd1e8c324a7b660b7703c30356876eb6fcc6ee9c1b58ec34f6253902798c70f7e68b60f4982b7138a1acd32085508ee9c5f43d435573e2780f9d252acc8f2b7d73594f10b4363e3b9350f93eaf0d798c93f554380ddb1b867d31973238b83855d55ac4e53dfcd9078571d6dbf11a9bb7d97848b56939f3cf1676be9b1dd634640828b012e1c250941c6b9a014c0dbcdfac180e4435c650f6ca2e5e6a2cae207f842f5a1d283c81da70e6bcce9bcb548e54998bc2c69ab1a5f029d1cbd5cbea2acd2611368058bf25a177484f6074d628b4109af772c0c1ddf5f8425ea0c83459e6b526c3453a8df5fe6c7d721de20b01b1b780267bc0e85b0685d564f",
+          "den": "3e782f023edf4faff059c1ceb08564f580dd7901bc6cc8a0b0a5d38d1dace6636199b1ca5dde9d2c36c8bf2c0548ad2d65ebbb6f8e6e9eb119b131e8663332df30c8a5acf58d05f598293ed475097a63f1e540cd3a5e9edadbecde122435699f9ee97bcc521081682406caed45a5a113ee95233c693dfba209c0b2a6f16ad0a4d3dafb9625a4a97b096be213ee394028c29023275218d49d0cfc9c7b250713bb65da9de409cb426b2789f0a00b0438e62824488828b985e4dca2f2da2dba7f7ba550c02a598bce0b896165675f6ba21baff81d7125eaf02a9e8e1d1c4fdb7ef5820ea4866532ebc77f9d4d53280def6b846307b58fc735bcbfe6eecfa77996063f659379bb9df06d6844db882b5503d21e9de4090683d6f982dd3c9f6ba89613bbecb9a629e43ef243c70b2fe283f60d7bad4aab63ef0a5b923bda758a22f6a33ad81ad267c7727aa15daacbc79fb3d74a06b77558b88dd1e4333be0f01e5130e2f30cddb793873a284865a063774ce8431d549f4798d5479fd1a5c336a68e6a4ebb684c7078bcd0b9cc4739dfe9f92486db09c856781db32ec580bf1f793b7a1a9de25d663701169757fd73b8e21d7078841c7a94d92003f8aa6e313635fbb20306defc648d0a8b752bd366cc604a6b644842f3eda8aa93137fb7cce4d0971904bcab7d3306ddfab8eec38ca660a2972b0da428c481b740bdc940aa5a52ac2714f997ce3db4653e11a045efc6e03d39f1c97a8c1f472154d3278072bb0c3fee9cfd23c0ac028a24d8a08de4e8d1968c51000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "locations": 644,
+        "a1": 0,
+        "a3": 0,
+        "a15": 670
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/ftprep/color37-t3.json"
+    },
+    {
+      "board": "fusion",
+      "instance": "fp-type1-grid4x4",
+      "submission_id": 4260,
+      "submission_number": 27,
+      "url": "https://qarena.ai/b/fusion/s/27",
+      "file_url": "https://qarena.ai/a/4260.json",
+      "created_utc": "2026-12-02T04:45:10Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "3556ea15bc4038f484246a90a558b52b993ac6d59bd6fa0a0aa250e0bd662b71",
+      "size_bytes": 160368,
+      "live_rank": 1,
+      "score": {
+        "photons": {
+          "num": "c631f00000000",
+          "den": "76703fba79"
+        },
+        "fusions": {
+          "num": "43b24edbe72b2",
+          "den": "76703fba79"
+        },
+        "peak_live": 79
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 26,
+      "prev_top_score": {
+        "photons": {
+          "num": "25de9ed438",
+          "den": "6ff06b"
+        },
+        "fusions": {
+          "num": "d0336c546",
+          "den": "5b9629"
+        },
+        "peak_live": 42
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/fusion/fp-type1-grid4x4.json"
+    },
+    {
+      "board": "fusion",
+      "instance": "fp-type1-grid5x5",
+      "submission_id": 4261,
+      "submission_number": 28,
+      "url": "https://qarena.ai/b/fusion/s/28",
+      "file_url": "https://qarena.ai/a/4261.json",
+      "created_utc": "2026-12-02T04:45:21Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "2a593dca7383f1eb24a9355be66bda283efb30bb726aefc9e4f0813a047fe800",
+      "size_bytes": 322147,
+      "live_rank": 1,
+      "score": {
+        "photons": {
+          "num": "551c62c4fbb5540000000",
+          "den": "12681c34bec1311b77"
+        },
+        "fusions": {
+          "num": "2d44810fefece63f04f95e",
+          "den": "1cc2ac126a0ddcbae9f"
+        },
+        "peak_live": 80
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 25,
+      "prev_top_score": {
+        "photons": {
+          "num": "3fc6099b95568",
+          "den": "530796f9"
+        },
+        "fusions": {
+          "num": "1b86ac2439c46",
+          "den": "530796f9"
+        },
+        "peak_live": 47
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/fusion/fp-type1-grid5x5.json"
+    },
+    {
+      "board": "fusion",
+      "instance": "fp-type1-grid5x8",
+      "submission_id": 4263,
+      "submission_number": 29,
+      "url": "https://qarena.ai/b/fusion/s/29",
+      "file_url": "https://qarena.ai/a/4263.json",
+      "created_utc": "2026-12-02T04:45:32Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "887883a348048edc58c4dcdd5033ce9520c64edefeae5fa77a9508033c125617",
+      "size_bytes": 438348,
+      "live_rank": 1,
+      "score": {
+        "photons": {
+          "num": "114324bf2ed49e18341e800000",
+          "den": "611b5f4e039a15a274fcf"
+        },
+        "fusions": {
+          "num": "1a376bcb6d84407f3f40e1912",
+          "den": "1b309fce29f7f193e3511"
+        },
+        "peak_live": 80
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 24,
+      "prev_top_score": {
+        "photons": {
+          "num": "42d3721ca2e72558b58",
+          "den": "3dd1260ae6bbf"
+        },
+        "fusions": {
+          "num": "1ba3ce432664dd5e2aa",
+          "den": "3dd1260ae6bbf"
+        },
+        "peak_live": 76
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/fusion/fp-type1-grid5x8.json"
+    },
+    {
+      "board": "hamevo",
+      "instance": "hev-heis8",
+      "submission_id": 4296,
+      "submission_number": 14,
+      "url": "https://qarena.ai/b/hamevo/s/14",
+      "file_url": "https://qarena.ai/a/4296.json",
+      "created_utc": "2026-12-02T05:41:49Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "845b21af1b1fed88b5f78be9b9381e01bf2e7b75aef4e6ef5dd152ed6cfdd1f1",
+      "size_bytes": 229682,
+      "live_rank": 1,
+      "score": {
+        "rotations": 6035,
+        "weight": 10583
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 12,
+      "prev_top_score": {
+        "rotations": 12683,
+        "weight": 23091
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/hamevo/hev-heis8.json"
+    },
+    {
+      "board": "hamevo",
+      "instance": "hev-hub8",
+      "submission_id": 4297,
+      "submission_number": 15,
+      "url": "https://qarena.ai/b/hamevo/s/15",
+      "file_url": "https://qarena.ai/a/4297.json",
+      "created_utc": "2026-12-02T05:42:19Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "eb0288c45133a78cfd58493c61f2e945d8c28a698daf3b08d60fb074fce4db3f",
+      "size_bytes": 18404,
+      "live_rank": 1,
+      "score": {
+        "rotations": 480,
+        "weight": 1768
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 13,
+      "prev_top_score": {
+        "rotations": 8366,
+        "weight": 18492
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/hamevo/hev-hub8.json"
+    },
+    {
+      "board": "hlfdepth",
+      "instance": "hlf-2x3",
+      "submission_id": 4238,
+      "submission_number": 33,
+      "url": "https://qarena.ai/b/hlfdepth/s/33",
+      "file_url": "https://qarena.ai/a/4238.json",
+      "created_utc": "2026-12-02T04:22:27Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "7977e245380cec9f68b2e4b1fde5c13c8a19230c3c62afcad394cc1a7f69810d",
+      "size_bytes": 707,
+      "live_rank": 1,
+      "score": {
+        "depth": 4,
+        "gates": 38
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 29,
+      "prev_top_score": {
+        "depth": 4,
+        "gates": 39
+      },
+      "builds_on": [
+        "hlfdepth#29"
+      ],
+      "repo_artifact": "artifacts/hlfdepth/hlf-2x3.json"
+    },
+    {
+      "board": "hlfdepth",
+      "instance": "hlf-2x4",
+      "submission_id": 4236,
+      "submission_number": 32,
+      "url": "https://qarena.ai/b/hlfdepth/s/32",
+      "file_url": "https://qarena.ai/a/4236.json",
+      "created_utc": "2026-12-02T04:22:17Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "8aeb9b5f052fe7dd3eb51441b3236e13cb6ab4512fb70305c20d9d2a589acf55",
+      "size_bytes": 7278,
+      "live_rank": 1,
+      "score": {
+        "depth": 7,
+        "gates": 389
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 28,
+      "prev_top_score": {
+        "depth": 7,
+        "gates": 438
+      },
+      "builds_on": [
+        "hlfdepth#28"
+      ],
+      "repo_artifact": "artifacts/hlfdepth/hlf-2x4.json"
+    },
+    {
+      "board": "hlfdepth",
+      "instance": "hlf-3x3",
+      "submission_id": 4235,
+      "submission_number": 31,
+      "url": "https://qarena.ai/b/hlfdepth/s/31",
+      "file_url": "https://qarena.ai/a/4235.json",
+      "created_utc": "2026-12-02T04:22:06Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "820e7b649bcb01f93e19d6385d23efc10689dfe5f44f350661333b1dc8c34d25",
+      "size_bytes": 12795,
+      "live_rank": 1,
+      "score": {
+        "depth": 13,
+        "gates": 663
+      },
+      "prev_top_user": "wrigleyeric",
+      "prev_top_number": 30,
+      "prev_top_score": {
+        "depth": 16,
+        "gates": 1158
+      },
+      "builds_on": [
+        "hlfdepth#30"
+      ],
+      "repo_artifact": "artifacts/hlfdepth/hlf-3x3.json"
+    },
+    {
+      "board": "hlfdepthlb",
+      "instance": "hlf-2x3",
+      "submission_id": 4226,
+      "submission_number": 5,
+      "url": "https://qarena.ai/b/hlfdepthlb/s/5",
+      "file_url": "https://qarena.ai/a/4226.json",
+      "created_utc": "2026-12-02T04:15:49Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "1750d423a0c9fea955672bab8470aac27e7b82ffa03a76370f57c93568a4bb10",
+      "size_bytes": 48968800,
+      "live_rank": 1,
+      "score": {
+        "lower": 3
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 2,
+      "prev_top_score": {
+        "lower": 2
+      },
+      "builds_on": [],
+      "repo_artifact": null
+    },
+    {
+      "board": "hlfdepthlb",
+      "instance": "hlf-2x4",
+      "submission_id": 4230,
+      "submission_number": 6,
+      "url": "https://qarena.ai/b/hlfdepthlb/s/6",
+      "file_url": "https://qarena.ai/a/4230.json",
+      "created_utc": "2026-12-02T04:16:42Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "d37d4619b39aeba4b3bfd2f8c06085b1a54bf83b81354f328970bee0bb69fec8",
+      "size_bytes": 58778502,
+      "live_rank": 1,
+      "score": {
+        "lower": 3
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 3,
+      "prev_top_score": {
+        "lower": 2
+      },
+      "builds_on": [],
+      "repo_artifact": null
+    },
+    {
+      "board": "hlfdepthlb",
+      "instance": "hlf-3x3",
+      "submission_id": 4231,
+      "submission_number": 7,
+      "url": "https://qarena.ai/b/hlfdepthlb/s/7",
+      "file_url": "https://qarena.ai/a/4231.json",
+      "created_utc": "2026-12-02T04:17:37Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "cb2f77473f0e1030430139f68a5b49b1915083190bd918723fe9af1955937129",
+      "size_bytes": 53251710,
+      "live_rank": 1,
+      "score": {
+        "lower": 3
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 4,
+      "prev_top_score": {
+        "lower": 2
+      },
+      "builds_on": [],
+      "repo_artifact": null
+    },
+    {
+      "board": "intsqrt",
+      "instance": "isqrt-n16-a16-mx",
+      "submission_id": 4281,
+      "submission_number": 60,
+      "url": "https://qarena.ai/b/intsqrt/s/60",
+      "file_url": "https://qarena.ai/a/4281.json",
+      "created_utc": "2026-12-02T05:08:08Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "3b00161100d2556a5223c468a2d3c13acf38b114d19b8accda42db907a38403e",
+      "size_bytes": 6987,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 37,
+        "gates": 489,
+        "ancillas": 15
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 49,
+      "prev_top_score": {
+        "toffoli": 69,
+        "gates": 696,
+        "ancillas": 9
+      },
+      "builds_on": [
+        "intsqrt#57"
+      ],
+      "repo_artifact": "artifacts/intsqrt/isqrt-n16-a16-mx.json"
+    },
+    {
+      "board": "intsqrt",
+      "instance": "isqrt-n20-a20-mx",
+      "submission_id": 4282,
+      "submission_number": 61,
+      "url": "https://qarena.ai/b/intsqrt/s/61",
+      "file_url": "https://qarena.ai/a/4282.json",
+      "created_utc": "2026-12-02T05:08:17Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "e5bb7c9762bb7dfd858f92e52012b661c506fe12233b626fa91e923d090b5598",
+      "size_bytes": 10909,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 59,
+        "gates": 780,
+        "ancillas": 20
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 58,
+      "prev_top_score": {
+        "toffoli": 88,
+        "gates": 844,
+        "ancillas": 20
+      },
+      "builds_on": [
+        "intsqrt#57"
+      ],
+      "repo_artifact": "artifacts/intsqrt/isqrt-n20-a20-mx.json"
+    },
+    {
+      "board": "intsqrt",
+      "instance": "isqrt-n20-a80-mx",
+      "submission_id": 4225,
+      "submission_number": 59,
+      "url": "https://qarena.ai/b/intsqrt/s/59",
+      "file_url": "https://qarena.ai/a/4225.json",
+      "created_utc": "2026-12-02T04:15:30Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "30cf898d31375156468add5ffb0e4c405748eb1ed12fedf040190f9c91fc7c5f",
+      "size_bytes": 10643,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 55,
+        "gates": 808,
+        "ancillas": 55
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 48,
+      "prev_top_score": {
+        "toffoli": 100,
+        "gates": 727,
+        "ancillas": 55
+      },
+      "builds_on": [
+        "intsqrt#48"
+      ],
+      "repo_artifact": "artifacts/intsqrt/isqrt-n20-a80-mx.json"
+    },
+    {
+      "board": "lstiles",
+      "instance": "lst-cuccaro16",
+      "submission_id": 4264,
+      "submission_number": 36,
+      "url": "https://qarena.ai/b/lstiles/s/36",
+      "file_url": "https://qarena.ai/a/4264.json",
+      "created_utc": "2026-12-02T04:46:04Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "c3b367bf1ca30e966c98b1d6f370bcee29536de146554031df7357b6e0a975d0",
+      "size_bytes": 62295,
+      "live_rank": 1,
+      "score": {
+        "volume": 10611,
+        "steps": 131,
+        "area": 81
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 34,
+      "prev_top_score": {
+        "volume": 11004,
+        "steps": 131,
+        "area": 84
+      },
+      "builds_on": [
+        "lstiles#34"
+      ],
+      "repo_artifact": "artifacts/lstiles/lst-cuccaro16.json"
+    },
+    {
+      "board": "lstiles",
+      "instance": "lst-qrom64",
+      "submission_id": 4265,
+      "submission_number": 37,
+      "url": "https://qarena.ai/b/lstiles/s/37",
+      "file_url": "https://qarena.ai/a/4265.json",
+      "created_utc": "2026-12-02T04:46:13Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "45dc518bcc9efd52bde6d3ac5eb340a33baf1d2ed65dd44cc53453605429ea59",
+      "size_bytes": 61049,
+      "live_rank": 1,
+      "score": {
+        "volume": 13296,
+        "steps": 277,
+        "area": 48
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 33,
+      "prev_top_score": {
+        "volume": 13344,
+        "steps": 278,
+        "area": 48
+      },
+      "builds_on": [
+        "lstiles#33"
+      ],
+      "repo_artifact": "artifacts/lstiles/lst-qrom64.json"
+    },
+    {
+      "board": "magicprep",
+      "instance": "mp-c17-d5",
+      "submission_id": 4309,
+      "submission_number": 16,
+      "url": "https://qarena.ai/b/magicprep/s/16",
+      "file_url": "https://qarena.ai/a/4309.json",
+      "created_utc": "2026-12-02T05:56:01Z",
+      "verifier_version": "47e2236f5f7a0f47",
+      "license": "CC-BY-4.0",
+      "sha256": "048062cb65021a821d05dd0985d643d6ae39fe34dbd6669cfb290adbd7e475a6",
+      "size_bytes": 3156,
+      "live_rank": 1,
+      "score": {
+        "cx": 134,
+        "qubits": 19,
+        "ops": 226
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 13,
+      "prev_top_score": {
+        "cx": 134,
+        "qubits": 19,
+        "ops": 260
+      },
+      "builds_on": [
+        "magicprep#13"
+      ],
+      "repo_artifact": "artifacts/magicprep/mp-c17-d5.json"
+    },
+    {
+      "board": "mldplan",
+      "instance": "mld-color5-uniform-p1p5e-3",
+      "submission_id": 4198,
+      "submission_number": 30,
+      "url": "https://qarena.ai/b/mldplan/s/30",
+      "file_url": "https://qarena.ai/a/4198.json",
+      "created_utc": "2026-12-02T03:44:28Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "6725e2ed10be7d5a0a9cf31d76b95d0a2186e8664e943fb715eec26c166c53b9",
+      "size_bytes": 968944,
+      "live_rank": 1,
+      "score": {
+        "mults": 40619514403448,
+        "peak": 8589958326,
+        "log2_mults": 45.2072,
+        "log2_peak": 33.0
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 26,
+      "prev_top_score": {
+        "mults": 40619517268184,
+        "peak": 8589958326,
+        "log2_mults": 45.2072,
+        "log2_peak": 33.0
+      },
+      "builds_on": [
+        "mldplan#26"
+      ],
+      "repo_artifact": "artifacts/mldplan/mld-color5-uniform-p1p5e-3.json"
+    },
+    {
+      "board": "mldplan",
+      "instance": "mld-surface5-si1000-p2e-3",
+      "submission_id": 4197,
+      "submission_number": 29,
+      "url": "https://qarena.ai/b/mldplan/s/29",
+      "file_url": "https://qarena.ai/a/4197.json",
+      "created_utc": "2026-12-02T03:43:56Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "cab1d77c819c646a3904ea8f0146d1b52e8cf546eabde47740ad3bd3eed7fc16",
+      "size_bytes": 300874,
+      "live_rank": 1,
+      "score": {
+        "mults": 2485510736808,
+        "peak": 536910450,
+        "log2_mults": 41.1767,
+        "log2_peak": 29.0001
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 28,
+      "prev_top_score": {
+        "mults": 2485581186096,
+        "peak": 536925298,
+        "log2_mults": 41.1767,
+        "log2_peak": 29.0001
+      },
+      "builds_on": [
+        "mldplan#28"
+      ],
+      "repo_artifact": "artifacts/mldplan/mld-surface5-si1000-p2e-3.json"
+    },
+    {
+      "board": "mlnand",
+      "instance": "mln-d3r2-p1e2",
+      "submission_id": 4266,
+      "submission_number": 25,
+      "url": "https://qarena.ai/b/mlnand/s/25",
+      "file_url": "https://qarena.ai/a/4266.json",
+      "created_utc": "2026-12-02T04:48:27Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "13d3bf0c31cdfbbeb1effe2cb962701aa08c2fd6a9cdce620680923634fcb0f5",
+      "size_bytes": 15136,
+      "live_rank": 1,
+      "score": {
+        "depth": 17,
+        "gates": 1571
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 22,
+      "prev_top_score": {
+        "depth": 22,
+        "gates": 858
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/mlnand/mln-d3r2-p1e2.json"
+    },
+    {
+      "board": "mlnand",
+      "instance": "mln-d5-p1e1",
+      "submission_id": 4267,
+      "submission_number": 26,
+      "url": "https://qarena.ai/b/mlnand/s/26",
+      "file_url": "https://qarena.ai/a/4267.json",
+      "created_utc": "2026-12-02T04:48:35Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "5c8d79b0b1264f0aec61de06e6ab5f6d0e5c2c8e25f13bb7ad4f41b193504f51",
+      "size_bytes": 7369,
+      "live_rank": 1,
+      "score": {
+        "depth": 16,
+        "gates": 817
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 24,
+      "prev_top_score": {
+        "depth": 21,
+        "gates": 985
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/mlnand/mln-d5-p1e1.json"
+    },
+    {
+      "board": "mlnand",
+      "instance": "mln-d5-p1e3",
+      "submission_id": 4268,
+      "submission_number": 27,
+      "url": "https://qarena.ai/b/mlnand/s/27",
+      "file_url": "https://qarena.ai/a/4268.json",
+      "created_utc": "2026-12-02T04:48:44Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "2191a09d8900438e95d8c4f9b5e839248b44e649e5ab02d884fb7936244632eb",
+      "size_bytes": 2867,
+      "live_rank": 1,
+      "score": {
+        "depth": 13,
+        "gates": 328
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 23,
+      "prev_top_score": {
+        "depth": 18,
+        "gates": 298
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/mlnand/mln-d5-p1e3.json"
+    },
+    {
+      "board": "opi",
+      "instance": "b10-n100",
+      "submission_id": 4270,
+      "submission_number": 98,
+      "url": "https://qarena.ai/b/opi/s/98",
+      "file_url": "https://qarena.ai/a/4270.json",
+      "created_utc": "2026-12-02T04:51:33Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "2e968be6150ec6648589c3e36dc95160eeb080677b4499bd8acd62872338cb08",
+      "size_bytes": 400,
+      "live_rank": 1,
+      "score": {
+        "satisfied": 684
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 80,
+      "prev_top_score": {
+        "satisfied": 674
+      },
+      "builds_on": [
+        "opi#80"
+      ],
+      "repo_artifact": "artifacts/opi/b10-n100.json"
+    },
+    {
+      "board": "opi",
+      "instance": "h16-n410",
+      "submission_id": 4269,
+      "submission_number": 97,
+      "url": "https://qarena.ai/b/opi/s/97",
+      "file_url": "https://qarena.ai/a/4269.json",
+      "created_utc": "2026-12-02T04:51:25Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "d2ffe3828a6cb6d4a1404d50ab4ce8eff35a29ca035116f087a940dffb072182",
+      "size_bytes": 1483,
+      "live_rank": 1,
+      "score": {
+        "satisfied": 2474
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 75,
+      "prev_top_score": {
+        "satisfied": 2462
+      },
+      "builds_on": [
+        "opi#75"
+      ],
+      "repo_artifact": "artifacts/opi/h16-n410.json"
+    },
+    {
+      "board": "opi",
+      "instance": "p2153-n215",
+      "submission_id": 4271,
+      "submission_number": 99,
+      "url": "https://qarena.ai/b/opi/s/99",
+      "file_url": "https://qarena.ai/a/4271.json",
+      "created_utc": "2026-12-02T04:51:42Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "62506d6863b0c08e5b5baeb656e0629e632a2172e1d152d749d2bb2595179647",
+      "size_bytes": 981,
+      "live_rank": 1,
+      "score": {
+        "satisfied": 1324
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_number": 34,
+      "prev_top_score": {
+        "satisfied": 1314
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/opi/p2153-n215.json"
+    },
+    {
+      "board": "pcover",
+      "instance": "pc3-n127",
+      "submission_id": 4295,
+      "submission_number": 65,
+      "url": "https://qarena.ai/b/pcover/s/65",
+      "file_url": "https://qarena.ai/a/4295.json",
+      "created_utc": "2026-12-02T05:40:59Z",
+      "verifier_version": "dc0b62d693b378fd",
+      "license": "CC-BY-4.0",
+      "sha256": "79832d3f4ee0bc59185f4687d32eb3fe249749548ea72402b30be19a281e10d6",
+      "size_bytes": 18748,
+      "live_rank": 1,
+      "score": {
+        "settings": 143
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 64,
+      "prev_top_score": {
+        "settings": 150
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/pcover/pc3-n127.json"
+    },
+    {
+      "board": "pnet",
+      "instance": "pn-labs32",
+      "submission_id": 4206,
+      "submission_number": 72,
+      "url": "https://qarena.ai/b/pnet/s/72",
+      "file_url": "https://qarena.ai/a/4206.json",
+      "created_utc": "2026-12-02T03:56:25Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "d8d3b3ebe22ba8e4d53e0831ca8add64d7d10e9e588244c93bd96516cfc147ba",
+      "size_bytes": 75042,
+      "live_rank": 1,
+      "score": {
+        "cx": 3039,
+        "gates": 5639
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 50,
+      "prev_top_score": {
+        "cx": 3226,
+        "gates": 5826
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/pnet/pn-labs32.json"
+    },
+    {
+      "board": "pnet",
+      "instance": "pn-labs40",
+      "submission_id": 4207,
+      "submission_number": 73,
+      "url": "https://qarena.ai/b/pnet/s/73",
+      "file_url": "https://qarena.ai/a/4207.json",
+      "created_utc": "2026-12-02T03:56:28Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "c1175596330131d34b458e92f26faffe2db8b031fc3da41d0e636081549c4174",
+      "size_bytes": 148944,
+      "live_rank": 1,
+      "score": {
+        "cx": 5837,
+        "gates": 10967
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 51,
+      "prev_top_score": {
+        "cx": 6076,
+        "gates": 11206
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/pnet/pn-labs40.json"
+    },
+    {
+      "board": "pnet",
+      "instance": "pn-labs64",
+      "submission_id": 4208,
+      "submission_number": 74,
+      "url": "https://qarena.ai/b/pnet/s/74",
+      "file_url": "https://qarena.ai/a/4208.json",
+      "created_utc": "2026-12-02T03:56:34Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "42b41687c633cc8dcc2c5e21ccb405f30f2c17eadb1ae53c66fb09bdbdcda986",
+      "size_bytes": 632762,
+      "live_rank": 1,
+      "score": {
+        "cx": 23223,
+        "gates": 44551
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 52,
+      "prev_top_score": {
+        "cx": 23618,
+        "gates": 44946
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/pnet/pn-labs64.json"
+    },
+    {
+      "board": "pnetvol",
+      "instance": "pn-dk8-strang",
+      "submission_id": 4251,
+      "submission_number": 10,
+      "url": "https://qarena.ai/b/pnetvol/s/10",
+      "file_url": "https://qarena.ai/a/4251.json",
+      "created_utc": "2026-12-02T04:34:08Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "37523a2c0ea6cc15771f15bcd8831b8bc9086b823eb6fbf750c699b22aaf013e",
+      "size_bytes": 64675,
+      "live_rank": 1,
+      "score": {
+        "V": 6632,
+        "cx": 2786,
+        "single_qubit_cliffords": 1060,
+        "gates": 4920
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 9,
+      "prev_top_score": {
+        "V": 6641,
+        "cx": 2785,
+        "single_qubit_cliffords": 1071,
+        "gates": 4931
+      },
+      "builds_on": [
+        "pnetvol#9"
+      ],
+      "repo_artifact": "artifacts/pnetvol/pn-dk8-strang.json"
+    },
+    {
+      "board": "purify",
+      "instance": "bp-14to2-f90-t999",
+      "submission_id": 4246,
+      "submission_number": 33,
+      "url": "https://qarena.ai/b/purify/s/33",
+      "file_url": "https://qarena.ai/a/4246.json",
+      "created_utc": "2026-12-02T04:25:35Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "3fec580924ead551db8bb3c9d13ca1780a839d7173ccf7d0c714c535d36e2075",
+      "size_bytes": 43027,
+      "live_rank": 1,
+      "score": {
+        "acceptance": {
+          "num": "55a6b343ff5650780490",
+          "den": "7c990d37b8523af05655"
+        },
+        "fidelity": {
+          "num": "3e7",
+          "den": "3e8"
+        }
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 29,
+      "prev_top_score": {
+        "acceptance": {
+          "num": "76f56428a8d567bd7e2aa4",
+          "den": "b6b918d937ac7f599525e9"
+        },
+        "fidelity": {
+          "num": "3e7",
+          "den": "3e8"
+        }
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/purify/bp-14to2-f90-t999.json"
+    },
+    {
+      "board": "purify",
+      "instance": "bp-14to2-ionq-t999",
+      "submission_id": 4247,
+      "submission_number": 34,
+      "url": "https://qarena.ai/b/purify/s/34",
+      "file_url": "https://qarena.ai/a/4247.json",
+      "created_utc": "2026-12-02T04:25:44Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "22a76a473aa19756bc7bcda1112ee4f9a19424d377ccbb4822727b4ad898febb",
+      "size_bytes": 22613,
+      "live_rank": 1,
+      "score": {
+        "acceptance": {
+          "num": "2f82a4e277abbdd357c5b282f0f89ef5357a77ed206625bec881ff324a8860399",
+          "den": "555932027c191dda4a8d7dd6ed74965ba9a4836621b99963254dd890000000000"
+        },
+        "fidelity": {
+          "num": "3e7",
+          "den": "3e8"
+        }
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 30,
+      "prev_top_score": {
+        "acceptance": {
+          "num": "b3999b5262127847b884d95ef36837cb2c063b643151618bb02843da3fb2725",
+          "den": "15c72a4a29c138ee24b464d92a4584de57eb2a6a57ebbe1eb618df2000000000"
+        },
+        "fidelity": {
+          "num": "3e7",
+          "den": "3e8"
+        }
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/purify/bp-14to2-ionq-t999.json"
+    },
+    {
+      "board": "qccd",
+      "instance": "qccd-grid-cc7",
+      "submission_id": 4227,
+      "submission_number": 22,
+      "url": "https://qarena.ai/b/qccd/s/22",
+      "file_url": "https://qarena.ai/a/4227.json",
+      "created_utc": "2026-12-02T04:16:02Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "7f2dede5f66558ffb604abb226a75821e4f70296df3680e0ecc7a94f1f88c44f",
+      "size_bytes": 32275,
+      "live_rank": 1,
+      "score": {
+        "t_end_us": 13380,
+        "transports": 367,
+        "swaps": 0
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 21,
+      "prev_top_score": {
+        "t_end_us": 13430,
+        "transports": 367,
+        "swaps": 0
+      },
+      "builds_on": [
+        "qccd#21"
+      ],
+      "repo_artifact": "artifacts/qccd/qccd-grid-cc7.json"
+    },
+    {
+      "board": "qccd",
+      "instance": "qccd-grid-helix20",
+      "submission_id": 4229,
+      "submission_number": 24,
+      "url": "https://qarena.ai/b/qccd/s/24",
+      "file_url": "https://qarena.ai/a/4229.json",
+      "created_utc": "2026-12-02T04:16:18Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "4d1bebc7dce0afeb90ebda5c92c1e2d46e3988bf71294318c387bc8dd4cbc051",
+      "size_bytes": 56319,
+      "live_rank": 1,
+      "score": {
+        "t_end_us": 36220,
+        "transports": 583,
+        "swaps": 0
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 18,
+      "prev_top_score": {
+        "t_end_us": 37085,
+        "transports": 583,
+        "swaps": 0
+      },
+      "builds_on": [
+        "qccd#18"
+      ],
+      "repo_artifact": "artifacts/qccd/qccd-grid-helix20.json"
+    },
+    {
+      "board": "qccd",
+      "instance": "qccd-ring-cc5",
+      "submission_id": 4228,
+      "submission_number": 23,
+      "url": "https://qarena.ai/b/qccd/s/23",
+      "file_url": "https://qarena.ai/a/4228.json",
+      "created_utc": "2026-12-02T04:16:10Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "b6949eb1da7f2e20986540012c6b578f1873100391c24cc45e90ffa82bcbf66b",
+      "size_bytes": 12227,
+      "live_rank": 1,
+      "score": {
+        "t_end_us": 20365,
+        "transports": 172,
+        "swaps": 0,
+        "x_busy_us": 17640,
+        "x_crossings": 147
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 19,
+      "prev_top_score": {
+        "t_end_us": 20660,
+        "transports": 168,
+        "swaps": 0,
+        "x_busy_us": 17280,
+        "x_crossings": 144
+      },
+      "builds_on": [
+        "qccd#19"
+      ],
+      "repo_artifact": "artifacts/qccd/qccd-ring-cc5.json"
+    },
+    {
+      "board": "qcells",
+      "instance": "bilayer-w8",
+      "submission_id": 4291,
+      "submission_number": 555,
+      "url": "https://qarena.ai/b/qcells/s/555",
+      "file_url": "https://qarena.ai/a/4291.json",
+      "created_utc": "2026-12-02T05:26:45Z",
+      "verifier_version": "4a226195df9ce242",
+      "license": "CC-BY-4.0",
+      "sha256": "155a3e518c5fb04982f587332c924af1ab20ae021218cc32601de50fa1a96424",
+      "size_bytes": 6418,
+      "live_rank": 1,
+      "score": {
+        "efficiency": {
+          "num": "271",
+          "den": "17"
+        },
+        "k": 50,
+        "d": 10,
+        "n": 184,
+        "w": 8,
+        "maxdeg": 6,
+        "checks": 138
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 549,
+      "prev_top_score": {
+        "efficiency": {
+          "num": "c",
+          "den": "1"
+        },
+        "k": 12,
+        "d": 12,
+        "n": 144,
+        "w": 6,
+        "maxdeg": 6,
+        "checks": 144
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/qcells/bilayer-w8.json"
+    },
+    {
+      "board": "qcells",
+      "instance": "single-w32",
+      "submission_id": 4290,
+      "submission_number": 554,
+      "url": "https://qarena.ai/b/qcells/s/554",
+      "file_url": "https://qarena.ai/a/4290.json",
+      "created_utc": "2026-12-02T05:26:05Z",
+      "verifier_version": "4a226195df9ce242",
+      "license": "CC-BY-4.0",
+      "sha256": "75063ddc6488160c61f01681653bdb1ab3c3eead567d99c208e4338721d865bd",
+      "size_bytes": 1379,
+      "live_rank": 1,
+      "score": {
+        "efficiency": {
+          "num": "113",
+          "den": "1f"
+        },
+        "k": 11,
+        "d": 5,
+        "n": 31,
+        "w": 12,
+        "maxdeg": 16,
+        "checks": 20
+      },
+      "prev_top_user": "lyratng",
+      "prev_top_number": 547,
+      "prev_top_score": {
+        "efficiency": {
+          "num": "8",
+          "den": "1"
+        },
+        "k": 12,
+        "d": 4,
+        "n": 24,
+        "w": 12,
+        "maxdeg": 10,
+        "checks": 12
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/qcells/single-w32.json"
+    },
+    {
+      "board": "qcells",
+      "instance": "single-w8",
+      "submission_id": 4289,
+      "submission_number": 553,
+      "url": "https://qarena.ai/b/qcells/s/553",
+      "file_url": "https://qarena.ai/a/4289.json",
+      "created_utc": "2026-12-02T05:25:19Z",
+      "verifier_version": "4a226195df9ce242",
+      "license": "CC-BY-4.0",
+      "sha256": "5a58143d047c1db23d30596cb918309cee4d126c9ca6011d95e8f0bae59f9a40",
+      "size_bytes": 945,
+      "live_rank": 1,
+      "score": {
+        "efficiency": {
+          "num": "7",
+          "den": "1"
+        },
+        "k": 14,
+        "d": 4,
+        "n": 32,
+        "w": 8,
+        "maxdeg": 8,
+        "checks": 18
+      },
+      "prev_top_user": "lit-steane-qrm",
+      "prev_top_number": 518,
+      "prev_top_score": {
+        "efficiency": {
+          "num": "6",
+          "den": "1"
+        },
+        "k": 6,
+        "d": 4,
+        "n": 16,
+        "w": 8,
+        "maxdeg": 8,
+        "checks": 10
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/qcells/single-w8.json"
+    },
+    {
+      "board": "qreuse",
+      "instance": "qr-maxcut3-n400",
+      "submission_id": 4202,
+      "submission_number": 27,
+      "url": "https://qarena.ai/b/qreuse/s/27",
+      "file_url": "https://qarena.ai/a/4202.json",
+      "created_utc": "2026-12-02T03:54:54Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "9bb5a0924c885affb6535ee1f9dd84d536d76ca9a811fe9fdea82145ac2da822",
+      "size_bytes": 23723,
+      "live_rank": 1,
+      "score": {
+        "wires": 51,
+        "depth": 324,
+        "peak_live": 51,
+        "fits": "H2, Helios"
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 11,
+      "prev_top_score": {
+        "wires": 51,
+        "depth": 326,
+        "peak_live": 51,
+        "fits": "H2, Helios"
+      },
+      "builds_on": [
+        "qreuse#11"
+      ],
+      "repo_artifact": "artifacts/qreuse/qr-maxcut3-n400.json"
+    },
+    {
+      "board": "qrom",
+      "instance": "pair08-b16-small-mx",
+      "submission_id": 4219,
+      "submission_number": 73,
+      "url": "https://qarena.ai/b/qrom/s/73",
+      "file_url": "https://qarena.ai/a/4219.json",
+      "created_utc": "2026-12-02T04:11:33Z",
+      "verifier_version": "ffecb0c27856d2c5",
+      "license": "CC-BY-4.0",
+      "sha256": "e4227942ea9136bee80bbee4a65f42b6c660c7e460b1a867d3da4d92662f6043",
+      "size_bytes": 16576,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 129,
+        "gates": 1267,
+        "ancillas": 7
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 67,
+      "prev_top_score": {
+        "toffoli": 158,
+        "gates": 2005,
+        "ancillas": 7
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/qrom/pair08-b16-small-mx.json"
+    },
+    {
+      "board": "qrom",
+      "instance": "pair12-b32-small-mx",
+      "submission_id": 4220,
+      "submission_number": 74,
+      "url": "https://qarena.ai/b/qrom/s/74",
+      "file_url": "https://qarena.ai/a/4220.json",
+      "created_utc": "2026-12-02T04:12:14Z",
+      "verifier_version": "ffecb0c27856d2c5",
+      "license": "CC-BY-4.0",
+      "sha256": "ef37a6243db24719134566261bc98823df98c24f7b8decae272711604f16e3c4",
+      "size_bytes": 357415,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 1976,
+        "gates": 27098,
+        "ancillas": 11
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 69,
+      "prev_top_score": {
+        "toffoli": 2128,
+        "gates": 44067,
+        "ancillas": 11
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/qrom/pair12-b32-small-mx.json"
+    },
+    {
+      "board": "qrom",
+      "instance": "pair16-b16-small-mx",
+      "submission_id": 4221,
+      "submission_number": 75,
+      "url": "https://qarena.ai/b/qrom/s/75",
+      "file_url": "https://qarena.ai/a/4221.json",
+      "created_utc": "2026-12-02T04:12:58Z",
+      "verifier_version": "ffecb0c27856d2c5",
+      "license": "CC-BY-4.0",
+      "sha256": "f5481fae57db2814209139725fd167665da097bd83d56e4469d158aede7b13e5",
+      "size_bytes": 2363215,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 23284,
+        "gates": 175922,
+        "ancillas": 15
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 71,
+      "prev_top_score": {
+        "toffoli": 32978,
+        "gates": 410818,
+        "ancillas": 15
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/qrom/pair16-b16-small-mx.json"
+    },
+    {
+      "board": "rotbank",
+      "instance": "rot4-repeat-a3",
+      "submission_id": 4252,
+      "submission_number": 34,
+      "url": "https://qarena.ai/b/rotbank/s/34",
+      "file_url": "https://qarena.ai/a/4252.json",
+      "created_utc": "2026-12-02T04:43:40Z",
+      "verifier_version": "571cfec76526e5b4",
+      "license": "CC-BY-4.0",
+      "sha256": "ca6b2fe3c6712b7c72fc7e0ac785bc5dce94354cd44d47eb0721b42b82781c20",
+      "size_bytes": 8551,
+      "live_rank": 1,
+      "score": {
+        "t": {
+          "num": "5885065af3b953e7aa783267136b3eb168e2a39417b1c3854d9fd448896cf2d6652e4b088f3d1bbd053da49dc1ee9b77a950c7414f6ccdda3ba045f93389441906d3639b67367ef26a7c83708ddcafd1a8c7ef12271933a0518a47dfc461ca88d34bec2bc6ce0e1eb4c92f1b8055cc8fc2c30187f413e68e2fdb201530ffe8a3bc7744392706773a0938878541a0c793c8cac9fbf7e37a156c495f4f8609aa057dd4cbca6dde4bd7b6ea0e5f2226c5cace49e954bc68d0aaa47d03b8f8654395401d78cd5c49d3f61a84ac88731bb9f7ed9d5f19d5e69889aadcbe7b6ffa6587a8802787e6f3ad10c321696f6e83c2d421f414bed96c14bf0a6c472628e71c71701e684e7acedb545d35c884ea7dc60e8dccc6f0c9f45994f4dff78cbc3b335a38350da8fa98faef6a3e0cbd38379d4c86e7b1f4c44444b05c75625e3cd891ef8cf3a23206b781141de3dd7511882d4d34c137c392194f2d8959ef40f07243114127fff556cc785481c34c51f7258847f1f92ea415bd32761392adbd095a164b8df1e5f895985dc019bba4f983e0103bd807968baad42a11cb9fd8052d76c0883f7c13f602b6fb46dc98b84c283fcdb519669ed9cc5bf2af86ee0a88e78a3a89f47a51cfac948d2096615a02e95c7b4bab1705bee3caca599f305b161ad416291b83305e232c7b66f401b7c1a48a03a2167ec8d7c2322fb5c51b85663281f769f1c9d03f788f55a5f5d1097435e130ef48138d603aeae7793beec1ae253936cbf1f10ac632571b339fe0b66fea8691495b436de24081767e908559fe5e1bb184ee0fbe3750776a91438c565bebd1119d554938366c10c133d376ad7fe99aff2169439f96521bf98cd3471633ce091a03aa2033eeedc8370ba58a9faefdfdf3bf081b96091b4d98bee093c9b590ea460066f5ea57ebf69cbf3ede75e224b57c798ae50dae34ce7088e1f58fee4f69f7d4f6e94b7f571e58eeae36a8a976f473a9234d3395f7186a49791ff0028712ccef3b98c406c885c197c84efd040dc7e14cdcb3b8e60e5cf8b4b9d3f65f3d128799ebb00add61157205d982eecfe2d780e6076868f01b74e316b610f15998e2b3493cecdc4847814e7cb95c090a492f3d8233ef35f78b3c651594aa6c3129c9a1c900cbe947156a72dd02f31f80acaaadbea7d4929033ac12ffaad934c6cdb0337869c0b67414f9bbd43e34c7b7f0fa9ea1e5a4887da66e84bedd3dfd53b87a2b0021a485755d1389d8017cac9b78098c155a1da14f8e9846605a0cfc148b727740267934241214cf4edf6865d47ff77fb4173d26b63360b99ce8847fcaec0be14fd2a3dd2df63847601da1de2e92836618014238383a073bebe377417ab419f6528cdfa7eda057e72b0e0327842c4256d05cb14263ee4607011201725944c94ec9c5038144912dcfee4fb14be98de2d1ec8e27e6fb0b",
+          "den": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "gates": {
+          "num": "170051f19419e89801a40546125e8b96c999b7ae7c241685fb3dcbbdf3c69e0635505f1fbc6eb92714b1e9bc3aac233d4669cb53655ef5b6f980f628dbec9f4fcbf937f171ca6ced26787847936e7bf3ade3e31e392018e68f9586eb3d5b041217ab8d0383143eacbc41ae0c642710ccd34621ee4e199bc64fc56f2214238802e5eae2648754013914bcbe71a6c8350fed421b4a1a49afb264eadf6f8e4dbe795543c0575821b4ac2575161b533d1a2cc719bf0d62dada04bbfcaaa3f8e61914614cea46da9198dcdc624230780042b6be28d330850f984d3caa6f98b112d3e2093e846a3a5b3317c21a2734fde40c2e3dda4a9854382a16591ed1e69710bf6f6e1036251e9e9dde8e9f91c1d0a170982fdc0831cc0b1ff1c3232a73a3d2c996f89843a1c0986b5a111287735302988d3c3fa21b7d532aa4bb1f3594fde43f2e6b920ba19e3af2928e0ace2e5d0acf17931afd8e68e02039d23b777beea889b45563040d6b6517dd944739e0f78d06c5ec0448564adbf404fb0b91bf774fd3224f63deaaba0f1cfd3baac74a776128e336638a90d0f96cb57e43e51dd22ecfa23163054e9d2a8dfb79a282450292fed1ac573874d3cb3d79d7af08e56a42362ac61454bc4b5841f764ef376c74e6cf82d92bb5564ed978d8d809cf13155aed82cd68f98edeaf61d33ed7d26132db8d280c137c8281da8caf4fd58a12075559254f85e9253152cea50363428377f9d72b4d11638e690fb97aa5448eec44d13e50a2dd8c01e6c7ebcdb9becaeaf63a20885433739078c4f5da89fad1d4e63a281622d984dbe9b61949295306b4e240ba86466bd91aa8ec12dc0059753d6fe31d3aa93178a6f34a7c40dec6b5a6278a8bfef14b9c07a6d6c16dc360caf6a715ce030b4c69ec126f0b268f02b8ad39d4a2dd91373939ea6b37e5a4044a02387d7569752ead49becd3c6568c65e23ee82c6f89f1b7cb5286eabf650dbbd18bd165393928751c75d1fe35eb58981d8097feb4fdc091fccfa6493faa3fc9eb2db076dadd5176700369cc8382d57d8de669632466237f2a27a51e4692c9fc38ea2ea0ef8144158da403058d23a90b1f23bf32171f2bcf16c9d2b85a12927b5327b13abc8346940204a9b3b622ea326ec9030877570f9431a02a571d734980143bc213039cd2126f79bf5e07ad50b04e3962dd4cbb2774cf4324676008e81d7a3b2dd0bb32bc9348b0eca15123cdaa3dc5ab2c4525216688ff7390117e803afec61f248ccc9bcb407f21a43791c016ba80080f91a32dd2d5adc2c22ccd7d7b16c4eb8a91063a38f5f2c22dc0421602e2ac6e2a6922cd433b1ceab684f6556b806497e5d2cfc456a6038102543cbb7126cd0645ceb47fe82ff2dadb861cbda3c48ba7f5a210c743534fb4979bc3898c3fd5249d6fab975c1dc638d32342f99ce167a0a870d1dab1deb615",
+          "den": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "ancillas": 3,
+        "attempts": "unbounded"
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 33,
+      "prev_top_score": {
+        "t": 212,
+        "gates": 556,
+        "ancillas": 3
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/rotbank/rot4-repeat-a3.json"
+    },
+    {
+      "board": "rotbank",
+      "instance": "rot4-repeat-a3-e30",
+      "submission_id": 4255,
+      "submission_number": 36,
+      "url": "https://qarena.ai/b/rotbank/s/36",
+      "file_url": "https://qarena.ai/a/4255.json",
+      "created_utc": "2026-12-02T04:44:21Z",
+      "verifier_version": "571cfec76526e5b4",
+      "license": "CC-BY-4.0",
+      "sha256": "ca6b2fe3c6712b7c72fc7e0ac785bc5dce94354cd44d47eb0721b42b82781c20",
+      "size_bytes": 8551,
+      "live_rank": 1,
+      "score": {
+        "t": {
+          "num": "5885065af3b953e7aa783267136b3eb168e2a39417b1c3854d9fd448896cf2d6652e4b088f3d1bbd053da49dc1ee9b77a950c7414f6ccdda3ba045f93389441906d3639b67367ef26a7c83708ddcafd1a8c7ef12271933a0518a47dfc461ca88d34bec2bc6ce0e1eb4c92f1b8055cc8fc2c30187f413e68e2fdb201530ffe8a3bc7744392706773a0938878541a0c793c8cac9fbf7e37a156c495f4f8609aa057dd4cbca6dde4bd7b6ea0e5f2226c5cace49e954bc68d0aaa47d03b8f8654395401d78cd5c49d3f61a84ac88731bb9f7ed9d5f19d5e69889aadcbe7b6ffa6587a8802787e6f3ad10c321696f6e83c2d421f414bed96c14bf0a6c472628e71c71701e684e7acedb545d35c884ea7dc60e8dccc6f0c9f45994f4dff78cbc3b335a38350da8fa98faef6a3e0cbd38379d4c86e7b1f4c44444b05c75625e3cd891ef8cf3a23206b781141de3dd7511882d4d34c137c392194f2d8959ef40f07243114127fff556cc785481c34c51f7258847f1f92ea415bd32761392adbd095a164b8df1e5f895985dc019bba4f983e0103bd807968baad42a11cb9fd8052d76c0883f7c13f602b6fb46dc98b84c283fcdb519669ed9cc5bf2af86ee0a88e78a3a89f47a51cfac948d2096615a02e95c7b4bab1705bee3caca599f305b161ad416291b83305e232c7b66f401b7c1a48a03a2167ec8d7c2322fb5c51b85663281f769f1c9d03f788f55a5f5d1097435e130ef48138d603aeae7793beec1ae253936cbf1f10ac632571b339fe0b66fea8691495b436de24081767e908559fe5e1bb184ee0fbe3750776a91438c565bebd1119d554938366c10c133d376ad7fe99aff2169439f96521bf98cd3471633ce091a03aa2033eeedc8370ba58a9faefdfdf3bf081b96091b4d98bee093c9b590ea460066f5ea57ebf69cbf3ede75e224b57c798ae50dae34ce7088e1f58fee4f69f7d4f6e94b7f571e58eeae36a8a976f473a9234d3395f7186a49791ff0028712ccef3b98c406c885c197c84efd040dc7e14cdcb3b8e60e5cf8b4b9d3f65f3d128799ebb00add61157205d982eecfe2d780e6076868f01b74e316b610f15998e2b3493cecdc4847814e7cb95c090a492f3d8233ef35f78b3c651594aa6c3129c9a1c900cbe947156a72dd02f31f80acaaadbea7d4929033ac12ffaad934c6cdb0337869c0b67414f9bbd43e34c7b7f0fa9ea1e5a4887da66e84bedd3dfd53b87a2b0021a485755d1389d8017cac9b78098c155a1da14f8e9846605a0cfc148b727740267934241214cf4edf6865d47ff77fb4173d26b63360b99ce8847fcaec0be14fd2a3dd2df63847601da1de2e92836618014238383a073bebe377417ab419f6528cdfa7eda057e72b0e0327842c4256d05cb14263ee4607011201725944c94ec9c5038144912dcfee4fb14be98de2d1ec8e27e6fb0b",
+          "den": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "gates": {
+          "num": "170051f19419e89801a40546125e8b96c999b7ae7c241685fb3dcbbdf3c69e0635505f1fbc6eb92714b1e9bc3aac233d4669cb53655ef5b6f980f628dbec9f4fcbf937f171ca6ced26787847936e7bf3ade3e31e392018e68f9586eb3d5b041217ab8d0383143eacbc41ae0c642710ccd34621ee4e199bc64fc56f2214238802e5eae2648754013914bcbe71a6c8350fed421b4a1a49afb264eadf6f8e4dbe795543c0575821b4ac2575161b533d1a2cc719bf0d62dada04bbfcaaa3f8e61914614cea46da9198dcdc624230780042b6be28d330850f984d3caa6f98b112d3e2093e846a3a5b3317c21a2734fde40c2e3dda4a9854382a16591ed1e69710bf6f6e1036251e9e9dde8e9f91c1d0a170982fdc0831cc0b1ff1c3232a73a3d2c996f89843a1c0986b5a111287735302988d3c3fa21b7d532aa4bb1f3594fde43f2e6b920ba19e3af2928e0ace2e5d0acf17931afd8e68e02039d23b777beea889b45563040d6b6517dd944739e0f78d06c5ec0448564adbf404fb0b91bf774fd3224f63deaaba0f1cfd3baac74a776128e336638a90d0f96cb57e43e51dd22ecfa23163054e9d2a8dfb79a282450292fed1ac573874d3cb3d79d7af08e56a42362ac61454bc4b5841f764ef376c74e6cf82d92bb5564ed978d8d809cf13155aed82cd68f98edeaf61d33ed7d26132db8d280c137c8281da8caf4fd58a12075559254f85e9253152cea50363428377f9d72b4d11638e690fb97aa5448eec44d13e50a2dd8c01e6c7ebcdb9becaeaf63a20885433739078c4f5da89fad1d4e63a281622d984dbe9b61949295306b4e240ba86466bd91aa8ec12dc0059753d6fe31d3aa93178a6f34a7c40dec6b5a6278a8bfef14b9c07a6d6c16dc360caf6a715ce030b4c69ec126f0b268f02b8ad39d4a2dd91373939ea6b37e5a4044a02387d7569752ead49becd3c6568c65e23ee82c6f89f1b7cb5286eabf650dbbd18bd165393928751c75d1fe35eb58981d8097feb4fdc091fccfa6493faa3fc9eb2db076dadd5176700369cc8382d57d8de669632466237f2a27a51e4692c9fc38ea2ea0ef8144158da403058d23a90b1f23bf32171f2bcf16c9d2b85a12927b5327b13abc8346940204a9b3b622ea326ec9030877570f9431a02a571d734980143bc213039cd2126f79bf5e07ad50b04e3962dd4cbb2774cf4324676008e81d7a3b2dd0bb32bc9348b0eca15123cdaa3dc5ab2c4525216688ff7390117e803afec61f248ccc9bcb407f21a43791c016ba80080f91a32dd2d5adc2c22ccd7d7b16c4eb8a91063a38f5f2c22dc0421602e2ac6e2a6922cd433b1ceab684f6556b806497e5d2cfc456a6038102543cbb7126cd0645ceb47fe82ff2dadb861cbda3c48ba7f5a210c743534fb4979bc3898c3fd5249d6fab975c1dc638d32342f99ce167a0a870d1dab1deb615",
+          "den": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "ancillas": 3,
+        "attempts": "unbounded"
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 29,
+      "prev_top_score": {
+        "t": 324,
+        "gates": 818,
+        "ancillas": 3
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/rotbank/rot4-repeat-a3-e30.json"
+    },
+    {
+      "board": "rotbank",
+      "instance": "rot4-ring-a3",
+      "submission_id": 4259,
+      "submission_number": 38,
+      "url": "https://qarena.ai/b/rotbank/s/38",
+      "file_url": "https://qarena.ai/a/4259.json",
+      "created_utc": "2026-12-02T04:45:05Z",
+      "verifier_version": "571cfec76526e5b4",
+      "license": "CC-BY-4.0",
+      "sha256": "ff732ee4afcf96040053e882e5c16598c0e383b16c058df86ad7a238820dc5e4",
+      "size_bytes": 20101,
+      "live_rank": 1,
+      "score": {
+        "t": {
+          "num": "de6aebcf86fbf41d8f44134a229e5a03f47073ec4acce5d27deb0ff5030a0fe3ca7db22fd56c4b9f786fae28f36dada1ebe0d39cf46943f7ca0e2f219c235c70909efb0765a229f8e0fb1e8574f3be8081ce198c203f7c723c44cc8a86f3fb4fcab436f7c8f335d58e9e3a11d829e3c8fa83ae78b4219fe0f484a85ddf662b5bbe70e9faee51776c3e7e652afd070bddbcd7e4b134cd732d540403c326235e7c838f1dd8abb36a13f1aa9231ae9a49110d2a5336ad51ba9cc89a6ee77a4e8c3822ed6dd8e6c28cef1b5ccfbcbb61bc6a8a643d91da72b5572f894b666938f7be0c5ec228a2082cbb1d1ac9f334fb633e048428fde3d56e170685d94989188d552cae7e1dd88bcd346a481f90f8a7cc2b76bb288cfb75a0248626de250213923ca0f90de2f0219b01572efcfe847d782ac82acec449eac1849a31d2b9e4f366de1bf7e839d160ecdaa4f5ff269e5791e4861487a6bef7973c7dc93219130dea5cc3094110739755ec9ab96b48295be8ee3714091671b740a34f0dbe650892eaadaf94efad63ba56b2780fec96722e7d6ee5c99fbecddd1188173d1cf6eb5cf7ec044f7c8f80abe7a92fdf06f5b2ac5656cdc744eef735c0e1709ac13fff43a6ae1fbbf1eaec2ebfcbe110a9774cfedd6d4af8dd2a5056ec360f47ef1a45da2bd5c67d6ec83a31ae8795b9e9cddbc8046a3bf7d778f6565dc6e6c8e6969783201b71017a98d2efd04dd9d0341a5774468461ebae7afdb6da9c2e36390e6d03e274c46401c9cf095c0226cd079b6bfeebe447455144224a9ce719fe23ac17fbc25ac97e8b53cdfe99fd15788715b1bfd1d79434862f777629b00ee0e2415a6c4f471f1c84781a9c86cec00a5459535d25a128457f5b1f5b736b48453e5b79c75f07fcfde5c7c1ab4120c8f52437c343359f194addb3b13f6b65e2628ddbe60ab0fcfce854fe5bf007d6defd659995ff7c1305321d0226390b13bf188500ff7db62c1711cb154a9985a21a5bd0adc27a92f2cf3959b6982cbe236fb5277d4821afe78cd0420cdf69631a4b87ab215e02dda307e739ab0ec6d423542ad1383858707064545d7e2c167365cba5d307ac86df81e48e31b0c096add700d15d1154ff6c4a6c7b67cf2c1a8fca5d0a932668827ab6a14f2382609ec62a6a59f6b2b4f7f21d66f5b765512d5315ea732f26d82b8317a5ec0f19be5851e2d101cd654223583b4b3230866190508550ae97223111bb76e48c1cf4576d1c6aea3806e856cc975fd28af0d54b4e506ada465f1c84e4c513381954aaaf9e21022a75cb7a67a05d91a9e4401086357b3cb40873f4cc57b8a4d9fe3d3086b571c26a49e4cd153987d46e105600f18f162a3af9efb8c15f9cb312d24917241b41d6cbf6f59cdd970070c8cdfffbbc9da31766f9f0ea28b1796015bd3a268c1d2d26e4d314be678e86bc3e752df491",
+          "den": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "gates": {
+          "num": "2d7c6a52e1863a5bc8eb4d5a56cb321f56dfa785db8005761152cb9c13f7057ff042096dfed59aa9ea8a2706e7ec415316056302c390e11eb74624b3049e1120b1d98e2733a468a714a895e6453532b87ddab24633bc9614de6c79d9279cde78049f34a1c3392525778206942609248236acfe75c5ca62e4e82924bf279d68f4880a6bf4bc2410ebf131ef7a24f0449f2012acd567f803cdf4e05e480d673625559a2809b3b2551ec3fb93b78aaddd2746efd73db614e2a237f9121c2bf6bb0c40830ed4ed48f0077cd441a82cf5d6d63cae4243637c97530753ce6cb368e0bcc7c7799d2f8df9823c3187814577e1d9b9dfe4600c23684812b187ce04865fdcbf97dc8a93d55e9084e923557b5972a7f65ba44767a4d8cb04e5f17ff33f312fc5ac32c6dd0b65e4dd2fd7b994ca1d464a29d9d379c891dae8c3c3533d24de940822ce1cdf79b9ca21f8bcc45d7abb452d847b111764c4904006530fa19e7736c90b29a10d09aa1e4e77b4e000e6586ce15ab8d72f2b0b0f53491848d8387234213df75baf29af5dcf0789fc4396564c036c01575ba92351830a4a6296ecabf382f8f7a15a0d2352a3d84bad7f6088af63c4e35cca45a2fc60b40fc3cf13d83029773df13db4deaf8b88b745b86c735ffb0795db85580cf36af4457476dd54bde539da35dbf06e38012faffb26d3460afeddb6238b18f1ed715a93d9c19379cd19ae097cc873530ced81c23a931654785252ee3541886aa21646c1473644e94c474eb73f58de7cb753a49f1edfb28ee9b218458bd2a8aa5f23222232c437f69bf10e6995569c23a3ef5a4e3ea3bf32e0d427e8760ad5b9dc44435e145bdcb7e7e74c51bcc0ba8b22f71eb2eadc5a6cc8c2b1b53159212a75e4173d5b1377b43ba5f255b4bd92134b380cde40feef2d3a16ca3e9c0b41a6ad9a0b59e1c582555bc97bd9a94aec42ba123135aaa9e1694d4b4aeffb63c556bc2ec96a3c27820a4caba360221b74cef19a1201dcc7e7f567c9ac024f7893ec8bcc30ae34bd75110efb2d7400c71c149d1aa4b8a6c64bccd14be2363cb2f899fb8529da5c8633cf65bc8020987d6e8cfeda29456c576eb4d8493f8ad85acb8d8f6ee89d748b70a2cf3a3760d0c58ff4b7575ab05ebb618e979b1451e8a5577a7d111dcb2d19465e7e4a47ea0f007286f58b8cf2ed0ca3e8cd49cceaea30a797f7994c95769ba42897198e006e995b6f08c7734fb735605088add15fb75c395674cb8009a27477d3d4e9e3675b402e8d7ce8873b5c92d888790521f914ffb9e099de99b58d824ca6b5200009eb39bc6f36e646ec9c0806f47d6056fb11b3bffb5e3dcd1479f76d1070653a6c2adf634aeecde33f7eac3c7c9cecbe264d2d77ba0d5b3f0af0757135effb10840f52d122945881b9a8f288421c14ffa616a2a4d813a9d09be47a283ff23a547edaf71",
+          "den": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "ancillas": 3,
+        "attempts": "unbounded"
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 28,
+      "prev_top_score": {
+        "t": 348,
+        "gates": 890,
+        "ancillas": 3
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/rotbank/rot4-ring-a3.json"
+    },
+    {
+      "board": "rotbank",
+      "instance": "rot4-ring-a3-e10",
+      "submission_id": 4253,
+      "submission_number": 35,
+      "url": "https://qarena.ai/b/rotbank/s/35",
+      "file_url": "https://qarena.ai/a/4253.json",
+      "created_utc": "2026-12-02T04:43:50Z",
+      "verifier_version": "571cfec76526e5b4",
+      "license": "CC-BY-4.0",
+      "sha256": "fe1ea1f5f9cd4fe00583c778944958f9adcaa037ea5b3a7842a05ac143a4238d",
+      "size_bytes": 8230,
+      "live_rank": 1,
+      "score": {
+        "t": {
+          "num": "470ebb31103109a7b6ad22eb36be04e0db0f1ce9afa0db8df1601ef8a17ed0076867baa88e76ae54d0f4aad9ba4d7fde8af9a5c473393c380a823b081db5db98f0fc2d3dd9d6bbe865b40af07f79ae708a54abb49c3a217fff11ba79c7aa380fd3712dbde2a6f10dedac2622b41b6653126aee731510d50c042b28f0c13c0aacf91d81f587a2f79de05b6508bb6f4e616880e71b1cc952072463b057bcd75c3015847c76415f8d40111d5cd56a55e24a55e9b0ca5cd7a9aa20d03003c183a5a8319ff6b4c28aa0b80870a44c565af045f291143f61f7c1c54de1ddee348bc0b6231b5d07a576a7cb3b52c15f6058eb7ced96b67db5ebe81953c6c07ad8dbed72110bea6f6bee5f1e0921fa04c47a75beed440a6eadf1e548e5e71c6754c99600723a361734848c24833d162f4bf9c39245ab9a9be1c662ffb47e4d7af5f05586d156c650df20c1f8aa9a0c5c58deb84e564db5e4d3a303b793491646f70379a1b92de8241e6f55be751cb314a919c35f4403c1f51f4928e46b3d777125adf50cf4921743cfa1382d9223c9f09f9b9ebb779d1eab0b3a21e8f3fa055f4823f9f5f45f3de72d2da3a8e8c513f85598a4c0934ca582b5f9844887ec818a79708170cf71d1aeb02137617b6bbefd9aa42a730fd50f305a9fd0b95ce6bf58f11469810f2a71d388812a2d5845ef3e5cec67746ca4a85f9c173d32cdb9ddd04b5c97a3d4f09ed263225e7a60174f97e5ec751a7a670d382874d63cc0dcbd83cbff90e66564dc6e78b215a3e1869702407cdd9d709da420d034cf155ef349321bfe758c6ed82a655e5570db3b553f3086afff1bcf5e1d56741ec4840b576b2e64d2a0cec6243fbabe4345a4ee7c62b6e919e2328b58b848f3911fdd1775856153dd8fd7c9f81ca66b0659dcb56594f49999da1a8015447273c072f2f34c5dc11c3ee84c1b78cfe63469494450021e85944489ca38e78997d87af44bb643366e40d68860d1d137c2d06e01ccd3a335e255974b74ee8763c37933ed0964939cc853bd5c79f9552d307321860900cbf9407bcbf0a562616bc6647477888c92f469de951c5a898f7c3a38f62f9571e47ce8fb37b9a365f0ff66d238f774e65e3e1dcf39b361f10f6422a1bac776d635f13349512602b1594f7bdf0af06f81cb2fbf9620c0017eb700597575d76158fbb630c419fb8f391e0b4c9ba49c9823cacd2b0b1167e5cd575aa74bd61a1dd6dd9551e68546c2f05f0f85bea020c11040125d1c44b6d9f7b9af59e8a21fa5ba6aefdb02450ab73208f7fe7eda040ea604965da35399650d31dadf49bb6a13cb35b6fc8176645691bd3b7f19fc1140a4d9cada755763584fdc2b3002fd120178a79503480eddac1f2636b0cdd7ca933c945c8c64e7ac09eb01337c40d5e706cb4341881d6e2c63e4b8b2cf60ad9f144621e8ce9dd8a0d154ed946e37",
+          "den": "8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "gates": {
+          "num": "f46af4741c75d6c56d17a00dd5b75ed9dd87808068d227db88b3ef123a05e6cb68f099a7a50a9ca4a6ce201a4fcea94f2fbcc25cec903870e0f83d6f6f45f6fbeb37d7887e8d4a6f44697af64076f99c867c35332616064b55c355d95b45dfb3b69eb892993c6a8c81698fe27dac517142fb9d80f4f14620412cf7f1b0465b307b61dde33f7cd1020017e01153b3839ef172c3ca31feecc33bcebb2a29555855824c40fe4117a6509204c5ad112b0c30b6f2cedc61d91c0603ee9a43632a809f228674e9394f392af345b9ad9d3c6f1fce297fbec8cfacac1e0c8ca04b70247d64c93e2e45db5180f5d0664f547c4c822487513894413d3840d90a46550de81f0d3ec629ece5dc0e5983651236e4c608905a9bb6ce26a24aa29a0c5dfbb395362ff1fd3bd8f550cd7accac8944e178c44c3dedaee2795f6bebf02d01bae5590633ecbff00c34c3265215837b60e4accc1884f29230ef5cac197c4e71602e732c484fd5e018cd0811d7d3491f1f87d2dc90fc95b6457c8e792f838a819021b6066f61a1ba0b8c977a411e81f6aefdded116e5fabce8e33176a02ccbab99bb4b742442287254978a179c1f89af2a0eddbc8849010699e26fde4079c4d8ae6d3340dbb4e53832430c90ac29fde3c97b7e0adf4f3f2399c3ad454fe50da45137afe5afa085b6eef492e498f08e143dd0913ec3c5cef55a450ac9fbec4399a2fef1fee1e655238f17cef6a37d92afb4d461c80370fe43e41f80b04b22dbc3873a6c0f6b4a97cf821befa7e710500d31565a8509b891266dc25b5f4c0c8d05539506b779a45efe447b39c112e5adc798d193a1053363190910de0ed1ad9a6e8f74462ebbb4f842cc2e348ca6b4ede047ede95fc986812681b745a89b21db2163a697a14284a3e8e9c7c65937ab7bd35726fe8dfd8ff65507cc70287244689db10b38748a11f13df7750c5b8b091aea56f6a54e48462e9d5ea51cbbcdb62bcb2062d6eafd494b9a796bde3fa3521420502ae850d9b10574cc7a53a6a9d76ece1e39a59507ee83d5dbe7829a6ddc7a09613382900625577b353976d952495e8021eebe1fd1e81a0f13d18870ccc03b45b3a2a10a19a8158b6f3f68f7c6b2eb733ecf8d565698cca2b2a8985024005ab5db823f916ebd304468823936eda8bf7995a54da3198971c4f6129e09daed9e421149085422e0fd1b7b39d9473b91a2dadd7256da8a08294c292ae3d1c2654ddf9d76ea524784b64cf38e48b8c3b2a135613c3e7d2dfa2a231abee851a92ad6fe099f69d9ff9fc1f7319c35e621a2d7d3561bed234e1129245c07602aaaa4cac124cdb3ea3a4b5c156b892b00da71aedd475d9c86eac0aa57135b98b6fd6dd32bf7dbfc4e3bf0615713ed85f6d231288d952f0ac584f1f9b81aee49df15f23c30cae7e6c2b9c5c0053c34870ba32a32f246e3b156657d766381",
+          "den": "8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "ancillas": 3,
+        "attempts": "unbounded"
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 27,
+      "prev_top_score": {
+        "t": 185,
+        "gates": 483,
+        "ancillas": 2
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/rotbank/rot4-ring-a3-e10.json"
+    },
+    {
+      "board": "rotbank",
+      "instance": "rot4-ring-a3-e30",
+      "submission_id": 4256,
+      "submission_number": 37,
+      "url": "https://qarena.ai/b/rotbank/s/37",
+      "file_url": "https://qarena.ai/a/4256.json",
+      "created_utc": "2026-12-02T04:44:33Z",
+      "verifier_version": "571cfec76526e5b4",
+      "license": "CC-BY-4.0",
+      "sha256": "c4a80c3fcce9d2c5936045bd427a23cef9f454835bea71be31a73a081963f53e",
+      "size_bytes": 26545,
+      "live_rank": 1,
+      "score": {
+        "t": {
+          "num": "941c8a28d300bd1540f10704d325a6c4ee80948557198516ea6dc9611dd49b0642d727ca15fc475f5fa17f36aa03e2689bb83476398b1be863c1729140adfcc03d480b9b33809458484db6b451794c9ac9afcdd1a68fcfaeb379616b2c4058a2030de253357fe0d82d736b8b53b12ff565548892e38c08e21e7a36f07aaca531ccddd50f0502d1b0cb77592297ff141ca13260bad20c4fd4bc2da6a61db2c8fe48365905cd341a4511fc551525b7393b9c1a0cb4f31bcb49c2946d0336ae422d77fd9329320e49a08f7258b203052690009c70e509cbe77ac28c9d05effedafb1e95c4badd5ac1bb33880b87b462d272d70c447cad5855996daba693a809e9b2f020eecdeb186b8d87353b4aba16cabdd56b8c815ea03f9799cbc21e3447c9ba33da221c2e8882106f7c3c826ab6e26de12248dbd04c1b07237fc620e6cecfc2f2df55e195fa21c58cf9148281823e3ab2378eb9aeba233b866e1343ff13acf791fae06d6391b8c9dbd7db13194e256c06da21fa344f93c16b59c361d55726e3887077761f3f0b3ba6ed7ec5553ed39c705dce771f5f06049d9f85a9d14b49e811fac9e830a151d697295d50c56cfdf051d4c81e3e5ef875cc78e222bfcb945eb90b051e19a69719b5d9aee29ac0d1cea80968d8968003a267ce15b5b8817dbc36a46e555b0e61b4caaaa6606a8cc63fef18d3936dd76dec867c1a6299b9d5aaf798962c5c2de4d9fbcb9b159243bd1c2227f3878d337708930e8906d371e7a47ca787d250aa186a33ce24d166652108495eed41e7926b5d84b59905b1d7970635bdb71bb85bb22b3b6bb4f0593a230a8ee293845d36098a76ea8ddc15d5830eb725fa3dac3eedb9f2c9e2fa92fbfc594e4704256c744e2becd01f350c1d5be1f8385ffa808e6e8b3cedf67e53c8387b024d25fc58851d8b472e1ac15c140dc984e8467d3aaee104eeb5824bde9af5a85b9e663cb984b74c427d4abddf0f5ec8543fa323240bd630122d0249b20c3078bbc51e45ad5d1919634737d9cf97723142dc5de7ff1252686c7c17ed6cc60cf614a188c26673733167a13563211b081c62f903996e8b9c0743ec57be9ec5b07bf2c9af59a6c8159352a1e0cb1a26485071c10178dc5066a42cb78106ed88aa03d34f41f438bbb0acc8f21a6a9a8e1f0d67e6fea9c6bfc11caea95bdcebb254fd7285b93edc9a44c8adf38bab7faedec1961b08491a4dc4f08a94c6bc0d53389246698480d7aff1e601cf143db250f7b6733121290a665697785eb26c5bf1aca38502371d71641b9dbf2f6c511d7ffbbd9f34e4bdee33262c5ec62c5959cf27c2f239b9fc9a57286ea6bd69958989a4240def64d8e3d9331ad28765cc33c9ea8eb458d4f9c97ad3bbefec7cf832bb49f69894859b78e1f07cd1d757405d3423a2b524b418b9f4b4374dc33694eda27d230c65a1526d",
+          "den": "8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "gates": {
+          "num": "399c060ed4276c1abb5c0ffe7a2402b426d9b9d49ec4d354522be1e09e58627f150c6c05bb0a48bc542409be24123aa4f5c0915c796d91aef12346c90bd785be06dacc003353ccb827f15544db36a891cddbd7e55cb0bc3c905a3f8f859b1bdbf56f54aee85122481ca137f983425a21755b513de23c2e68be9e27bd04465d4caf32ca5a79d09857852080cfc267e879193eb49a8f02d10a37933b8ab98c81b6fade01f3096a194a22d62895f24286558ecd5850f9623a62a16216390ebd90074dcf922580f0af9c88491008a016516e720904e53bd4b80a3ca12a7318127b12178d51b247ec29526c3a801de9a026e228d2348e999f49fd15509cb25af1369acb175b203bef0762bc84a6043910b699752c1fef644f5d2959aebb433e526464f707c025f26b49c22ef7e558211b4551d8ec12d7ddae4904315375d757c1cbad63f36c7a4c38c97cb57728a404c8a6119e0b8de84d2add10c80ad199175095e84ce8821b1f480f0930c46bb3e5eb96e07967c017a1e3e55c274ced92b2c4b77eac71c08d060d85eae8b2472f9481946904ac42d5bdcf24e7ded9b97f3f493348e1a619cdac31001b97633459bb7895a66e53b7dd55893228258d007490cd7894f183751e757925957f9369adb09ab734b175bdf2f38da2b762404de313a854f8c66d9209e2ce5af0e8587c9cc497c08f1552c16eb433a603a5b1e9ee47e011b89ed46eacc3477bac6da2d0be6bd7cc1da15a50145ddb9ba13df4588b2c0b3f3842bd19389adf5d3fb4a3e2796795459ec01895bbc3ee474e82939e18eaec9ae29dc084d8b726a194957a69dbc6c6b70f1d61d37b51efa7933935c79de8036eeaf0b71c6376c9eb43ac363d414508f9b8964fb256e0a7847d2c1091e362bbc6b5b7fb4e5c7fa44d62f4edbbfeb3e3c276318fe8e462ec3aab4519597e7fae5fe1efb27307b8b915517c455ba2557c8b0cdabf2d71496ae02f890c7d1e36dcfe733674e25bd77b8158fe2d09429a6b0fae1fb30b9180bdbd8982b6e49118a48b5e3c2b0fdbd033922024390556fd3bbbfaa2c40dc3ad8857a438b2238764773d7dbca8e8a0a3e7da9f815b4626d37b9504cfc4606495abff9bb23858c7580dc205724b62fd95b4d5e8b8c3d3fcfe256d8d76a7511e97e6c6e07f5308c23ebe3edc2a96a68c445327e03b5caeff71853466092301019832c54652c43c07110d3a4a7233af57afd28aac7345ca3ea20ee99c70a09a318a4691c34580b91ebbb771d7883bcf27cf0c4cc6ecc914a68a4a8ea8721c314b38114943a4b19bdb0ffbd8479738a77aaf04f4d2b168d2af1fe90d32214ed6a6dd77aea9e0522b4c0959fcdb0a9c8f3a3095945856531dd995d182d174469c18a44a43de95abed89c00a29d3bde93d076d005f63fe54cbdeac01d1622d800e3e90b680128efbb95d8ec802f122da394c34f",
+          "den": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "ancillas": 3,
+        "attempts": "unbounded"
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 30,
+      "prev_top_score": {
+        "t": 524,
+        "gates": 1343,
+        "ancillas": 3
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/rotbank/rot4-ring-a3-e30.json"
+    },
+    {
+      "board": "rslocator",
+      "instance": "rs-q16-t2-a64-mx",
+      "submission_id": 4232,
+      "submission_number": 53,
+      "url": "https://qarena.ai/b/rslocator/s/53",
+      "file_url": "https://qarena.ai/a/4232.json",
+      "created_utc": "2026-12-02T04:19:02Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "9251bc3d92550ac20aca16d2fb91971654c7860b17fdb7fc1830586ca5a510ea",
+      "size_bytes": 6986,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 68,
+        "gates": 535,
+        "ancillas": 24
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 51,
+      "prev_top_score": {
+        "toffoli": 74,
+        "gates": 524,
+        "ancillas": 24
+      },
+      "builds_on": [
+        "rslocator#51"
+      ],
+      "repo_artifact": "artifacts/rslocator/rs-q16-t2-a64-mx.json"
+    },
+    {
+      "board": "rslocator",
+      "instance": "rs-q16-t3-a160-mx",
+      "submission_id": 4234,
+      "submission_number": 55,
+      "url": "https://qarena.ai/b/rslocator/s/55",
+      "file_url": "https://qarena.ai/a/4234.json",
+      "created_utc": "2026-12-02T04:19:16Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "262267fcac6db0f21555bf9fb286a21c2eb701297f11ddd9ce68e5d883bd76f5",
+      "size_bytes": 19344,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 217,
+        "gates": 1453,
+        "ancillas": 59
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 52,
+      "prev_top_score": {
+        "toffoli": 223,
+        "gates": 1443,
+        "ancillas": 59
+      },
+      "builds_on": [
+        "rslocator#52"
+      ],
+      "repo_artifact": "artifacts/rslocator/rs-q16-t3-a160-mx.json"
+    },
+    {
+      "board": "rslocator",
+      "instance": "rs-q32-t2-a96-mx",
+      "submission_id": 4233,
+      "submission_number": 54,
+      "url": "https://qarena.ai/b/rslocator/s/54",
+      "file_url": "https://qarena.ai/a/4233.json",
+      "created_utc": "2026-12-02T04:19:09Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "90a2293ee0cbc9ccce87d2b0f389a9e480aaeb8e04d506a9bf5dbdedeb130ca6",
+      "size_bytes": 12165,
+      "live_rank": 1,
+      "score": {
+        "toffoli": 108,
+        "gates": 920,
+        "ancillas": 33
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 50,
+      "prev_top_score": {
+        "toffoli": 114,
+        "gates": 908,
+        "ancillas": 33
+      },
+      "builds_on": [
+        "rslocator#50"
+      ],
+      "repo_artifact": "artifacts/rslocator/rs-q32-t2-a96-mx.json"
+    },
+    {
+      "board": "sciup",
+      "instance": "sci-fe4s4-m16",
+      "submission_id": 4258,
+      "submission_number": 27,
+      "url": "https://qarena.ai/b/sciup/s/27",
+      "file_url": "https://qarena.ai/a/4258.json",
+      "created_utc": "2026-12-02T04:44:57Z",
+      "verifier_version": "52c8bb5f18bd8b88",
+      "license": "CC-BY-4.0",
+      "sha256": "d8fb18bb039a1624af3870d2933c68356e5637a13638fd097711c3d2461b1c23",
+      "size_bytes": 683251,
+      "live_rank": 1,
+      "score": {
+        "e_rank": {
+          "num": "89443288681cc2bd1db4ee40a6be00340083fad1e0f3e03f26b0ca95f261babccd3d131a0f6dff17b02ed7a4806ea4bb90a629cc57d643297ef709dd35a10582b76a288a58712a9328ff2cc9e4175fb9f520c37c78ae1f45009f9afa1474f84f79135e39ffd99d219444e7321ff4007e7d575c642195b0f9d3eb0daa726a4b30fc60a384efb2b180a08ac340d3e4cdaf95dd2933a208e4bf29bb9b8c713f4172090cb51b01ee90eab6b0775ab2522cf7a361110b389bd334858dcdebd071e631310ce0b63cd2522a2189454526c562548999d99a21e8bfcf1a16419f0ac2384e6b2866d8fdf03a75683c5bcc33fab3f17fc663f281ecda109122e157d99bd798df0cd5da4b7c5896ccb8e8154b9f107f72a4f9fbf814b2ac3ac10a56a9b98f4ca6431411f95ff6c0e40b0e7bf981d21993c5f1524c5500da2555c1e62fd23e419a3092a8c31e58b0e6e9cdf35066d0d3592b05b7ef8ceaf2daa265fd238a07df26c8aad04756be2b0dd7a8d60317a634a50b5a151ecc13cbe9637cf062d2cb38fff1d71aac91c9ae4f0b56426a0f",
+          "den": "13aa8e69e51cc29c8548f90ee4d832ba82d61adbfd9cb30e1f9f244b7f2f6b6eb424cfe7b7b7eacddfbf7a1af35faebe64473ab6d784f0817362b29b8d6380bb378efead7d8b9d8df5a7182c0e6a5ffbb890e84303a3233585e03dacf1e03b7d9c23cfd02ab4750379da2a8dbe61e3210bca34a45a7b9ffa64c9e137b9a81ad43ceea50237059a9fc2d341e370ffbfe4c9fc581070ee51dd0ef419c3d52d1b7902dd3288096d0943de770ca3e6e98bc3b016790c8ca0133f2c9842268709c914d75422e9f61c5bd350e08f11bc2af3c6d3f4eb17d04123093886da8697a3a95493d8c555acb8a9c6225b227dd196273926fef2375d6f33b36539f3fe9e640704dcb6e609015307799a92ba69288c954c62b72e4f6eb04c23941587cb6c73d47e3da8ec0d9a263cc61166fd55c5e46655cb271512df83f609124860d9456c107388b4eb28962ccadd0ff773ca599335901c60b9a5727b3ca82d377e552ced0ad7e8b12c2176309629704a9d13566786435197e01213d8af9284986fd4bc8ab38e4606810b38e12e155eb5800000"
+        },
+        "uha_rank": 1786828867,
+        "support": 3000,
+        "energy_uha": -327171133,
+        "energy": "-327.1711334939"
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 4,
+      "prev_top_score": {
+        "e_rank": {
+          "num": "23572810612967c8a7de3942eb2ba2a162e19f209e0d6fb52c1513f1b82f8dc8191b3f8d0591611d6f31a27cc91132368487e2fd809fdd380d8cbf85cb6753a5fd32063ed26f90feaffc6976386df41a59e4ee0d07e1ba40e80b13afcc9b08dc9dffdb8f41f7a1facf3f4c3b3e6ccbcb17b31b4e8b4ede3f5f0fa54a045626a4b6ecac641f6bcf4fd96a16a5ae7d72c084b964df9cfda00b2abc3ba41942b4ace4321562f993ab4f097b70cf2d848ca2c1224d878909b443b88a05efb81e1de21e9da24d2fdee74653515592ab2750485ad3ef50065fb3f3916b725fffc094e45809d58276bc2e90efeb6e7b9dab274fd921beeea28920ae3e42ae421fc96388f8add8e945e8da3f4f49ad915381a9f18d40749c47a0ddb3ad9732dfb6116d69b4e9b01ff53d39e176c0f2c88863c7bda62ddb9a63860a4fb84110815ed0bf49800a3ec11b7ca78dfb9e9203faf1bea53ffb87c1b398dce8bb900c4eda820c3c473a2f95dccca1473b47ab78d913e8ed53d91bc163c3e83a5768e25a365a0d88ee8b533b561baeb",
+          "den": "510205e8af8dbf8506c3946cadb8ed72587ba466ae4f9c377d8e59b540e37650239f867f9584a9be752a51f0b2ce21767fb625386f459a5b900e3b063852f776c241888627e12b378427bd512b21c66680720b30ad34bd5df3ba231377e63514c19604b63ff10d8c166b3489db09110de85898e3502f91e408fea189c1c95196206559ca61e1456de5b979befee2fe2510bee1934f3c0973d88ccf22ed8da40e8a5f51f843adbffb577fb2a942e4766670287cd3166e6d9faa8a4e0801a14d204bc4a0e21df76eff7eb0ad16cafed63a7a3c517fe3de2ccca4122075afac0bc3ce63ec6819a3acec0af985c7db8d2e80de36c0d9373b173d289e69a2660fbe40a3833c98ff875782f97b283cb515b611817a382fb7293662d2fa6449f5959bd0bedb369e2c927baa5799453269c501261931f891edab2a375cf70bb43bc603c687d991c2cb130597d74765ff2170c9d2ec949cc785ce6f9e49c64262a415b1e15cf30dd394bd143a96eef878e5eea322c8ba7df45bc0d59f00fb194cb69931be29ffd5400000"
+        },
+        "uha_rank": 1786918304,
+        "support": 2,
+        "energy_uha": -327081696,
+        "energy": "-327.0816964744"
+      },
+      "builds_on": [
+        "sciup#4"
+      ],
+      "repo_artifact": "artifacts/sciup/sci-fe4s4-m16.json"
+    },
+    {
+      "board": "sciup",
+      "instance": "sci-femoco54-m16",
+      "submission_id": 4280,
+      "submission_number": 28,
+      "url": "https://qarena.ai/b/sciup/s/28",
+      "file_url": "https://qarena.ai/a/4280.json",
+      "created_utc": "2026-12-02T05:07:54Z",
+      "verifier_version": "52c8bb5f18bd8b88",
+      "license": "CC-BY-4.0",
+      "sha256": "b5e9f891fbf1473bd57d45a7fe8e780fd1ff88f84a71b8fa51d4c9ba5532e179",
+      "size_bytes": 2227439,
+      "live_rank": 1,
+      "score": {
+        "e_rank": {
+          "num": "235539079d10678a4750499b44b996258c5469f690b652d2022a54658551a32368fb8b93c28d29a91a25052245127bab707d4d870c3822809e925c9e6dfbd560e2c4f407f0353c4f7d99bd3a5bd02449391afa866ba8e4cd72e6005891a9481efa50bde5a78d34c9046fde21417836f6350940d0dbf0d9a1fb9d4a3375e2b7471916d8cc50a5e0d7abf7c9989454fe178e9b13a8b8389304a02be4868ab48e33f82fbb48d376107077645b3",
+          "den": "f2aca53f0891294d094ea0990d06ffe5359834646432f083b0b0c4edef449da77a5a68b5e6f44b87c7d50d43735031b7bb230cdd03a32fd86ee27437b09a977e2d6cbec26c60cbe2f1221184b4dbf1b9c30114382ab7f4426a71943a741bc5a75f7039727b09f5c51094ab2372abf3a3be1cfd6cc0fe2764b64e25b8f7677f4bd6c5d78ab3bbd12f5130789cc54164b564582d8e8483114d2f05b7cdba049fd7a8fe0bdc862c1c00000"
+        },
+        "uha_rank": 9541909092,
+        "support": 65536,
+        "energy_uha": -13482090908,
+        "energy": "-13482.0909088695"
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 22,
+      "prev_top_score": {
+        "e_rank": {
+          "num": "34061a87594aa80fcf75534c16d64343c333f",
+          "den": "1654fc11bdedd2d2ad62100fe41f800000"
+        },
+        "uha_rank": 9541909913,
+        "support": 65536,
+        "energy_uha": -13482090087,
+        "energy": "-13482.0900877286"
+      },
+      "builds_on": [
+        "sciup#22"
+      ],
+      "repo_artifact": "artifacts/sciup/sci-femoco54-m16.json"
+    },
+    {
+      "board": "sciup",
+      "instance": "sci-hubbard8-m16",
+      "submission_id": 4283,
+      "submission_number": 29,
+      "url": "https://qarena.ai/b/sciup/s/29",
+      "file_url": "https://qarena.ai/a/4283.json",
+      "created_utc": "2026-12-02T05:09:48Z",
+      "verifier_version": "52c8bb5f18bd8b88",
+      "license": "CC-BY-4.0",
+      "sha256": "218b0546f96fded00dda80083c34894d22725c550506697a80cd5ebc4993250d",
+      "size_bytes": 3276999,
+      "live_rank": 1,
+      "score": {
+        "e_rank": {
+          "num": "fb9928aca63862edd3",
+          "den": "1138b22116277b6ed"
+        },
+        "uha_rank": 233753152,
+        "support": 65536,
+        "energy_uha": -23246848,
+        "energy": "-23.2468483100"
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 20,
+      "prev_top_score": {
+        "e_rank": {
+          "num": "fb98fe102e74c1825d",
+          "den": "1138af2ce6114d5dd"
+        },
+        "uha_rank": 233753160,
+        "support": 65536,
+        "energy_uha": -23246840,
+        "energy": "-23.2468406063"
+      },
+      "builds_on": [
+        "sciup#20"
+      ],
+      "repo_artifact": "artifacts/sciup/sci-hubbard8-m16.json"
+    },
+    {
+      "board": "simlayout",
+      "instance": "sl-qaoa40-F-total",
+      "submission_id": 4204,
+      "submission_number": 48,
+      "url": "https://qarena.ai/b/simlayout/s/48",
+      "file_url": "https://qarena.ai/a/4204.json",
+      "created_utc": "2026-12-02T03:55:49Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "362d938da6b747e6a62147e96e935da6a0b73a6fff9cb53e8e49dd826210129a",
+      "size_bytes": 6189,
+      "live_rank": 1,
+      "score": {
+        "time": {
+          "num": "1c293874ff5f",
+          "den": "22da11fce00"
+        },
+        "comm_time": {
+          "num": "2974c3a7",
+          "den": "4a817c8"
+        },
+        "kernel_time": {
+          "num": "8c4d9efa11f",
+          "den": "22da11fce00"
+        },
+        "exchanges": 5,
+        "net_exchanges": 3,
+        "node_exchanges": 2,
+        "net_bytes": 99857989632,
+        "node_bytes": 45365592064,
+        "sweeps": 90,
+        "max_width": 6,
+        "max_d": 5
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 38,
+      "prev_top_score": {
+        "time": {
+          "num": "1b0927c3f4f",
+          "den": "164e1ffe00"
+        },
+        "comm_time": {
+          "num": "2923915d3",
+          "den": "2e90edd0"
+        },
+        "kernel_time": {
+          "num": "39446cb02ff3",
+          "den": "ae4259f0600"
+        },
+        "exchanges": 7,
+        "net_exchanges": 5,
+        "node_exchanges": 2,
+        "net_bytes": 166429982720,
+        "node_bytes": 39057358848,
+        "sweeps": 120,
+        "max_width": 6,
+        "max_d": 5
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/simlayout/sl-qaoa40-F-total.json"
+    },
+    {
+      "board": "simlayout",
+      "instance": "sl-qpe42-J-total",
+      "submission_id": 4203,
+      "submission_number": 47,
+      "url": "https://qarena.ai/b/simlayout/s/47",
+      "file_url": "https://qarena.ai/a/4203.json",
+      "created_utc": "2026-12-02T03:55:46Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "fc6b76f8483e4d1a1386b84a68d626be4609c77247e0256bb387a99333bc62de",
+      "size_bytes": 39078,
+      "live_rank": 1,
+      "score": {
+        "time": {
+          "num": "48300e66fb75",
+          "den": "b9897388c0"
+        },
+        "comm_time": {
+          "num": "128be7a771",
+          "den": "45d964b8"
+        },
+        "kernel_time": {
+          "num": "7a42506126f",
+          "den": "3dd87bd840"
+        },
+        "exchanges": 51,
+        "net_exchanges": 26,
+        "node_exchanges": 25,
+        "net_bytes": 1373852663808,
+        "node_bytes": 1507801956352,
+        "sweeps": 871,
+        "max_width": 7,
+        "max_d": 6
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 39,
+      "prev_top_score": {
+        "time": {
+          "num": "1a54c1cbb4b",
+          "den": "ed7cbcd8"
+        },
+        "comm_time": {
+          "num": "81460438139",
+          "den": "574fbde60"
+        },
+        "kernel_time": {
+          "num": "912723f3181",
+          "den": "1eec3dec20"
+        },
+        "exchanges": 199,
+        "net_exchanges": 179,
+        "node_exchanges": 20,
+        "net_bytes": 8537858113536,
+        "node_bytes": 3732527906816,
+        "sweeps": 2077,
+        "max_width": 7,
+        "max_d": 6
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/simlayout/sl-qpe42-J-total.json"
+    },
+    {
+      "board": "simlayout",
+      "instance": "sl-rcs42-F-total",
+      "submission_id": 4205,
+      "submission_number": 49,
+      "url": "https://qarena.ai/b/simlayout/s/49",
+      "file_url": "https://qarena.ai/a/4205.json",
+      "created_utc": "2026-12-02T03:55:52Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "0ea3235b06521470a15464b1dfc95b91cdc6c8c67eea8f9ae4a4c72304f3a552",
+      "size_bytes": 6023,
+      "live_rank": 1,
+      "score": {
+        "time": {
+          "num": "100134cde44f",
+          "den": "15c84b3e0c0"
+        },
+        "comm_time": {
+          "num": "c417cbf7",
+          "den": "174876e8"
+        },
+        "kernel_time": {
+          "num": "489f098cb07",
+          "den": "15c84b3e0c0"
+        },
+        "exchanges": 3,
+        "net_exchanges": 3,
+        "node_exchanges": 0,
+        "net_bytes": 101468602368,
+        "node_bytes": 1409286144,
+        "sweeps": 73,
+        "max_width": 5,
+        "max_d": 5
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 41,
+      "prev_top_score": {
+        "time": {
+          "num": "f038a4cbbd7",
+          "den": "116d08fe700"
+        },
+        "comm_time": {
+          "num": "c417cbf7",
+          "den": "174876e8"
+        },
+        "kernel_time": {
+          "num": "1d34a2ab4613",
+          "den": "57212cf8300"
+        },
+        "exchanges": 3,
+        "net_exchanges": 3,
+        "node_exchanges": 0,
+        "net_bytes": 101468602368,
+        "node_bytes": 1409286144,
+        "sweeps": 109,
+        "max_width": 6,
+        "max_d": 6
+      },
+      "builds_on": [],
+      "repo_artifact": "artifacts/simlayout/sl-rcs42-F-total.json"
+    },
+    {
+      "board": "stackwire",
+      "instance": "sw-gross-144",
+      "submission_id": 4307,
+      "submission_number": 12,
+      "url": "https://qarena.ai/b/stackwire/s/12",
+      "file_url": "https://qarena.ai/a/4307.json",
+      "created_utc": "2026-12-02T05:54:59Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "6b4e528d3dbcf95415bea972ddf8c857ce3d3ef4260b0fb22b09282812e447cd",
+      "size_bytes": 130154,
+      "live_rank": 1,
+      "score": {
+        "tiers": 2,
+        "tsvs": 638,
+        "length": 111179,
+        "bumps": 1908
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 10,
+      "prev_top_score": {
+        "tiers": 2,
+        "tsvs": 638,
+        "length": 111298,
+        "bumps": 1904
+      },
+      "builds_on": [
+        "stackwire#10"
+      ],
+      "repo_artifact": "artifacts/stackwire/sw-gross-144.json"
+    },
+    {
+      "board": "stackwire",
+      "instance": "sw-twogross-288",
+      "submission_id": 4308,
+      "submission_number": 13,
+      "url": "https://qarena.ai/b/stackwire/s/13",
+      "file_url": "https://qarena.ai/a/4308.json",
+      "created_utc": "2026-12-02T05:55:08Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "1dc1deb1ed32d5d93eed0a305ae1d342d86dfb4eadb3a744307f2faf4a184dc2",
+      "size_bytes": 219226,
+      "live_rank": 1,
+      "score": {
+        "tiers": 3,
+        "tsvs": 1660,
+        "length": 182101,
+        "bumps": 3114
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 11,
+      "prev_top_score": {
+        "tiers": 3,
+        "tsvs": 1664,
+        "length": 181995,
+        "bumps": 3115
+      },
+      "builds_on": [
+        "stackwire#11"
+      ],
+      "repo_artifact": "artifacts/stackwire/sw-twogross-288.json"
+    },
+    {
+      "board": "tcount",
+      "instance": "mult-163",
+      "submission_id": 4304,
+      "submission_number": 170,
+      "url": "https://qarena.ai/b/tcount/s/170",
+      "file_url": "https://qarena.ai/a/4304.json",
+      "created_utc": "2026-12-02T05:53:35Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "e9b6f30cc7f818c200b1ed3fb6f905182913a62146e78b5bb9f21d734a5d5f41",
+      "size_bytes": 520800,
+      "live_rank": 1,
+      "score": {
+        "r": 4133
+      },
+      "prev_top_user": "tjcolvin",
+      "prev_top_number": 166,
+      "prev_top_score": {
+        "r": 4189
+      },
+      "builds_on": [
+        "tcount#31",
+        "tcount#40",
+        "tcount#41",
+        "tcount#42",
+        "tcount#118"
+      ],
+      "repo_artifact": "artifacts/tcount/mult-163.json"
+    },
+    {
+      "board": "tcount",
+      "instance": "mult-233",
+      "submission_id": 4305,
+      "submission_number": 171,
+      "url": "https://qarena.ai/b/tcount/s/171",
+      "file_url": "https://qarena.ai/a/4305.json",
+      "created_utc": "2026-12-02T05:53:58Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "73692cb92d1cab072522304c95d3785e01956b6802348b6c0254c81313d12bc5",
+      "size_bytes": 1084240,
+      "live_rank": 1,
+      "score": {
+        "r": 6091
+      },
+      "prev_top_user": "tjcolvin",
+      "prev_top_number": 168,
+      "prev_top_score": {
+        "r": 6169
+      },
+      "builds_on": [
+        "tcount#28",
+        "tcount#40",
+        "tcount#41",
+        "tcount#42",
+        "tcount#115",
+        "tcount#117",
+        "tcount#118"
+      ],
+      "repo_artifact": "artifacts/tcount/mult-233.json"
+    },
+    {
+      "board": "tcount",
+      "instance": "mult-283",
+      "submission_id": 4306,
+      "submission_number": 172,
+      "url": "https://qarena.ai/b/tcount/s/172",
+      "file_url": "https://qarena.ai/a/4306.json",
+      "created_utc": "2026-12-02T05:54:30Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "b1ade25e9b6b4d1909570dd911d6d5f125a06e355fde31ce9301290625dbc80c",
+      "size_bytes": 1626306,
+      "live_rank": 1,
+      "score": {
+        "r": 7529
+      },
+      "prev_top_user": "tjcolvin",
+      "prev_top_number": 169,
+      "prev_top_score": {
+        "r": 7629
+      },
+      "builds_on": [
+        "tcount#28",
+        "tcount#40",
+        "tcount#41",
+        "tcount#42",
+        "tcount#115",
+        "tcount#117",
+        "tcount#118"
+      ],
+      "repo_artifact": "artifacts/tcount/mult-283.json"
+    },
+    {
+      "board": "tnc",
+      "instance": "lgt49-t4-cap33",
+      "submission_id": 4195,
+      "submission_number": 409,
+      "url": "https://qarena.ai/b/tnc/s/409",
+      "file_url": "https://qarena.ai/a/4195.json",
+      "created_utc": "2026-12-02T03:43:15Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "24ced0c58e4f9555b1b89c86f1de5597c52bc9da77d9e1a454f084e865b1cece",
+      "size_bytes": 18514,
+      "live_rank": 1,
+      "score": {
+        "mults": 565317607722582016,
+        "log10_mults": 17.7523,
+        "peak_log2": 32.0
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 399,
+      "prev_top_score": {
+        "mults": 565326501654560768,
+        "log10_mults": 17.7523,
+        "peak_log2": 32.0
+      },
+      "builds_on": [
+        "tnc#399"
+      ],
+      "repo_artifact": "artifacts/tnc/lgt49-t4-cap33.json"
+    },
+    {
+      "board": "tnc",
+      "instance": "nighthawk61-m36-cap48",
+      "submission_id": 4196,
+      "submission_number": 410,
+      "url": "https://qarena.ai/b/tnc/s/410",
+      "file_url": "https://qarena.ai/a/4196.json",
+      "created_utc": "2026-12-02T03:43:30Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "2973f73639f1dc793cfd223b79b2167a77df2c87453113f489c14383ac19c15b",
+      "size_bytes": 11496,
+      "live_rank": 1,
+      "score": {
+        "mults": 786439504652916126509957120,
+        "log10_mults": 26.8957,
+        "peak_log2": 47.6439
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 310,
+      "prev_top_score": {
+        "mults": 786445939437232785872388096,
+        "log10_mults": 26.8957,
+        "peak_log2": 47.6439
+      },
+      "builds_on": [
+        "tnc#310"
+      ],
+      "repo_artifact": "artifacts/tnc/nighthawk61-m36-cap48.json"
+    },
+    {
+      "board": "tnc",
+      "instance": "otoc40-m22-cap50",
+      "submission_id": 4194,
+      "submission_number": 408,
+      "url": "https://qarena.ai/b/tnc/s/408",
+      "file_url": "https://qarena.ai/a/4194.json",
+      "created_utc": "2026-12-02T03:42:59Z",
+      "verifier_version": "dc3e5409f72f",
+      "license": "CC-BY-4.0",
+      "sha256": "d0f35fdddbdb57367aa481d21abeeae90e82e33eed4c8e46435f8a8473e2d105",
+      "size_bytes": 27892,
+      "live_rank": 1,
+      "score": {
+        "mults": 3932020821069386,
+        "log10_mults": 15.5946,
+        "peak_log2": 41.0
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_number": 360,
+      "prev_top_score": {
+        "mults": 4513019881671350,
+        "log10_mults": 15.6545,
+        "peak_log2": 41.0
+      },
+      "builds_on": [
+        "tnc#360"
+      ],
+      "repo_artifact": "artifacts/tnc/otoc40-m22-cap50.json"
+    },
+    {
+      "board": "zoned",
+      "instance": "zt-qft18",
+      "submission_id": 4216,
+      "submission_number": 22,
+      "url": "https://qarena.ai/b/zoned/s/22",
+      "file_url": "https://qarena.ai/a/4216.json",
+      "created_utc": "2026-12-02T04:07:09Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "8be081ad081aef359fa28a390155fbbb0da72bc8449fd9806dee79f50933fb19",
+      "size_bytes": 6292,
+      "live_rank": 1,
+      "score": {
+        "makespan_ns": 6237148,
+        "transfers": 702
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 16,
+      "prev_top_score": {
+        "makespan_ns": 6506853,
+        "transfers": 676
+      },
+      "builds_on": [
+        "zoned#16"
+      ],
+      "repo_artifact": "artifacts/zoned/zt-qft18.json"
+    },
+    {
+      "board": "zoned",
+      "instance": "zt-qft29",
+      "submission_id": 4215,
+      "submission_number": 21,
+      "url": "https://qarena.ai/b/zoned/s/21",
+      "file_url": "https://qarena.ai/a/4215.json",
+      "created_utc": "2026-12-02T04:06:58Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "3f95b66c8d68172c529433b5f992805e58d61ccf5306ef5cf035c9336e6b8957",
+      "size_bytes": 14105,
+      "live_rank": 1,
+      "score": {
+        "makespan_ns": 10752869,
+        "transfers": 1816
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_number": 17,
+      "prev_top_score": {
+        "makespan_ns": 11824389,
+        "transfers": 1764
+      },
+      "builds_on": [
+        "zoned#17"
+      ],
+      "repo_artifact": "artifacts/zoned/zt-qft29.json"
+    },
+    {
+      "board": "zoned",
+      "instance": "zt-surf-d7",
+      "submission_id": 4214,
+      "submission_number": 20,
+      "url": "https://qarena.ai/b/zoned/s/20",
+      "file_url": "https://qarena.ai/a/4214.json",
+      "created_utc": "2026-12-02T04:06:48Z",
+      "verifier_version": "442d281354d7",
+      "license": "CC-BY-4.0",
+      "sha256": "457d92748c471d2894641c2124f9e78ae0bb91b5ef35447f5a9aeb181090b571",
+      "size_bytes": 4459,
+      "live_rank": 1,
+      "score": {
+        "makespan_ns": 3774859,
+        "transfers": 508
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_number": 7,
+      "prev_top_score": {
+        "makespan_ns": 4106771,
+        "transfers": 508
+      },
+      "builds_on": [
+        "zoned#7"
+      ],
+      "repo_artifact": "artifacts/zoned/zt-surf-d7.json"
+    }
+  ]
+}

@@ -11,6 +11,7 @@ This repository collects standalone, machine-checked research artifacts — form
 | Experiment | Tag | Zenodo DOI | Verification Surface |
 |---|---|---|---|
 | [`experiments/ramsey-n134-ext-unsat/`](experiments/ramsey-n134-ext-unsat/) | `ramsey-n134-ext-unsat-v1.0.0` | [`10.5281/zenodo.24636966`](https://doi.org/10.5281/zenodo.24636966) | `cake_lpr` `s VERIFIED UNSAT` (`59.30 MB` LRAT `65d61425...`) + wrong-CNF & corruption rejection + `kissat 4.0.4` cross-solve/polarity check + dual encoders |
+| [`experiments/qarena-world-records-2026-12/`](experiments/qarena-world-records-2026-12/) | `qarena-wr-sprint-2026-12-02` | — | **112 live Rank `#1` QArena world records** across **44 boards** (`0` rejections, `108` SHA-256-verified artifacts embedded, `4` large >5 MiB pinned by SHA-256 + canonical QArena URL, `CC-BY-4.0`) |
 
 ## Related Standalone Repositories
 

@@ -1,0 +1,71 @@
+Upstream Attribution & Provenance Notice
+========================================
+
+Every derivative artifact submitted during this sprint was derived solely
+from verified CC-BY-4.0 or Apache-2.0 QArena incumbents, with explicit
+X-QArena-Builds-On attribution recorded at upload time:
+
+- aes/aes128-exact-wide-v1 (https://qarena.ai/b/aes/s/47): Builds-On aessamp#26
+- aes/aes192-exact-wide-v1 (https://qarena.ai/b/aes/s/48): Builds-On aessamp#27
+- aes/aes256-exact-wide-v1 (https://qarena.ai/b/aes/s/49): Builds-On aessamp#28
+- aessamp/aes128-sampled-wide-v1 (https://qarena.ai/b/aessamp/s/30): Builds-On aessamp#26
+- aessamp/aes192-sampled-wide-v1 (https://qarena.ai/b/aessamp/s/31): Builds-On aessamp#27
+- aessamp/aes256-sampled-wide-v1 (https://qarena.ai/b/aessamp/s/32): Builds-On aessamp#28
+- andcount/mult-163 (https://qarena.ai/b/andcount/s/123): Builds-On andcount#119
+- andcount/mult-233 (https://qarena.ai/b/andcount/s/124): Builds-On andcount#122
+- andcount/mult-283 (https://qarena.ai/b/andcount/s/125): Builds-On andcount#121
+- bicycle/bi-adder28-m3 (https://qarena.ai/b/bicycle/s/17): Builds-On bicycle#14
+- bicycle/bi-mult45-m5 (https://qarena.ai/b/bicycle/s/18): Builds-On bicycle#16
+- blockwidth/q102-lw3 (https://qarena.ai/b/blockwidth/s/10): Builds-On blockwidth#9
+- catldpc/n192-grid12x16 (https://qarena.ai/b/catldpc/s/31): Builds-On catldpc#28
+- catldpc/n256-grid16x24 (https://qarena.ai/b/catldpc/s/32): Builds-On catldpc#26
+- catldpc/n429-grid60x8 (https://qarena.ai/b/catldpc/s/33): Builds-On catldpc#27
+- catldpck/n192-grid12x16 (https://qarena.ai/b/catldpck/s/21): Builds-On catldpck#18
+- constadd/add12-c29-a3 (https://qarena.ai/b/constadd/s/124): Builds-On constadd#119
+- constadd/add20-d6b5b-a10 (https://qarena.ai/b/constadd/s/122): Builds-On constadd#100
+- constadd/cadd12-945-a3 (https://qarena.ai/b/constadd/s/123): Builds-On constadd#89
+- croute/cr1024-grid32 (https://qarena.ai/b/croute/s/47): Builds-On croute#42
+- croute/cr256-grid16 (https://qarena.ai/b/croute/s/46): Builds-On croute#39
+- croute/cr4096-grid64 (https://qarena.ai/b/croute/s/48): Builds-On croute#35
+- crystalsu3/sigma216x3 (https://qarena.ai/b/crystalsu3/s/17): Builds-On crystalsu3#13
+- crystalsu3/sigma360x3 (https://qarena.ai/b/crystalsu3/s/18): Builds-On crystalsu3#14
+- distill/tri96-ccz2-p100 (https://qarena.ai/b/distill/s/41): Builds-On distill#12
+- factorymove/factory-move-f3-n2 (https://qarena.ai/b/factorymove/s/6): Builds-On factorymove#5
+- factorymove/factory-move-f3-n4 (https://qarena.ai/b/factorymove/s/7): Builds-On factorymove#4
+- ftprep/bga24-t2 (https://qarena.ai/b/ftprep/s/242): Builds-On ftprep#240
+- ftprep/color19-t2 (https://qarena.ai/b/ftprep/s/243): Builds-On ftprep#37
+- hlfdepth/hlf-2x3 (https://qarena.ai/b/hlfdepth/s/33): Builds-On hlfdepth#29
+- hlfdepth/hlf-2x4 (https://qarena.ai/b/hlfdepth/s/32): Builds-On hlfdepth#28
+- hlfdepth/hlf-3x3 (https://qarena.ai/b/hlfdepth/s/31): Builds-On hlfdepth#30
+- intsqrt/isqrt-n16-a16-mx (https://qarena.ai/b/intsqrt/s/60): Builds-On intsqrt#57
+- intsqrt/isqrt-n20-a20-mx (https://qarena.ai/b/intsqrt/s/61): Builds-On intsqrt#57
+- intsqrt/isqrt-n20-a80-mx (https://qarena.ai/b/intsqrt/s/59): Builds-On intsqrt#48
+- lstiles/lst-cuccaro16 (https://qarena.ai/b/lstiles/s/36): Builds-On lstiles#34
+- lstiles/lst-qrom64 (https://qarena.ai/b/lstiles/s/37): Builds-On lstiles#33
+- magicprep/mp-c17-d5 (https://qarena.ai/b/magicprep/s/16): Builds-On magicprep#13
+- mldplan/mld-color5-uniform-p1p5e-3 (https://qarena.ai/b/mldplan/s/30): Builds-On mldplan#26
+- mldplan/mld-surface5-si1000-p2e-3 (https://qarena.ai/b/mldplan/s/29): Builds-On mldplan#28
+- opi/b10-n100 (https://qarena.ai/b/opi/s/98): Builds-On opi#80
+- opi/h16-n410 (https://qarena.ai/b/opi/s/97): Builds-On opi#75
+- pnetvol/pn-dk8-strang (https://qarena.ai/b/pnetvol/s/10): Builds-On pnetvol#9
+- qccd/qccd-grid-cc7 (https://qarena.ai/b/qccd/s/22): Builds-On qccd#21
+- qccd/qccd-grid-helix20 (https://qarena.ai/b/qccd/s/24): Builds-On qccd#18
+- qccd/qccd-ring-cc5 (https://qarena.ai/b/qccd/s/23): Builds-On qccd#19
+- qreuse/qr-maxcut3-n400 (https://qarena.ai/b/qreuse/s/27): Builds-On qreuse#11
+- rslocator/rs-q16-t2-a64-mx (https://qarena.ai/b/rslocator/s/53): Builds-On rslocator#51
+- rslocator/rs-q16-t3-a160-mx (https://qarena.ai/b/rslocator/s/55): Builds-On rslocator#52
+- rslocator/rs-q32-t2-a96-mx (https://qarena.ai/b/rslocator/s/54): Builds-On rslocator#50
+- sciup/sci-fe4s4-m16 (https://qarena.ai/b/sciup/s/27): Builds-On sciup#4
+- sciup/sci-femoco54-m16 (https://qarena.ai/b/sciup/s/28): Builds-On sciup#22
+- sciup/sci-hubbard8-m16 (https://qarena.ai/b/sciup/s/29): Builds-On sciup#20
+- stackwire/sw-gross-144 (https://qarena.ai/b/stackwire/s/12): Builds-On stackwire#10
+- stackwire/sw-twogross-288 (https://qarena.ai/b/stackwire/s/13): Builds-On stackwire#11
+- tcount/mult-163 (https://qarena.ai/b/tcount/s/170): Builds-On tcount#31, tcount#40, tcount#41, tcount#42, tcount#118
+- tcount/mult-233 (https://qarena.ai/b/tcount/s/171): Builds-On tcount#28, tcount#40, tcount#41, tcount#42, tcount#115, tcount#117, tcount#118
+- tcount/mult-283 (https://qarena.ai/b/tcount/s/172): Builds-On tcount#28, tcount#40, tcount#41, tcount#42, tcount#115, tcount#117, tcount#118
+- tnc/lgt49-t4-cap33 (https://qarena.ai/b/tnc/s/409): Builds-On tnc#399
+- tnc/nighthawk61-m36-cap48 (https://qarena.ai/b/tnc/s/410): Builds-On tnc#310
+- tnc/otoc40-m22-cap50 (https://qarena.ai/b/tnc/s/408): Builds-On tnc#360
+- zoned/zt-qft18 (https://qarena.ai/b/zoned/s/22): Builds-On zoned#16
+- zoned/zt-qft29 (https://qarena.ai/b/zoned/s/21): Builds-On zoned#17
+- zoned/zt-surf-d7 (https://qarena.ai/b/zoned/s/20): Builds-On zoned#7
