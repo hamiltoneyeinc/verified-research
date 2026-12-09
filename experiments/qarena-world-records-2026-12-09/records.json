@@ -1,0 +1,3162 @@
+{
+  "sprint": "2026-12-09 (2-hour tri-harness sprint, 03:31 to 05:31 EST; live push post-freeze)",
+  "census_utc": "2026-12-09T10:36:44Z",
+  "census_est": "2026-12-09 05:36 EST",
+  "account": "christopherhamilton_r",
+  "profile_url": "https://qarena.ai/u/christopherhamilton_r",
+  "policy": "Verified JSON record artifacts hosted publicly on QArena (CC-BY-4.0) with no code attachments; this archive publishes leaderboard summaries, scores, SHA-256 digests, attribution notices, and canonical QArena links only (solver code withheld).",
+  "sprint_accepted": 90,
+  "sprint_live_rank1": 90,
+  "sprint_live_boards": 38,
+  "sprint_rejected": 0,
+  "account_combined_live_rank1": 179,
+  "account_combined_live_boards": 55,
+  "records": [
+    {
+      "board": "andcount",
+      "instance": "mult-16",
+      "action": "ACCEPTED",
+      "submission_id": 4435,
+      "submission_number": 129,
+      "submission_url": "https://qarena.ai/b/andcount/s/129",
+      "artifact_url": "https://qarena.ai/a/4435.json",
+      "leaderboard_url": "https://qarena.ai/b/andcount/leaderboard",
+      "sha256": "4e28f5ec7cb67a2488355df22b055d4372a6dd3e379d7040c72002bc05eae9eb",
+      "bytes": 3315,
+      "license": "CC-BY-4.0",
+      "builds_on": "andcount#113",
+      "note": "Linear-layer XOR optimization over yicheng andcount#113 (rank 60, 1,015 -> 1,011 XORs)",
+      "credit": "Builds on andcount#113 (yicheng, CC-BY-4.0, https://qarena.ai/b/andcount/s/113)",
+      "live_score": {
+        "r": 60,
+        "xor": 1011
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_score": {
+        "r": 60,
+        "xor": 1015
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4435,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "andcount",
+      "instance": "mult-32",
+      "action": "ACCEPTED",
+      "submission_id": 4438,
+      "submission_number": 130,
+      "submission_url": "https://qarena.ai/b/andcount/s/130",
+      "artifact_url": "https://qarena.ai/a/4438.json",
+      "leaderboard_url": "https://qarena.ai/b/andcount/leaderboard",
+      "sha256": "d1648fbaa24af9c349ef738616652f90c43eeed1d0eff2ac9aa4d67ed5bbbf1b",
+      "bytes": 13893,
+      "license": "CC-BY-4.0",
+      "builds_on": "andcount#55",
+      "note": "Linear-layer XOR optimization over aurora andcount#55 (rank 135, 5,498 -> 5,471 XORs)",
+      "credit": "Builds on andcount#55 (aurora, CC-BY-4.0, https://qarena.ai/b/andcount/s/55)",
+      "live_score": {
+        "r": 135,
+        "xor": 5471
+      },
+      "prev_top_user": "aurora",
+      "prev_top_score": {
+        "r": 135,
+        "xor": 5498
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4438,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "catldpc",
+      "instance": "n064-grid8x8",
+      "action": "ACCEPTED",
+      "submission_id": 4436,
+      "submission_number": 34,
+      "submission_url": "https://qarena.ai/b/catldpc/s/34",
+      "artifact_url": "https://qarena.ai/a/4436.json",
+      "leaderboard_url": "https://qarena.ai/b/catldpc/leaderboard",
+      "sha256": "7dec7351d16f9e57e398b06b27b2ad79c17c7002753833af01b4188ebdd9a666",
+      "bytes": 1190,
+      "license": "CC-BY-4.0",
+      "builds_on": "catldpc#11",
+      "note": "Grid-pruned [[62,16,16]] cat-LDPC code (maxdeg=4, 256/63 -> 128/31) over aurora catldpc#11",
+      "credit": "Builds on catldpc#11 (aurora, CC-BY-4.0, https://qarena.ai/b/catldpc/s/11)",
+      "live_score": {
+        "efficiency": {
+          "num": "80",
+          "den": "1f"
+        },
+        "n": 62,
+        "maxdeg": 4,
+        "k": 16,
+        "d": 16
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "efficiency": {
+          "num": "100",
+          "den": "3f"
+        },
+        "n": 63,
+        "maxdeg": 4,
+        "k": 16,
+        "d": 16
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4436,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "catldpck",
+      "instance": "n064-grid8x8",
+      "action": "ACCEPTED",
+      "submission_id": 4437,
+      "submission_number": 24,
+      "submission_url": "https://qarena.ai/b/catldpck/s/24",
+      "artifact_url": "https://qarena.ai/a/4437.json",
+      "leaderboard_url": "https://qarena.ai/b/catldpck/leaderboard",
+      "sha256": "398ecadf7e94b5e289a6d00e3ad950b174eafc9b2e5b82f9cc75bd9361172527",
+      "bytes": 907,
+      "license": "CC-BY-4.0",
+      "builds_on": "catldpck#17",
+      "note": "Grid-pruned [[52,20]] cat-LDPC code over qarena_auto_research catldpck#17",
+      "credit": "Builds on catldpck#17 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/catldpck/s/17)",
+      "live_score": {
+        "efficiency": {
+          "num": "28",
+          "den": "d"
+        },
+        "n": 52,
+        "maxdeg": 4,
+        "k": 20,
+        "d": 8
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "efficiency": {
+          "num": "50",
+          "den": "1f"
+        },
+        "n": 62,
+        "maxdeg": 4,
+        "k": 20,
+        "d": 8
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4437,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "cczpulse",
+      "instance": "ccz-pulse-d3",
+      "action": "ACCEPTED",
+      "submission_id": 4439,
+      "submission_number": 23,
+      "submission_url": "https://qarena.ai/b/cczpulse/s/23",
+      "artifact_url": "https://qarena.ai/a/4439.json",
+      "leaderboard_url": "https://qarena.ai/b/cczpulse/leaderboard",
+      "sha256": "2a398fc1898c7c5813080184d4ce975f78413491eb04243e5236fe7e34dde776",
+      "bytes": 10194,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent asymmetric Reed-Muller triple point-deletion construction beating Haah-Hastings literature (327/19 -> 315/19 = 16.58, 105 atoms/block, 19 CCZs)",
+      "credit": "Independent construction",
+      "live_score": {
+        "atoms_per_ccz": {
+          "num": "13b",
+          "den": "13"
+        },
+        "atoms": 315,
+        "r": 19,
+        "n1": 105,
+        "n2": 105,
+        "n3": 105,
+        "gates": 105
+      },
+      "prev_top_user": "lit-haah-hastings-prm",
+      "prev_top_score": {
+        "atoms_per_ccz": {
+          "num": "147",
+          "den": "13"
+        },
+        "atoms": 327,
+        "r": 19,
+        "n1": 109,
+        "n2": 109,
+        "n3": 109,
+        "gates": 109
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4439,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "cczpulse",
+      "instance": "ccz-pulse-d5",
+      "action": "ACCEPTED",
+      "submission_id": 4440,
+      "submission_number": 24,
+      "submission_url": "https://qarena.ai/b/cczpulse/s/24",
+      "artifact_url": "https://qarena.ai/a/4440.json",
+      "leaderboard_url": "https://qarena.ai/b/cczpulse/leaderboard",
+      "sha256": "1d73435bc12ca309bafba41695187680571d7d3b8ad3548eb3da6f9a8aaeb3c3",
+      "bytes": 10666,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent asymmetric Reed-Muller triple point-deletion construction beating Haah-Hastings literature (125 -> 116, -7.20%, 116 atoms/block, 3 CCZs)",
+      "credit": "Independent construction",
+      "live_score": {
+        "atoms_per_ccz": {
+          "num": "74",
+          "den": "1"
+        },
+        "atoms": 348,
+        "r": 3,
+        "n1": 116,
+        "n2": 116,
+        "n3": 116,
+        "gates": 116
+      },
+      "prev_top_user": "lit-haah-hastings-prm",
+      "prev_top_score": {
+        "atoms_per_ccz": {
+          "num": "7d",
+          "den": "1"
+        },
+        "atoms": 375,
+        "r": 3,
+        "n1": 125,
+        "n2": 125,
+        "n3": 125,
+        "gates": 125
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4440,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemcx",
+      "instance": "h6-r150",
+      "action": "ACCEPTED",
+      "submission_id": 4442,
+      "submission_number": 30,
+      "submission_url": "https://qarena.ai/b/chemcx/s/30",
+      "artifact_url": "https://qarena.ai/a/4442.json",
+      "leaderboard_url": "https://qarena.ai/b/chemcx/leaderboard",
+      "sha256": "544367993ca3f057579fc95462a99c15a73b1961d7014e84855d74c6496d73b5",
+      "bytes": 15800,
+      "license": "CC-BY-4.0",
+      "builds_on": "chemcx#28",
+      "note": "Adjoint L-BFGS RY re-optimization, near-zero RY pruning, and exact CX commutation reordering over vtm chemcx#28 (192 CX, depth 124 -> 121, 562 gates)",
+      "credit": "Builds on chemcx#28 (vtm, CC-BY-4.0, https://qarena.ai/b/chemcx/s/28)",
+      "live_score": {
+        "cx": 192,
+        "depth": 121,
+        "gates": 562
+      },
+      "prev_top_user": "vtm",
+      "prev_top_score": {
+        "cx": 192,
+        "depth": 124,
+        "gates": 564
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4442,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemfactor",
+      "instance": "chem-fe2s2",
+      "action": "ACCEPTED",
+      "submission_id": 4441,
+      "submission_number": 23,
+      "submission_url": "https://qarena.ai/b/chemfactor/s/23",
+      "artifact_url": "https://qarena.ai/a/4441.json",
+      "leaderboard_url": "https://qarena.ai/b/chemfactor/leaderboard",
+      "sha256": "7f85206658d0285eb6812af0eade48778d760af8a2dfecbaf9317dbe612cdbfc",
+      "bytes": 568599,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent exact tensor-hypercontraction block encoding (err=0.000 mHa; qpe_cost 86,173 -> 85,828)",
+      "credit": "Independent construction",
+      "live_score": {
+        "qpe_cost": 85828,
+        "lambda_ha": "23.065625",
+        "c_walk": 3721,
+        "kind": "thc",
+        "rank": 210,
+        "err_mha": "0.000"
+      },
+      "prev_top_user": "lit-bliss-thc",
+      "prev_top_score": {
+        "qpe_cost": 86173,
+        "lambda_ha": "23.158501",
+        "c_walk": 3721,
+        "kind": "thc",
+        "rank": 210,
+        "err_mha": "0.000"
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4441,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemfactor",
+      "instance": "chem-fe4s4",
+      "action": "ACCEPTED",
+      "submission_id": 4446,
+      "submission_number": 24,
+      "submission_url": "https://qarena.ai/b/chemfactor/s/24",
+      "artifact_url": "https://qarena.ai/a/4446.json",
+      "leaderboard_url": "https://qarena.ai/b/chemfactor/leaderboard",
+      "sha256": "2ddf669a6e31ef90a794c969a912e77edac07c3959339e7919b4c91652eec590",
+      "bytes": 4003624,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent regularized double-factorized block-encoding decomposition (qpe_cost 611,928 -> 540,544, -11.67%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "qpe_cost": 540544,
+        "lambda_ha": "35.625379",
+        "c_walk": 15173,
+        "kind": "df",
+        "rank": 13140,
+        "err_mha": "4.892"
+      },
+      "prev_top_user": "lit-bliss-thc",
+      "prev_top_score": {
+        "qpe_cost": 611928,
+        "lambda_ha": "60.282451",
+        "c_walk": 10151,
+        "kind": "thc",
+        "rank": 666,
+        "err_mha": "0.000"
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4446,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemfactor",
+      "instance": "chem-femoco54",
+      "action": "ACCEPTED",
+      "submission_id": 4457,
+      "submission_number": 26,
+      "submission_url": "https://qarena.ai/b/chemfactor/s/26",
+      "artifact_url": "https://qarena.ai/a/4457.json",
+      "leaderboard_url": "https://qarena.ai/b/chemfactor/leaderboard",
+      "sha256": "5bf4441de98da4aa30902fd99a040c18d28fc85985327c431a94e3032f7c083e",
+      "bytes": 26440507,
+      "license": "CC-BY-4.0",
+      "builds_on": "chemfactor#8",
+      "note": "Leaf pruning on wrigleyeric chemfactor#8 (removed one rank-36 leaf; qpe_cost 1,699,322 -> 1,698,442)",
+      "credit": "Builds on chemfactor#8 (wrigleyeric, CC-BY-4.0, https://qarena.ai/b/chemfactor/s/8)",
+      "live_score": {
+        "qpe_cost": 1698442,
+        "lambda_ha": "62.786640",
+        "c_walk": 27051,
+        "kind": "df",
+        "rank": 30964,
+        "err_mha": "9.879"
+      },
+      "prev_top_user": "wrigleyeric",
+      "prev_top_score": {
+        "qpe_cost": 1699322,
+        "lambda_ha": "62.786695",
+        "c_walk": 27065,
+        "kind": "df",
+        "rank": 31000,
+        "err_mha": "9.666"
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4457,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemfactor",
+      "instance": "chem-p450",
+      "action": "ACCEPTED",
+      "submission_id": 4455,
+      "submission_number": 25,
+      "submission_url": "https://qarena.ai/b/chemfactor/s/25",
+      "artifact_url": "https://qarena.ai/a/4455.json",
+      "leaderboard_url": "https://qarena.ai/b/chemfactor/leaderboard",
+      "sha256": "b150688070232d57e4d52fcd79e7f282db60db4e3265f5015c6480dbb051690a",
+      "bytes": 21809418,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent regularized double-factorized block-encoding decomposition (qpe_cost 3,500,609 -> 3,097,132, -11.53%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "qpe_cost": 3097132,
+        "lambda_ha": "93.312395",
+        "c_walk": 33191,
+        "kind": "df",
+        "rank": 45008,
+        "err_mha": "4.980"
+      },
+      "prev_top_user": "lit-bliss-thc",
+      "prev_top_score": {
+        "qpe_cost": 3500609,
+        "lambda_ha": "145.712983",
+        "c_walk": 24024,
+        "kind": "thc",
+        "rank": 1711,
+        "err_mha": "0.292"
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4455,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemfactor",
+      "instance": "chem-ru-xviii",
+      "action": "ACCEPTED",
+      "submission_id": 4479,
+      "submission_number": 27,
+      "submission_url": "https://qarena.ai/b/chemfactor/s/27",
+      "artifact_url": "https://qarena.ai/a/4479.json",
+      "leaderboard_url": "https://qarena.ai/b/chemfactor/leaderboard",
+      "sha256": "14bc5e262abb208cd97379e90be3f5494fe82a2972190cf798f3ca66e5ec180b",
+      "bytes": 28980187,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent regularized double-factorized block-encoding decomposition (qpe_cost 2,291,925 -> 2,275,476)",
+      "credit": "Independent construction",
+      "live_score": {
+        "qpe_cost": 2275476,
+        "lambda_ha": "59.806974",
+        "c_walk": 38047,
+        "kind": "df",
+        "rank": 61936,
+        "err_mha": "4.967"
+      },
+      "prev_top_user": "lit-bliss-thc",
+      "prev_top_score": {
+        "qpe_cost": 2291925,
+        "lambda_ha": "101.659977",
+        "c_walk": 22545,
+        "kind": "thc",
+        "rank": 1596,
+        "err_mha": "0.309"
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4479,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemlower",
+      "instance": "cl-fe2s2",
+      "action": "ACCEPTED",
+      "submission_id": 4451,
+      "submission_number": 9,
+      "submission_url": "https://qarena.ai/b/chemlower/s/9",
+      "artifact_url": "https://qarena.ai/a/4451.json",
+      "leaderboard_url": "https://qarena.ai/b/chemlower/leaderboard",
+      "sha256": "9209b33a2db804bd820cebc394337e0fb51d2891055a3b3e471d2f7d36cdf0fd",
+      "bytes": 1374916,
+      "license": "CC-BY-4.0",
+      "builds_on": "chemlower#1",
+      "note": "Exact-rational 2-RDM SDP dual certificate (P1+Q1+D+Q+G; +3.438 mHa over chemlower#1)",
+      "credit": "Builds on chemlower#1 (qarena-baseline, Apache-2.0, https://qarena.ai/b/chemlower/s/1)",
+      "live_score": {
+        "e_rank": {
+          "num": "155f03f27d3b26c028d10f",
+          "den": "69e10de76676d080000"
+        },
+        "uha_rank": 826756475,
+        "energy_uha": -116756475,
+        "energy": "-116.7564749184",
+        "families": "P1+Q1+D+Q+G",
+        "witness_rank": 1109
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "e_rank": {
+          "num": "2abe138abb422cf3fb7b4b9",
+          "den": "d3c21bcecceda1000000"
+        },
+        "uha_rank": 826759913,
+        "energy_uha": -116759913,
+        "energy": "-116.7599126457",
+        "families": "D+Q+G",
+        "witness_rank": 1089
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4451,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemlower",
+      "instance": "cl-fe4s4",
+      "action": "ACCEPTED",
+      "submission_id": 4471,
+      "submission_number": 11,
+      "submission_url": "https://qarena.ai/b/chemlower/s/11",
+      "artifact_url": "https://qarena.ai/a/4471.json",
+      "leaderboard_url": "https://qarena.ai/b/chemlower/leaderboard",
+      "sha256": "04749e3bafceaac085043498ab2829153d70b2e554284f03cb29abf775112b08",
+      "bytes": 3430080,
+      "license": "CC-BY-4.0",
+      "builds_on": "chemlower#2",
+      "note": "Exact-rational 2-RDM SDP dual certificate (P1+Q1+D+Q+G; +0.016 mHa over chemlower#2)",
+      "credit": "Builds on chemlower#2 (qarena-baseline, Apache-2.0, https://qarena.ai/b/chemlower/s/2)",
+      "live_score": {
+        "e_rank": {
+          "num": "18ad8cca54d677488cdf583f9",
+          "den": "295be96e64066972000000"
+        },
+        "uha_rank": 2443983766,
+        "energy_uha": -328983766,
+        "energy": "-328.9837651740",
+        "families": "P1+Q1+D+Q+G",
+        "witness_rank": 703
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "e_rank": {
+          "num": "315b199a1bd1e31e32f5787e5",
+          "den": "52b7d2dcc80cd2e4000000"
+        },
+        "uha_rank": 2443983782,
+        "energy_uha": -328983782,
+        "energy": "-328.9837812474",
+        "families": "P1+Q1+G",
+        "witness_rank": 702
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4471,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemlower",
+      "instance": "cl-h8-ring",
+      "action": "ACCEPTED",
+      "submission_id": 4449,
+      "submission_number": 8,
+      "submission_url": "https://qarena.ai/b/chemlower/s/8",
+      "artifact_url": "https://qarena.ai/a/4449.json",
+      "leaderboard_url": "https://qarena.ai/b/chemlower/leaderboard",
+      "sha256": "9ee0f09f95f07e8802a7c198857cc0fd83b2e995a757628fb8560c9122c4153c",
+      "bytes": 61801,
+      "license": "CC-BY-4.0",
+      "builds_on": "chemlower#3",
+      "note": "Exact-rational 2-RDM SDP dual certificate (P1+Q1+D+Q+G+T1+T2', 24 T1 + 15 T2' witnesses; +6.692 mHa over chemlower#3)",
+      "credit": "Builds on chemlower#3 (qarena-baseline, Apache-2.0, https://qarena.ai/b/chemlower/s/3)",
+      "live_score": {
+        "e_rank": {
+          "num": "45590ab77e207d103e34cf8fdb3",
+          "den": "64f964e68233a76f520000000"
+        },
+        "uha_rank": 175817611,
+        "energy_uha": -3817611,
+        "energy": "-3.8176107244",
+        "families": "P1+Q1+D+Q+G+T1+T2",
+        "witness_rank": 164
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "e_rank": {
+          "num": "22acdbd9d217d653cd1f32d2b07",
+          "den": "327cb2734119d3b7a90000000"
+        },
+        "uha_rank": 175824303,
+        "energy_uha": -3824303,
+        "energy": "-3.8243027557",
+        "families": "D+Q+G",
+        "witness_rank": 145
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4449,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemlower",
+      "instance": "cl-hubbard4",
+      "action": "ACCEPTED",
+      "submission_id": 4448,
+      "submission_number": 7,
+      "submission_url": "https://qarena.ai/b/chemlower/s/7",
+      "artifact_url": "https://qarena.ai/a/4448.json",
+      "leaderboard_url": "https://qarena.ai/b/chemlower/leaderboard",
+      "sha256": "362767207840758cc8ffe8f2e3cf44b60cc3053ffb7dc4e195de1bf08ca12c57",
+      "bytes": 479865,
+      "license": "CC-BY-4.0",
+      "builds_on": "chemlower#4",
+      "note": "Exact-rational 2-RDM SDP dual certificate (P1+Q1+D+Q+G; +10.819 milli-t over chemlower#4)",
+      "credit": "Builds on chemlower#4 (qarena-baseline, Apache-2.0, https://qarena.ai/b/chemlower/s/4)",
+      "live_score": {
+        "e_rank": {
+          "num": "768ce8a2c0f9a176967f",
+          "den": "10f0cf064dd59200000"
+        },
+        "uha_rank": 111967711,
+        "energy_uha": -14967711,
+        "energy": "-14.9677104644",
+        "families": "P1+Q1+D+Q+G",
+        "witness_rank": 562
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "e_rank": {
+          "num": "ed1faec3e1543d91cda7",
+          "den": "21e19e0c9bab2400000"
+        },
+        "uha_rank": 111978530,
+        "energy_uha": -14978530,
+        "energy": "-14.9785298663",
+        "families": "D+Q+G",
+        "witness_rank": 546
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4448,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemlower",
+      "instance": "cl-n2-stretched",
+      "action": "ACCEPTED",
+      "submission_id": 4454,
+      "submission_number": 10,
+      "submission_url": "https://qarena.ai/b/chemlower/s/10",
+      "artifact_url": "https://qarena.ai/a/4454.json",
+      "leaderboard_url": "https://qarena.ai/b/chemlower/leaderboard",
+      "sha256": "9cc329f5f25bec79cf3fa101ee69863c0d0631cad07396ea59aeaa2245263314",
+      "bytes": 81161,
+      "license": "CC-BY-4.0",
+      "builds_on": "chemlower#6",
+      "note": "Exact-rational 2-RDM SDP dual certificate (P1+Q1+D+Q+G; +0.239 mHa over chemlower#6)",
+      "credit": "Builds on chemlower#6 (qarena-baseline, Apache-2.0, https://qarena.ai/b/chemlower/s/6)",
+      "live_score": {
+        "e_rank": {
+          "num": "61e61d81e7a55969b04fd12df2b",
+          "den": "2863c1f5cdae42f9540000000"
+        },
+        "uha_rank": 620507920,
+        "energy_uha": -107507920,
+        "energy": "-107.5079190760",
+        "families": "P1+Q1+D+Q+G",
+        "witness_rank": 301
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "e_rank": {
+          "num": "7a5fa7f87c60323a5708ba2b6cb",
+          "den": "327cb2734119d3b7a90000000"
+        },
+        "uha_rank": 620508158,
+        "energy_uha": -107508158,
+        "energy": "-107.5081578705",
+        "families": "D+Q+G",
+        "witness_rank": 290
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4454,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemtrotter",
+      "instance": "trot-fe2s2-20o",
+      "action": "ACCEPTED",
+      "submission_id": 4460,
+      "submission_number": 7,
+      "submission_url": "https://qarena.ai/b/chemtrotter/s/7",
+      "artifact_url": "https://qarena.ai/a/4460.json",
+      "leaderboard_url": "https://qarena.ai/b/chemtrotter/leaderboard",
+      "sha256": "686449c4b6aa907e538ae150a6ee65abbcaae6b34325512032731fbe2881a7cd",
+      "bytes": 724432,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent Cartan-rotated double-factorized S2 Suzuki-Trotter decomposition (190.5M -> 92.8M rotations, -51.29%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "total_rotations": 92818912,
+        "r_steps": 388,
+        "c_step": 239224,
+        "alpha2": 235.8864,
+        "n_fragments": 104,
+        "trunc_err_mha": 0.0286
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "total_rotations": 190545520,
+        "r_steps": 517,
+        "c_step": 368560,
+        "alpha2": 318.7509,
+        "n_fragments": 160,
+        "trunc_err_mha": 0.407
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4460,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemtrotter",
+      "instance": "trot-fe4s4-36o",
+      "action": "ACCEPTED",
+      "submission_id": 4466,
+      "submission_number": 8,
+      "submission_url": "https://qarena.ai/b/chemtrotter/s/8",
+      "artifact_url": "https://qarena.ai/a/4466.json",
+      "leaderboard_url": "https://qarena.ai/b/chemtrotter/leaderboard",
+      "sha256": "a6cf785b798edbd5ade7880bebedb48e0a2dfa38ef84020b6c245fbfb4e96fe3",
+      "bytes": 7000728,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent Cartan-rotated double-factorized S2 Suzuki-Trotter decomposition (8.68B -> 6.29B rotations, -27.51%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "total_rotations": 6292113072,
+        "r_steps": 2616,
+        "c_step": 2405242,
+        "alpha2": 10185.8536,
+        "n_fragments": 316,
+        "trunc_err_mha": 0.111
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "total_rotations": 8680020480,
+        "r_steps": 3026,
+        "c_step": 2868480,
+        "alpha2": 9592.0052,
+        "n_fragments": 377,
+        "trunc_err_mha": 0.5522
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4466,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemtrotter",
+      "instance": "trot-femoco-54o",
+      "action": "ACCEPTED",
+      "submission_id": 4473,
+      "submission_number": 10,
+      "submission_url": "https://qarena.ai/b/chemtrotter/s/10",
+      "artifact_url": "https://qarena.ai/a/4473.json",
+      "leaderboard_url": "https://qarena.ai/b/chemtrotter/leaderboard",
+      "sha256": "aa479b913d6c61e8cb76ead46ab92346d38b6d3957fdabdd27b8084d0cd1e5c2",
+      "bytes": 22192182,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent Cartan-rotated double-factorized S2 Suzuki-Trotter decomposition (179.7B -> 151.2B rotations, -15.88%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "total_rotations": 151177468671,
+        "r_steps": 8669,
+        "c_step": 17438859,
+        "alpha2": 108227.6152,
+        "n_fragments": 1023,
+        "trunc_err_mha": 0.1598
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "total_rotations": 179712287820,
+        "r_steps": 11727,
+        "c_step": 15324660,
+        "alpha2": 100192.0466,
+        "n_fragments": 888,
+        "trunc_err_mha": 0.8714
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4473,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemtrotter",
+      "instance": "trot-p450-58o",
+      "action": "ACCEPTED",
+      "submission_id": 4481,
+      "submission_number": 11,
+      "submission_url": "https://qarena.ai/b/chemtrotter/s/11",
+      "artifact_url": "https://qarena.ai/a/4481.json",
+      "leaderboard_url": "https://qarena.ai/b/chemtrotter/leaderboard",
+      "sha256": "5c652b9e99ecec9b9bbff344d3e1e1643618bf8ca4f81931f3dac06bcc14c7c7",
+      "bytes": 25184426,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent Cartan-rotated double-factorized S2 Suzuki-Trotter decomposition (310.7B -> 252.1B rotations, -18.87%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "total_rotations": 252068842740,
+        "r_steps": 11765,
+        "c_step": 21425316,
+        "alpha2": 218695.0004,
+        "n_fragments": 1075,
+        "trunc_err_mha": 0.02
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "total_rotations": 310700729772,
+        "r_steps": 19791,
+        "c_step": 15699092,
+        "alpha2": 214253.2192,
+        "n_fragments": 788,
+        "trunc_err_mha": 1.053
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4481,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chemtrotter",
+      "instance": "trot-ru-xviii-56o",
+      "action": "ACCEPTED",
+      "submission_id": 4472,
+      "submission_number": 9,
+      "submission_url": "https://qarena.ai/b/chemtrotter/s/9",
+      "artifact_url": "https://qarena.ai/a/4472.json",
+      "leaderboard_url": "https://qarena.ai/b/chemtrotter/leaderboard",
+      "sha256": "965cd268b5bf56ab35be0e52b73fd3fe9536b97659d26949e76cee03f188b80b",
+      "bytes": 29527423,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent Cartan-rotated double-factorized S2 Suzuki-Trotter decomposition (156.5B -> 118.5B rotations, -24.27%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "total_rotations": 118524990019,
+        "r_steps": 5081,
+        "c_step": 23327099,
+        "alpha2": 38229.1291,
+        "n_fragments": 1271,
+        "trunc_err_mha": 0.1192
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "total_rotations": 156501593024,
+        "r_steps": 7817,
+        "c_step": 20020672,
+        "alpha2": 38375.7393,
+        "n_fragments": 1078,
+        "trunc_err_mha": 0.9719
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4472,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "chipmem",
+      "instance": "cm-boston-r8",
+      "action": "ACCEPTED",
+      "submission_id": 4443,
+      "submission_number": 9,
+      "submission_url": "https://qarena.ai/b/chipmem/s/9",
+      "artifact_url": "https://qarena.ai/a/4443.json",
+      "leaderboard_url": "https://qarena.ai/b/chipmem/leaderboard",
+      "sha256": "5cd70cde6df295a07b785246da1903feec94d8707dd2b7e959153d9f21f639c7",
+      "bytes": 16896,
+      "license": "CC-BY-4.0",
+      "builds_on": "chipmem#5",
+      "note": "Commutation-free ASAP CZ layer rescheduling over qarena_auto_research chipmem#5 (d=6, 18 -> 16 CZ layers)",
+      "credit": "Builds on chipmem#5 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/chipmem/s/5)",
+      "live_score": {
+        "distance": 6,
+        "cz_layers": 16,
+        "cz_gates": 316
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "distance": 6,
+        "cz_layers": 18,
+        "cz_gates": 316
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4443,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "constadd",
+      "instance": "add12-945-a3",
+      "action": "ACCEPTED",
+      "submission_id": 4447,
+      "submission_number": 127,
+      "submission_url": "https://qarena.ai/b/constadd/s/127",
+      "artifact_url": "https://qarena.ai/a/4447.json",
+      "leaderboard_url": "https://qarena.ai/b/constadd/leaderboard",
+      "sha256": "9498cfe71a6dab6c10233ba75145da48fed3dbd3cd8d8a267fb40931d2eaa54f",
+      "bytes": 1293,
+      "license": "CC-BY-4.0",
+      "builds_on": "constadd#109",
+      "note": "Deferred MX/PCZ uncompute over qarena_auto_research constadd#109 (26 -> 20 CCX)",
+      "credit": "Builds on constadd#109 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/constadd/s/109)",
+      "live_score": {
+        "toffoli": 20,
+        "gates": 98,
+        "ancillas": 3
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "toffoli": 26,
+        "gates": 86,
+        "ancillas": 3
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4447,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "constadd",
+      "instance": "cadd12-9b7-a3",
+      "action": "ACCEPTED",
+      "submission_id": 4444,
+      "submission_number": 125,
+      "submission_url": "https://qarena.ai/b/constadd/s/125",
+      "artifact_url": "https://qarena.ai/a/4444.json",
+      "leaderboard_url": "https://qarena.ai/b/constadd/leaderboard",
+      "sha256": "c4ebb25aa57763e9fdd25844d5d761affb7ccf5a546d79f89131af8386b9d00a",
+      "bytes": 1644,
+      "license": "CC-BY-4.0",
+      "builds_on": "constadd#106",
+      "note": "Deferred MX/PCZ uncompute over yicheng constadd#106 (30 -> 23 CCX)",
+      "credit": "Builds on constadd#106 (yicheng, CC-BY-4.0, https://qarena.ai/b/constadd/s/106)",
+      "live_score": {
+        "toffoli": 23,
+        "gates": 123,
+        "ancillas": 3
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_score": {
+        "toffoli": 30,
+        "gates": 109,
+        "ancillas": 3
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4444,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "constadd",
+      "instance": "cadd12-c29-a3",
+      "action": "ACCEPTED",
+      "submission_id": 4445,
+      "submission_number": 126,
+      "submission_url": "https://qarena.ai/b/constadd/s/126",
+      "artifact_url": "https://qarena.ai/a/4445.json",
+      "leaderboard_url": "https://qarena.ai/b/constadd/leaderboard",
+      "sha256": "cb799e5b56a5a4a214bba0d6461355dd78e9819bb71045bc05778c632277395b",
+      "bytes": 1780,
+      "license": "CC-BY-4.0",
+      "builds_on": "constadd#117",
+      "note": "Deferred MX/PCZ uncompute over qarena_auto_research constadd#117 (30 -> 23 CCX)",
+      "credit": "Builds on constadd#117 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/constadd/s/117)",
+      "live_score": {
+        "toffoli": 23,
+        "gates": 134,
+        "ancillas": 3
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "toffoli": 30,
+        "gates": 120,
+        "ancillas": 3
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4445,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "croute",
+      "instance": "cr1024-grid32",
+      "action": "ACCEPTED",
+      "submission_id": 4450,
+      "submission_number": 52,
+      "submission_url": "https://qarena.ai/b/croute/s/52",
+      "artifact_url": "https://qarena.ai/a/4450.json",
+      "leaderboard_url": "https://qarena.ai/b/croute/leaderboard",
+      "sha256": "74368d53cf91ef83dfa3aa6d59d72fcd4a025bc7fd62b032b8aa38ffa46ce776",
+      "bytes": 639740,
+      "license": "CC-BY-4.0",
+      "builds_on": "croute#49",
+      "note": "Parity-network peephole and routing compaction over qarena_auto_research croute#49 (124,801 -> 124,757 CX)",
+      "credit": "Builds on croute#49 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/croute/s/49)",
+      "live_score": {
+        "cx": 124757,
+        "two_qubit_depth": 4972
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "cx": 124801,
+        "two_qubit_depth": 4972
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4450,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "croute",
+      "instance": "cr256-grid16",
+      "action": "ACCEPTED",
+      "submission_id": 4458,
+      "submission_number": 53,
+      "submission_url": "https://qarena.ai/b/croute/s/53",
+      "artifact_url": "https://qarena.ai/a/4458.json",
+      "leaderboard_url": "https://qarena.ai/b/croute/leaderboard",
+      "sha256": "80db6d4ef8ea982b3ea85faa753bd8fe4937e3c07548cd037488217291266502",
+      "bytes": 57110,
+      "license": "CC-BY-4.0",
+      "builds_on": "croute#51",
+      "note": "Parity-network peephole and routing compaction over wrigleyadam croute#51 (12,596 -> 12,576 CX)",
+      "credit": "Builds on croute#51 (wrigleyadam, CC-BY-4.0, https://qarena.ai/b/croute/s/51)",
+      "live_score": {
+        "cx": 12576,
+        "two_qubit_depth": 785
+      },
+      "prev_top_user": "wrigleyadam",
+      "prev_top_score": {
+        "cx": 12596,
+        "two_qubit_depth": 785
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4458,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "croute",
+      "instance": "cr4096-grid64",
+      "action": "ACCEPTED",
+      "submission_id": 4461,
+      "submission_number": 54,
+      "submission_url": "https://qarena.ai/b/croute/s/54",
+      "artifact_url": "https://qarena.ai/a/4461.json",
+      "leaderboard_url": "https://qarena.ai/b/croute/leaderboard",
+      "sha256": "c0f14225c228ea1ea62b61832c80ce61bfeda2768222ac7dee319b25be223600",
+      "bytes": 6622209,
+      "license": "CC-BY-4.0",
+      "builds_on": "croute#50",
+      "note": "Parity-network peephole and routing compaction over qarena_auto_research croute#50 (1,136,778 -> 1,136,531 CX)",
+      "credit": "Builds on croute#50 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/croute/s/50)",
+      "live_score": {
+        "cx": 1136531,
+        "two_qubit_depth": 23085
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "cx": 1136778,
+        "two_qubit_depth": 23085
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4461,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "distill",
+      "instance": "tri96-k4-p1000",
+      "action": "ACCEPTED",
+      "submission_id": 4452,
+      "submission_number": 44,
+      "submission_url": "https://qarena.ai/b/distill/s/44",
+      "artifact_url": "https://qarena.ai/a/4452.json",
+      "leaderboard_url": "https://qarena.ai/b/distill/leaderboard",
+      "sha256": "6a9a50f6ff45e584313b546207a3dea6e72e76633271992adf0f616a13c8ad83",
+      "bytes": 628,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent triorthogonal magic-state distillation code 44.4.3.e",
+      "credit": "Independent construction",
+      "live_score": {
+        "cost": {
+          "num": "b531abc364abac0dc694ceb16c679557cb8683676fe078f236000000000000000",
+          "den": "fc3455b055be7155f65130b8098f06b069278bddd0f7322faebe3924f96d13e1"
+        },
+        "q_bad": {
+          "num": "caeb47c358861d1b12b073f53985c028fb3f8cff84d6c719a84da38d4dcf79c6983e6c0efa796bf8996c32e5347",
+          "den": "5aa7b02ad3dcba4f9f57b6745b170f4c742c9e5da934dd81fb7fc031d4ed91ffa1432e8863e4a73aa7a994a4000000000"
+        },
+        "n": 44,
+        "rank": 11
+      },
+      "prev_top_user": "lit-wills-jain-singh",
+      "prev_top_score": {
+        "cost": {
+          "num": "20f1c22386aad976de4999f1b69e783e821874fb88b47314c4000000000000000",
+          "den": "2ddaf84b6ecd85525b95dce0c6f18dc8f58e8975d8b745c03922c9c87004af93"
+        },
+        "q_bad": {
+          "num": "259696141421bd86282de1e6f4b3e1299b268d71f2382ca6bf764d77852018271ac935523e1c30f40261dd",
+          "den": "1151686bec375306968a371cf055cec5882012dfc622b0976ccc18fb3ee4cdbd1de478725b360a88286000000000"
+        },
+        "n": 44,
+        "rank": 11
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4452,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "ebit",
+      "instance": "bb288-k144",
+      "action": "ACCEPTED",
+      "submission_id": 4453,
+      "submission_number": 50,
+      "submission_url": "https://qarena.ai/b/ebit/s/50",
+      "artifact_url": "https://qarena.ai/a/4453.json",
+      "leaderboard_url": "https://qarena.ai/b/ebit/leaderboard",
+      "sha256": "16b32fb55631b2d2e20cbf930159275f9a779048ea09cf9ded697888fd859e96",
+      "bytes": 1165,
+      "license": "CC-BY-4.0",
+      "builds_on": "ebit#6",
+      "note": "Bipartition placement and Bell-pair routing refinement over ebit#6 (538 -> 536 ebits)",
+      "credit": "Builds on ebit#6 (qarena-baseline, Apache-2.0, https://qarena.ai/b/ebit/s/6)",
+      "live_score": {
+        "bell_pairs": 536
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "bell_pairs": 538
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4453,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "energy",
+      "instance": "j1j2-10x10-11of20",
+      "action": "ACCEPTED",
+      "submission_id": 4475,
+      "submission_number": 29,
+      "submission_url": "https://qarena.ai/b/energy/s/29",
+      "artifact_url": "https://qarena.ai/a/4475.json",
+      "leaderboard_url": "https://qarena.ai/b/energy/leaderboard",
+      "sha256": "13e17a0eb02432871ee1a6c6fe7c9ffd2cea5917c2eec1937795fdf45c57d63a",
+      "bytes": 3889821,
+      "license": "CC-BY-4.0",
+      "builds_on": "energy#28",
+      "note": "Exact rational SOS ground-state certificate tightening kristofferselberg energy#28 (+396 ticks, 50925/96000 -> 50529/96000)",
+      "credit": "Builds on energy#28 (kristofferselberg, CC-BY-4.0, https://qarena.ai/b/energy/s/28)",
+      "live_score": {
+        "neg_bound": {
+          "num": "41cb",
+          "den": "7d00"
+        },
+        "products": 2946908,
+        "terms": 31826
+      },
+      "prev_top_user": "kristofferselberg",
+      "prev_top_score": {
+        "neg_bound": {
+          "num": "2a7",
+          "den": "500"
+        },
+        "products": 2492876,
+        "terms": 32726
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4475,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "energy",
+      "instance": "j1j2-10x10-half",
+      "action": "ACCEPTED",
+      "submission_id": 4478,
+      "submission_number": 30,
+      "submission_url": "https://qarena.ai/b/energy/s/30",
+      "artifact_url": "https://qarena.ai/a/4478.json",
+      "leaderboard_url": "https://qarena.ai/b/energy/leaderboard",
+      "sha256": "432c0428bf61d2e3f3dd128bf663b1c0a6b6f0759806981edee4e58155036bb4",
+      "bytes": 3882654,
+      "license": "CC-BY-4.0",
+      "builds_on": "energy#27",
+      "note": "Exact rational SOS ground-state certificate tightening kristofferselberg energy#27 (+247 ticks, 51611/96000 -> 51364/96000)",
+      "credit": "Builds on energy#27 (kristofferselberg, CC-BY-4.0, https://qarena.ai/b/energy/s/27)",
+      "live_score": {
+        "neg_bound": {
+          "num": "3229",
+          "den": "5dc0"
+        },
+        "products": 2953715,
+        "terms": 31901
+      },
+      "prev_top_user": "kristofferselberg",
+      "prev_top_score": {
+        "neg_bound": {
+          "num": "c99b",
+          "den": "17700"
+        },
+        "products": 2492876,
+        "terms": 32726
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4478,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "energy",
+      "instance": "j1j2-8x8-half",
+      "action": "ACCEPTED",
+      "submission_id": 4519,
+      "submission_number": 31,
+      "submission_url": "https://qarena.ai/b/energy/s/31",
+      "artifact_url": "https://qarena.ai/a/4519.json",
+      "leaderboard_url": "https://qarena.ai/b/energy/leaderboard",
+      "sha256": "cf8c5c9c8ba3c9668e828fca2b66c6843208d060cc98bb2a6060bbd62e7c5e59",
+      "bytes": 1625642,
+      "license": "CC-BY-4.0",
+      "builds_on": "energy#26",
+      "note": "Exact rational SOS ground-state certificate tightening kristofferselberg energy#26 (+1 tick, 51305/96000 -> 51304/96000)",
+      "credit": "Builds on energy#26 (kristofferselberg, CC-BY-4.0, https://qarena.ai/b/energy/s/26)",
+      "live_score": {
+        "neg_bound": {
+          "num": "190d",
+          "den": "2ee0"
+        },
+        "products": 2371996,
+        "terms": 19414
+      },
+      "prev_top_user": "kristofferselberg",
+      "prev_top_score": {
+        "neg_bound": {
+          "num": "2815",
+          "den": "4b00"
+        },
+        "products": 3937329,
+        "terms": 29265
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4519,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "fermion",
+      "instance": "hub32x32",
+      "action": "ACCEPTED",
+      "submission_id": 4485,
+      "submission_number": 52,
+      "submission_url": "https://qarena.ai/b/fermion/s/52",
+      "artifact_url": "https://qarena.ai/a/4485.json",
+      "leaderboard_url": "https://qarena.ai/b/fermion/leaderboard",
+      "sha256": "305be9d28910c4da682c2a2e3f6dd4d8a9b2e65ee8c1a8eb64d501a26a43d159",
+      "bytes": 16879632,
+      "license": "CC-BY-4.0",
+      "builds_on": "fermion#51",
+      "note": "Simulated annealing over controlled-Pauli two-qubit Clifford conjugations on kazad fermion#51 (40,894 -> 40,889)",
+      "credit": "Builds on fermion#51 (kazad, CC-BY-4.0, https://qarena.ai/b/fermion/s/51)",
+      "live_score": {
+        "weight": 40889,
+        "maxweight": 18
+      },
+      "prev_top_user": "kazad",
+      "prev_top_score": {
+        "weight": 40894,
+        "maxweight": 18
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4485,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "ftprep",
+      "instance": "bh49-t2",
+      "action": "ACCEPTED",
+      "submission_id": 4456,
+      "submission_number": 244,
+      "submission_url": "https://qarena.ai/b/ftprep/s/244",
+      "artifact_url": "https://qarena.ai/a/4456.json",
+      "leaderboard_url": "https://qarena.ai/b/ftprep/leaderboard",
+      "sha256": "c5c88e86e9f942de0c25e64b3df885b84158911b493fcb542714bd7290763a06",
+      "bytes": 4175,
+      "license": "CC-BY-4.0",
+      "builds_on": "ftprep#38",
+      "note": "Fault-tolerant preparation CNOT/flag schedule compaction on aurora ftprep#38 (cost 215.40 -> 208.96, 173 -> 170 CX)",
+      "credit": "Builds on ftprep#38 (aurora, CC-BY-4.0, https://qarena.ai/b/ftprep/s/38)",
+      "live_score": {
+        "cost": {
+          "num": "6868edf282646045689146cfbfa03f40db32c999593b9718efe9d8475b486659ea350d314e98ed5197d86912166bee6c76325e00fe992d944ca9d80b8cc8ef0fc21cfa7c6761d05611ae1cfb554ecbc59a90a1dd5b784660fac4cdfd7706ca9c0cd8aa995538ee39bb099fc3b907ecc0ca8fad83426f6deac868ddebb38b744c7acf3f954473520e8ccccfa77bea09fdcd91eadf592cd4419ad706dd33e063b7fda99307a2fdd103d278e2ec1fcd19366935b4a72e76c2425061bf10769be1e2d4541e47e4ac01b8b0a08dacb0a7f14786bb2d98eeb75bdc4b6c62ba52589dc3565d1b25076b509294783e51322006f84e934b5e30829e2c93e37ce9856179f2a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "den": "7fea4d5e70d4365525d22db8329f1ec36a2236225c6ba5d05c56d0a9dea1bbd7c84bd22a6ef17fa65a68a1d4550bcc1ce6e06d1b79af1e9e43b34f7c8afd74ecc9ed314c1effdbf410086d72711e585f27a313be4e64e0f0ddc041193f0e3b8549841b42d845ac035a3a78a3b6538f9cfe5a03157d6e4321c0e833f39b0d439e833e90e6b992ea14df090521152a6879648f2600082bf5f2be8690bb62e2957bd9d674855f8ba05e65d3ec0721f055f23df22c238c7d93ce3d7d91bfa86ee8e8df347cbb10a8e20a5bc9be66bfafc3ed2b0f2c17ff6f2c58515c2c4fa1e73e3f72fe40a629af0d12dd00c64a695e596f94bd303c224b09bde7e1a49b96c2fc07b50126a409ec415f720fa50e66823571f0597893d2c55df1e6a3398a8ea58bf547b4b8c09e7c4acb08c3b0d28a8d7f922208ae0b407a056712b3155f0df3824b8da2e1b3ce4b7c65b29c091922c0097d00773c63e41315603027143fc09c2decae8f0fa3e7a8a741356657d289"
+        },
+        "ancillas": 2,
+        "cx": 170,
+        "p_accept_lower": {
+          "num": "7fea4d5e70d4365525d22db8329f1ec36a2236225c6ba5d05c56d0a9dea1bbd7c84bd22a6ef17fa65a68a1d4550bcc1ce6e06d1b79af1e9e43b34f7c8afd74ecc9ed314c1effdbf410086d72711e585f27a313be4e64e0f0ddc041193f0e3b8549841b42d845ac035a3a78a3b6538f9cfe5a03157d6e4321c0e833f39b0d439e833e90e6b992ea14df090521152a6879648f2600082bf5f2be8690bb62e2957bd9d674855f8ba05e65d3ec0721f055f23df22c238c7d93ce3d7d91bfa86ee8e8df347cbb10a8e20a5bc9be66bfafc3ed2b0f2c17ff6f2c58515c2c4fa1e73e3f72fe40a629af0d12dd00c64a695e596f94bd303c224b09bde7e1a49b96c2fc07b50126a409ec415f720fa50e66823571f0597893d2c55df1e6a3398a8ea58bf547b4b8c09e7c4acb08c3b0d28a8d7f922208ae0b407a056712b3155f0df3824b8da2e1b3ce4b7c65b29c091922c0097d00773c63e41315603027143fc09c2decae8f0fa3e7a8a741356657d289",
+          "den": "9d3a9f8b4ee575ddfad4bef6960665468f5b89eff5cf31d73f1de24d5642dc63429225efe5cb2f298d51ef8aac4e33d687d36061dfc589e85b5a1e2f82b016ae517cf4af4a5d1596b13661dadad102ab12ebdeaab3e851e35b82b7b3e670a08a9de2e2c8c89e0359f280f0962bb79abbebc3478c70173c1c48e63314a1f321944c8362c2a95651673a6da5205a394844f9543483894c8aed5598226e3c0ca23632b10d990d8a43c9853a8ef120d47a4be9ba494409bbdf42bb4dec853720f3c80684b21df4f6f98e97885cdfe8e4ceba041ce146acbfc9940527bbd34ed3c06566f29b52ddfef7d3b266c43e093943b82e0afc095216034623f93492daed241000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "locations": 293,
+        "a1": 16,
+        "a3": 108,
+        "a15": 579
+      },
+      "prev_top_user": "aurora",
+      "prev_top_score": {
+        "cost": {
+          "num": "1d0cd22dd384a36372d554ff4d54ab94d186440bc9a5f8d9de48d177781adb4e9a6f6f8cb5bb70929973d4f18836b9de6d66548dbe6df827e6ad728f708a028bbe789bd2dc48fea436a9534644890ef88128582f74af50b010d037aa238ff35eba919b5e1e87fb892693845ad6b89f73825ec06849ecaae74f9bb8968986d2873f455bda4edd309c3864f149920ca510c24caed4f247d5b7ae9d32f540835606af55081d2b1af57395150340e6f231479e2e8258b02a21113d06368a421011febd9e48b3d68f732abca17ea2f6dd28a1614fc35b61b151be9e39a7b9abdcf08bbe3f4fb1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "den": "22869271c4b2c5b98bff29ac7ecb4c0cabc66b6ad5abf80f237f2171835e41079f564d3ea06efdbe74bba43be48915e79c060cbe195dbd85fa0f354adde89073607565fb78664dc39fe40433714e27ebe894e228142a7b38f08f6d3cf25ac7da8a3e1aec65c90987399846cab49aa988411390bb1a1917eac00d7fd195f2da37ea8027939230b3b04194d32a4ec2154da81b31d03a70b9f105be99d929b500a5c7754238fb2baeffd16779547c4bafc7f3d7c2b46e9e13227e97eff22ba3a5e88b87805535baa80eb6d57ce68561194f13648ae0343c799e5d948b4b960923214baf8f029055b9420c94b58e96fa9e763f946803f063ff0b924c17de1d5349d94e79bb4397d1d52765dc54f0a4c1564c906ea7e9602202db487441aefd5a84afa30dc28efdba3b192afd4613b4130e09b74206aa15b1507df271c7c9a686dc1f4906bb80f"
+        },
+        "ancillas": 2,
+        "cx": 173,
+        "p_accept_lower": {
+          "num": "22869271c4b2c5b98bff29ac7ecb4c0cabc66b6ad5abf80f237f2171835e41079f564d3ea06efdbe74bba43be48915e79c060cbe195dbd85fa0f354adde89073607565fb78664dc39fe40433714e27ebe894e228142a7b38f08f6d3cf25ac7da8a3e1aec65c90987399846cab49aa988411390bb1a1917eac00d7fd195f2da37ea8027939230b3b04194d32a4ec2154da81b31d03a70b9f105be99d929b500a5c7754238fb2baeffd16779547c4bafc7f3d7c2b46e9e13227e97eff22ba3a5e88b87805535baa80eb6d57ce68561194f13648ae0343c799e5d948b4b960923214baf8f029055b9420c94b58e96fa9e763f946803f063ff0b924c17de1d5349d94e79bb4397d1d52765dc54f0a4c1564c906ea7e9602202db487441aefd5a84afa30dc28efdba3b192afd4613b4130e09b74206aa15b1507df271c7c9a686dc1f4906bb80f",
+          "den": "2afcc68dccf98bac51240179c9bcec24b9bf4893a9a72c2c32bba9625be6a1bfc869b5585b596fd47e732c4f37115a1263bc6b5cd8ae913f7bd2ca13e333ce7ee19f3c68db6d7ebac44ee8bad8d6a72ba8ed45d2cd38b297089a37bc22dde46e94d18ba46e49f66f34a504f6e1fdf64f2e6ba7d1132010227eae332eaaf3e6255c258670eb14ff6c595e9ec2b1a5355e593ab8b8e44cb41d1ffbdaf193419b6a13ba7f6dc086991594192cc4aa17f60e3b75a7b9fd48b326d3a491d1077de265b868010a1e6cb056eabca9a2b8c50b4a8d0a02020b622322f303edd614839c2ef8f795000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "locations": 260,
+        "a1": 9,
+        "a3": 0,
+        "a15": 491
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4456,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "ftprep",
+      "instance": "golay23-t3",
+      "action": "ACCEPTED",
+      "submission_id": 4459,
+      "submission_number": 245,
+      "submission_url": "https://qarena.ai/b/ftprep/s/245",
+      "artifact_url": "https://qarena.ai/a/4459.json",
+      "leaderboard_url": "https://qarena.ai/b/ftprep/leaderboard",
+      "sha256": "446583304c35db25e2293b9139e6a7250aa3f687658138fd8751283ee8fb69ff",
+      "bytes": 3746,
+      "license": "CC-BY-4.0",
+      "builds_on": "ftprep#238",
+      "note": "Fault-tolerant preparation CNOT/flag schedule compaction on yicheng ftprep#238 (cost 216.51 -> 211.30, 171 -> 168 CX)",
+      "credit": "Builds on ftprep#238 (yicheng, CC-BY-4.0, https://qarena.ai/b/ftprep/s/238)",
+      "live_score": {
+        "cost": {
+          "num": "28634079231dd879274c87b49556c5f0c5e0db009358d8bb6107ed6e5868fdab6eddfa2a05ad84c643cbca37e10e65c9767db382c3a63a21a4c979654df9735918e855e5b2182e33fc94d0a49b3fb0d444429960bd7e29de979bbe5e59a14ab622ddec9e714580f29b717e83aaf68521795bb0ff9b2702c3b1121c8e0ec92e3b16463af239457904b2e79052aa50162bdbbad30d4fd5b145ea8e6d10b6aa6df131c596bc676ee6a6e1a98e07c54303ba8a3185e1ee01f83279e0fd519abf28e527ff70d3aa82f86090606d4029b7e1599cc4039639aa4460289e960646de2df45c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "den": "30eeca3893e479d1fed15334275f3f8997324fe0f1a5ac0a926b4a1c959263a21b028d0d2bb3fcb21e923836c95e6ae1cf313f7b4c253e41d9c9c49b9ef765e61e548f5b10c66357b7125d56c1177eaaad010f4527eb5724bbf0798752a6ad1b5c9b3f77c843c90573eaf444373bff66cfa5085453f432d2a05916f6d120e016635555d2ff1b5963c5cfe8dc85cdc95d895be266344dd788fd60ffeabf8070c6fffc574111b704e85e149cda44a7d8046ee2d7eb1dbb261faf7e3c142378c62e4c62e7fca19a798fb3bbe480272415410f56342888ec3d9c13a7547a27956e38fec66cb92929f13c711119b7b4be90b34c99cccf4f6f4248ee866f24c3652c5286be0d557485f44644405a299d7cb5f3a4b787504e3170e49189f01228f59eccd96f41600c958266388dcba6103e119c3d93352f61af45d0ba7802f3f4ffa86b"
+        },
+        "ancillas": 16,
+        "cx": 168,
+        "p_accept_lower": {
+          "num": "92cc5ea9bbad6d75fc73f99c761dbe9cc596efa2d4f1041fb741de55c0b72ae65107a727831bf6165bb6a8a45c1b40a56d93be71e46fbac58d5d4dd2dce631b25afdae1132532a072537180443467c0007032dcf77c2056e33d16c95f7f4075215d1be6758cb5b105bc0dccca5b3fe346eef18fcfbdc9877e10b44e47362a0432a000178fd520c2b516fba9591695c189c13a7329ce9869af822ffc03e815254fff505c335250eb91a3dd68ecdf7880d4ca887c15931725f0e7ab43c6a6a528ae528b7f5e4cf6caf1b33ad80756c3fc32e029c799ac4b8d43af5fd6e76c04aaafc53462b7b7dd3b553334d271e3bb219e5cd666dee4dc6dacb934d6e4a2f84f7943a28005d91dcd2ccc10e7cd87621daee2695f0ea9452adb49dd0367ae0dc668c4dc42025c08732a9a962f230ba34d4b8b99f8e250dd1722f6808dbdefef941",
+          "den": "b8a126bc0e3f4b4e6a826c5e18681b281adf56de0f4d035896ffab1d01dff558d63fe55263193a65c835e591bbaf882b423ea255c78a2e50a82b4f85f6bd7d0504261af57749f7c914f170a757fe9613813074036240bf67475a41af509830f77ad1f08b2a624d79a206d4a30d8b852b4f5a04907c200ca329775df71f0565a065d3569c7386bb8331d96f30c16e1c36359f3285ff3e981b0bafa970f9e688e0e387435d468d42fae3071b913ca0110b9c501ae4400900e6bf723ce2c369df85492203c79dc46f704add612550ff73e2cca4a2aebe781400b9b064aefad31b38800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "locations": 257,
+        "a1": 4,
+        "a3": 6,
+        "a15": 333
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_score": {
+        "cost": {
+          "num": "3586f872d541699d23f0ffdae7a36e9f888a6ff730ff9bd05706ef63d0e325e9595d5643faaaf866322360265821cbc24a9c98a04e71979d72414e761ea0bf96cc4bec20da2d79ce540a5f61040ad712779c44225b24357db937b2bb0ba59f723fa38d74d8b1afe61b716af5a5954b03a6696102c37c6aa9edad9345fd06588e98855d442b9e37acf11bc1b46a94243dd75bbf6dc917eda9174b5567b8f34dfef2f6df0fb2cc44432c81b786034b87f115b9594bdc709c3ae5d0e696de1759c56c4bd48887454b2ed6345e8209938f60e8c45b0a1948600c95d59bb09ac7e40c495c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "den": "3f4a9b75f27b2affc240957a0f51f39a9ee4a4805d18e921eef9485ce130349d084bf19d7ae0d1ea5b14965293f3b2314e0b6478e18b7a4fb82459d117873b162882711ff2b7275c839c75f7a7d8202671ad75bfcbde07cc50685fe8bea60ee6cea163c85f2d283efb23742b2b6f650704cec28a5e030e3e369eea0393c86ae8870f4485d3ba32d7fa51c9a1e8de41aed17bbf28d871f9c47e385d8925c0a7a099722546a55c26de43e5bfb422d97fe0de983e2ba338933ea2e0f84a77573c89084a5677cc057be0bdd99c537d2b1b80a7f757897f3c89f75b77120051c06827c519cfe7e71172ec7726203e5f3c86148506b8fed9c39985a7facf8f4ce47b601f9850809533b6518f8548d80626b1a16180e8831763e30962f2d059e8cc20fcc1ed55a763ff0ac6a48582cdee9fce2ee606341aa1a6541b71de2758f5c10dabe5d"
+        },
+        "ancillas": 16,
+        "cx": 171,
+        "p_accept_lower": {
+          "num": "2399f7725865482fdd445414a89e1906f9609c88345e0323166c38b43eab1d9854aab7e8951e7613d33b948e7339143bbbe66883fede74ccd79472859d3c113c76c95fa1f88706240a08025b4e6992159ff1923be2ace462ed3ab5f2eb3d6861d43ac820b58966a36d43f158486ea8d3f2b44d6dd4e1b802feb963a20320bc22cbf8968b4718bc997cce016b12fd04f255d59b86f9c01c7e86ffb49d253c5e4a565034f7bd03d5dd06313bd5539a57ee7d35a2f88bcfd2d33b9e8ba9e321120d14a9d0a362c315ae6aca67eef6683f785e7b213d57920d9b2372fa202dfc3a965ede84f271f9d0a50305722315920b6b8ad3c80f5a7e065b2e7d14c09b40856611c5ad4853ed168de0baf8f98375c3eac6d882c9bd282fb547a8953292f2d28e2d15802e283f760fbc8b1993d639e3fa61637d4efaed8f4f700cf6220a3c97b0b145",
+          "den": "2d1357f4e97a73e2a500d774f8f56aa14a8f86b536bc4d5120dd6b4694f52d66304e997c9d31a8c1d961288c14525abe8fac4aa1f1373c4eb10e92ea34bd4305b9834d94ed9f8efe979cf200dafba7a3c30a5452d37ccebab6eb89094d2d27f46b7c4139f9d8ffea320eaae9cece900312df7a1d464dd315d59fa470d512d14fa8dc18a5323464c787ab95a5673961e33c175dd5b6d0c8229a5a62de1502c86ae78c85f245b97cda406d3c3af54d142955a98e90b9a232b855bd63dd5cb559120a5acdec3c047534ea470c379c465dcadef631b7a98050e22d559094b83c8a254b40000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "locations": 258,
+        "a1": 2,
+        "a3": 0,
+        "a15": 306
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4459,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "ftprep",
+      "instance": "surface49-t3",
+      "action": "ACCEPTED",
+      "submission_id": 4469,
+      "submission_number": 246,
+      "submission_url": "https://qarena.ai/b/ftprep/s/246",
+      "artifact_url": "https://qarena.ai/a/4469.json",
+      "leaderboard_url": "https://qarena.ai/b/ftprep/leaderboard",
+      "sha256": "94edd76ef44293e8e2d5708da1fe6a06d0d44a2937f60b2f8baa2d897a7084f2",
+      "bytes": 5179,
+      "license": "CC-BY-4.0",
+      "builds_on": "ftprep#231",
+      "note": "Fault-tolerant preparation CNOT/flag schedule compaction on qarena_auto_research ftprep#231 (cost 293.79 -> 285.64, 216 -> 213 CX)",
+      "credit": "Builds on ftprep#231 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/ftprep/s/231)",
+      "live_score": {
+        "cost": {
+          "num": "48eb667c5ae885f7d3c92fc6a9b0efdca6551f4c991665f8dfbfaaadbaaf92fc41f068c620c36f9de904db95d3f4a93d4efdca2b79c002e8ab3f3f6a0e73f4740cc3aec8aa24b737ba5f7b198d465321c22193359f157eef4d80cf77a06aa04f6b59bb7fc94ff4525a147bbb3c7a4d4d79159beacede46627c4d9c490028be63a7d9743799fca942e19b39a0ef8d12edc41b2cfd8ed8b33f9aa676d83108e77be8699184b6ec98285c4d09011e311348cf3afeaefbd842dae965e804a45644b5bfa31544184bfaadbfde568ba754aaa73e9749e025732bdd30b2887b142db86b85f8c63b80f323171f0dd3d05dbd586dd2b2b4b90fb2eb948c8ba608c9505959db46e0bcab181d8cd37394161416864e9c6d11e04c270cec44a41dd904851cc329e39a36d1b3a605c2c1d5fe40f5808fc111dd353233e3eabc7e00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "den": "415a1f7dd6c5bbc28ff784ee7feecc467b4c8ebe637d90fe7dc3fd0e0025f6418b745a2955ca35a5dcfe5f23253d9f867d8b59bd9fa89275740f7a27f3580143838f42cebb2834e1d7a1de4512c957f99264b026d741ef1e8a74f7b9bd992dda7ac5697b7a569d083a880684782cc32fa36a3b082ea0666d87ef70fde9b77b83ff9ddf102e03f943ff093b46b281acd85dc6b4c5c187e6bccd843f3a40d6329d81e2a7e839af8952f3a2fdf1de35cbb35d83c72b113ea1dd386612162f235f99ed8778fd5ddfb2d5e9867fbf8031f60aa313d061a5d7fe8ddffe9a4f136b4495e90e444bf34b021aec96a82ac7b30567bcd5f8c24cff8e637236533f03a0420be3a5fb60541537f480056328edaf071b355d4abaa71ae5c915b777745c9f163accf9ea06324f1c48e4d9d8e6db6451aba7a9c8e819e8b148055b0e4c5553853a46cd989261983891933d46874b475535050fc81138e7750d6f8f46ce82b1189d8cac51b1b833bf73f30f485add36d8f1e5118b03f836133fb09f8d76cec252fbbbdb7fe822942225db3486e45aebb8c0552ddb7ebfaf486d560db128d2886cac729dbd4b183e5daa0ad98ac534e5e9b9e05d41f09a729e3387705b89170cf9b"
+        },
+        "ancillas": 16,
+        "cx": 213,
+        "p_accept_lower": {
+          "num": "c40e5e7984513347afe68ecb7fcc64d371e5ac3b2a78b2fb794bf72a0071e2c4a25d0e7c015ea0f196fb1d696fb8de9378a20d38def9b7605c2e6e77da0803ca8aadc86c31789ea586e59acf385c07ecb72e107485c5cd5b9f5ee72d38cb898f70503c726f03d718af98138d6886498eea3eb1188be1334897ce52f9bd26728bfed99d308a0bebcbfd1bb1d41785068919541e514497b436688cbdaec28297d885a7f7b8ad0e9bf8dae8f9d59aa1631a188b558133bbe597a93236428d6a1ecdc8966af8199f1881bc937f3e8095e21fe93b7124f187fba99ffbceed3a41cdc1bb2acce3d9e10650c5c3f880571910373681ea46e6feab2a56a2f9bd0ae0c623aaf1f220fc3fa7dd8010297ac90d1551a017e02ff550b15b4126665d15dd42b066edbe1296ed54daae8d8ab4922cf502f6fd5ab84dba13d810112ae4fffa8faed468c9b724c8a9b4b9b7d395e1d5ff9f0f2f5833aab65f284eadd46b881349d8a604f515289b3e5bd92dd91097a48ad5af34a10be8a239bf11dea8646c46f8f333927fb867bc6671919d94ad10c32a40ff89927c3f0dd9480229137a7799460557d937e148bb18fe208ca04f9eb1bd2da117c5d1cf57da9a9651129b4526ed1",
+          "den": "106ebcf45c995b7c5afe76ef792b7a8f7869b7bab9ef69e8c2a5c8b7602790e5eacd9d04fc90ffe9e52ff7cb3a94e1a1a5a1c163f02b45299d93a95532215789ed3e202d385ecf25cc40c8cfac74ce3a161d3333bee464b7baee278abb9639c292c880c9de0ace7eba28ac1bc5841fd7c4c05cd38ff8666584934ae193ddea00d2e5491022b3877ed8b334a611ed4ffbe4148bf106f389bf02666a1b15ddf34395ba0b28b9729ce16ef0e8ca2adc2f9d0709b0611f83aa1bb2cb3f1a49170be0d841989f92185556072e7fac17492a100e1ae1c657c36b3ca99f37fee418b9c8e81b377d2f16573b4b81502ef4ac78e2aa12a3515dadba7f38e962b643001422ac018cc92a297da524d589ef5774d9c26427006c3c6dc202c3c006b9eb628112bdb8b2fa53502569dc90a39aa61344a232b84eb1d8d59becc9200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "locations": 359,
+        "a1": 21,
+        "a3": 15,
+        "a15": 628
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "cost": {
+          "num": "89d8ad49fe4eca49dbdf433d33267058180adebf7617d1c1a9e950b41916087bf473f77275f6fc68919eb47e5f59daaa6a0fdf5c6d7c9b0baafd1c665f1a9bdffe5d9fbc1de932c473d3ebbd1a4a3a19ba039c71468363f32f7831c40dc51ba899c391a20e3708a01c1249c0d717ddc85a0eefbfc6144bdff8c4924333eb0751603b8aa124ab1914310f78aba2ea95e8f77b5a6c9770456f89fbb5fad9df6ff032660b75b370f6b97706dba63e6ddbc26e1f80a2836be466431defdacfaf6300e07293cd68c95ed0ac2dee1431c7ac8249fc7c87961324ef5338b4732660f415f5425ad6c3ab3c9d3463d13d15d2946d941daa5b3f93d0fc365fef6d8f503ca48fa3e1d3793dc5be430f9ca037bbc4e63ba347c939d80e609fe8a0a047e8d5de45c9360fbd2877349842d5707223c54946c5c713b45bd040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "den": "781dc6d6d5332c9a898eeb16f37cceb9d2a1274d171104f8d62d30fdaadf79c4a21d25ee0358af5b096b7813766777652cc2eab99181afc0ef77c1f05066f8b3a21567a0b0f31d780e2a560db9ebd3ebcad4e514bb764553efcab27a9c27b3d4f8cc291963a1fb3ff6f0d09c2652a528737c3c44a104b9ffc380cacaedccf60fb28cebe2b089c25a4731c89587780a13b7c20533a9d469c09d6100294f6f848c124e1a35ff66ddfc3204f6605b0659884304c9448679d51fa016ff30e0912cf596575cb5518730d42e45d4807e20281a113733d6734a7e3729316d4bf6c54ee76ff0ffd4944edd174a7d8ef4e03ebd3fa116e208cd12f5c9236bf2f765b25b1dac726677aa4d583c99088ce81128eb5bdfe39d6f15bab569b03f57bd1073e113a5b1632213ee21f08624b098a8543550c3d3342a7289041c89fbbba3274561f66343143e07ccbee7a637830cc9e4c80b45092827956f81c22932e1976b526c1ae652d18ef49fc485f84391ce1db91f5d1bf6b7d7d5df2b718b7c8372493a70f71a38007ff7da7769142c49c3e8162f07ee55c01ca83643976763c7288c568026b74c627ed34e47c95e8e664da7c19a6382e105a6f62878f6c489b6e33"
+        },
+        "ancillas": 24,
+        "cx": 216,
+        "p_accept_lower": {
+          "num": "cab23f8a87c65b44c8212cb6bae29cd9936ff25216ecb863e96c42ac10591d7bd1913001a5a5a7e99fe55aa0d7ce997abb88ec19258ad895941a174587adc3af21841edf2a9a41ba97e7713729bdf59de6474292fc5794fda4a60d2ee782ff7763d8855ad82157fbf0b6600780ab76b442e1a5b3cfb7f9df99e956367149df3a7d4dce0e89e877f85824027c549a9101461768c72e9672750993b045b60c2fac5ee3cc3b1efd969994685fc2999ab715f11813a3a2ed97a55e26cea27af4fbde6db36c71f99422660e15d698d4d643abfd0d2779e28db4fd15836870306cf5268ce6afb6ba4515174db3e13d3a69df5b5fd69d6eda0ffec36bc62a017b9cf9c213010ce9ef6284e6423e6dc79cf50d2b09d019ab74ab1222596ae40f0bc38bd1279b574981a1d945e25dea019c0e19f84a746807a14736f028d8cca35245154fc7813228ad298226e87dad2594b21193047f73c2cc2c2af7a585dcaf851b166d64abc1a13ccd9ba212f2060bd22864ed1f30563c38e8994f9b621dd0db929ea0fc3e80d7f240a981520abc7a97a56f5d6230b4305bdb920f7e7860146cd1f8415550e63604941923cf904ca30b16b487ecdbb989bf644c206ba8649f61",
+          "den": "113b15a93fc9d9493b7be867a664ce0b03015bd7eec2fa38353d2a168322c10f7e8e7eee4ebedf8d1233d68fcbeb3b554d41fbeb8daf9361755fa38ccbe3537bffcbb3f783bd26588e7a7d77a34947433740738e28d06c7e65ef063881b8a3751338723441c6e114038249381ae2fbb90b41ddf7f8c2897bff189248667d60ea2c077154249563228621ef15745d52bd1eef6b4d92ee08adf13f76bf5b3bedfe064cc16eb66e1ed72ee0db74c7cdbb784dc3f014506d7c8cc863bdfb59f5ec601c0e5279ad192bda1585bdc28638f590493f8f90f2c2649dea67168e64cc1e82bea84b5ad8756793a68c7a27a2ba528db283b54b67f27a1f86cbfdedb1ea079491f47c3a6f27b8b7c861f39406f7789cc77468f9273b01cc13fd141408fd1abbc8b926c1f7a50ee693085aae0e4478a928d8b8e2768b7a08000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "locations": 357,
+        "a1": 13,
+        "a3": 0,
+        "a15": 567
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4469,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "hamevo",
+      "instance": "hev-heis8",
+      "action": "ACCEPTED",
+      "submission_id": 4462,
+      "submission_number": 18,
+      "submission_url": "https://qarena.ai/b/hamevo/s/18",
+      "artifact_url": "https://qarena.ai/a/4462.json",
+      "leaderboard_url": "https://qarena.ai/b/hamevo/leaderboard",
+      "sha256": "529144897fd0c37b1ca8d744a36a10dfee9627a865a1a1f4254030b44cd67543",
+      "bytes": 327183,
+      "license": "CC-BY-4.0",
+      "builds_on": "hamevo#17",
+      "note": "Small-angle rotation pruning + L-BFGS Schatten-16 refit over vtm hamevo#17 (6,001 -> 5,991 rotations)",
+      "credit": "Builds on hamevo#17 (vtm, CC-BY-4.0, https://qarena.ai/b/hamevo/s/17)",
+      "live_score": {
+        "rotations": 5991,
+        "weight": 10483
+      },
+      "prev_top_user": "vtm",
+      "prev_top_score": {
+        "rotations": 6001,
+        "weight": 10502
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4462,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "hlfdepth",
+      "instance": "hlf-3x3",
+      "action": "ACCEPTED",
+      "submission_id": 4463,
+      "submission_number": 35,
+      "submission_url": "https://qarena.ai/b/hlfdepth/s/35",
+      "artifact_url": "https://qarena.ai/a/4463.json",
+      "leaderboard_url": "https://qarena.ai/b/hlfdepth/leaderboard",
+      "sha256": "7b007dd91428c5613f9903a18c5e4b2266942832e1cb3a2e95602c7231ed86b1",
+      "bytes": 10535,
+      "license": "CC-BY-4.0",
+      "builds_on": "hlfdepth#34",
+      "note": "Gate-count compaction preserving depth 13 over wrigleyeric hlfdepth#34 (657 -> 644 gates)",
+      "credit": "Builds on hlfdepth#34 (wrigleyeric, CC-BY-4.0, https://qarena.ai/b/hlfdepth/s/34)",
+      "live_score": {
+        "depth": 13,
+        "gates": 644
+      },
+      "prev_top_user": "wrigleyeric",
+      "prev_top_score": {
+        "depth": 13,
+        "gates": 657
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4463,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "intsqrt",
+      "instance": "isqrt-n16-a64",
+      "action": "ACCEPTED",
+      "submission_id": 4464,
+      "submission_number": 62,
+      "submission_url": "https://qarena.ai/b/intsqrt/s/62",
+      "artifact_url": "https://qarena.ai/a/4464.json",
+      "leaderboard_url": "https://qarena.ai/b/intsqrt/leaderboard",
+      "sha256": "c0f22f75fd80356a09c65a2da3fdc805716246fdd288c80f06739b4e97840bc8",
+      "bytes": 5161,
+      "license": "CC-BY-4.0",
+      "builds_on": "intsqrt#57",
+      "note": "Recycled workspace + direct-output carry over yicheng intsqrt#57 (65 -> 64 CCX)",
+      "credit": "Builds on intsqrt#57 (yicheng, CC-BY-4.0, https://qarena.ai/b/intsqrt/s/57)",
+      "live_score": {
+        "toffoli": 64,
+        "gates": 396,
+        "ancillas": 28
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "toffoli": 65,
+        "gates": 410,
+        "ancillas": 23
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4464,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "intsqrt",
+      "instance": "isqrt-n16-a64-mx",
+      "action": "ACCEPTED",
+      "submission_id": 4465,
+      "submission_number": 63,
+      "submission_url": "https://qarena.ai/b/intsqrt/s/63",
+      "artifact_url": "https://qarena.ai/a/4465.json",
+      "leaderboard_url": "https://qarena.ai/b/intsqrt/leaderboard",
+      "sha256": "473488f2d3940a402e0367e8e3f20d03740dcdb1e7af94db6e5a10ccd9054304",
+      "bytes": 5850,
+      "license": "CC-BY-4.0",
+      "builds_on": "intsqrt#57",
+      "note": "Recycled workspace + phase cleanup over yicheng intsqrt#57 (545 -> 452 gates)",
+      "credit": "Builds on intsqrt#57 (yicheng, CC-BY-4.0, https://qarena.ai/b/intsqrt/s/57)",
+      "live_score": {
+        "toffoli": 36,
+        "gates": 452,
+        "ancillas": 28
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_score": {
+        "toffoli": 36,
+        "gates": 545,
+        "ancillas": 36
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4465,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "intsqrt",
+      "instance": "isqrt-n20-a80",
+      "action": "ACCEPTED",
+      "submission_id": 4467,
+      "submission_number": 64,
+      "submission_url": "https://qarena.ai/b/intsqrt/s/64",
+      "artifact_url": "https://qarena.ai/a/4467.json",
+      "leaderboard_url": "https://qarena.ai/b/intsqrt/leaderboard",
+      "sha256": "575c69cc3ce2a89ad8fd759d80098717b2c296638aaa4e126119080c1d35ffe6",
+      "bytes": 8526,
+      "license": "CC-BY-4.0",
+      "builds_on": "intsqrt#57",
+      "note": "Recycled workspace + reduced gates/ancillas over yicheng intsqrt#57 (736 -> 646 gates)",
+      "credit": "Builds on intsqrt#57 (yicheng, CC-BY-4.0, https://qarena.ai/b/intsqrt/s/57)",
+      "live_score": {
+        "toffoli": 100,
+        "gates": 646,
+        "ancillas": 45
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "toffoli": 100,
+        "gates": 736,
+        "ancillas": 55
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4467,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "mcz",
+      "instance": "mcz5-a1",
+      "action": "ACCEPTED",
+      "submission_id": 4468,
+      "submission_number": 46,
+      "submission_url": "https://qarena.ai/b/mcz/s/46",
+      "artifact_url": "https://qarena.ai/a/4468.json",
+      "leaderboard_url": "https://qarena.ai/b/mcz/leaderboard",
+      "sha256": "7c8f9463aa008e776b9f1aadaba596f18467398ccddddfd9c9302b97e88c3665",
+      "bytes": 465,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent clean-room 1-ancilla MCZ5 synthesis via Gidney-style Toffoli ladder + Clifford+T simplification (19 -> 14 T, 42 -> 34 gates)",
+      "credit": "Independent construction",
+      "live_score": {
+        "t": 14,
+        "gates": 34,
+        "ancillas": 1
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_score": {
+        "t": 19,
+        "gates": 42,
+        "ancillas": 1
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4468,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "mcz",
+      "instance": "mcz6-a1",
+      "action": "ACCEPTED",
+      "submission_id": 4470,
+      "submission_number": 47,
+      "submission_url": "https://qarena.ai/b/mcz/s/47",
+      "artifact_url": "https://qarena.ai/a/4470.json",
+      "leaderboard_url": "https://qarena.ai/b/mcz/leaderboard",
+      "sha256": "04e035583bb9fb476495093a48a8577bb72d2b3e7a9926dfdfe33a5a4d48f255",
+      "bytes": 719,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent clean-room 1-ancilla MCZ6 synthesis via Toffoli-pair + 4-T temporary-AND decomposition (27 -> 22 T, 60 -> 56 gates)",
+      "credit": "Independent construction",
+      "live_score": {
+        "t": 22,
+        "gates": 56,
+        "ancillas": 1
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_score": {
+        "t": 27,
+        "gates": 60,
+        "ancillas": 1
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4470,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "mcz",
+      "instance": "mcz6-a2",
+      "action": "ACCEPTED",
+      "submission_id": 4487,
+      "submission_number": 48,
+      "submission_url": "https://qarena.ai/b/mcz/s/48",
+      "artifact_url": "https://qarena.ai/a/4487.json",
+      "leaderboard_url": "https://qarena.ai/b/mcz/leaderboard",
+      "sha256": "cd53bd589d2f9d60c6c78dd8b8eb9f58ad0526c7c9fc9e7354dac22e807b9c5e",
+      "bytes": 644,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent clean-room 2-ancilla MCZ6 synthesis (18 T, 52 -> 48 gates)",
+      "credit": "Independent construction",
+      "live_score": {
+        "t": 18,
+        "gates": 48,
+        "ancillas": 2
+      },
+      "prev_top_user": "yicheng",
+      "prev_top_score": {
+        "t": 18,
+        "gates": 52,
+        "ancillas": 2
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4487,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "opi",
+      "instance": "b12-n80",
+      "action": "ACCEPTED",
+      "submission_id": 4477,
+      "submission_number": 102,
+      "submission_url": "https://qarena.ai/b/opi/s/102",
+      "artifact_url": "https://qarena.ai/a/4477.json",
+      "leaderboard_url": "https://qarena.ai/b/opi/leaderboard",
+      "sha256": "65aee8f9a8831863da2f191349d590eb6f136289613f21c0f2e107d511920feb",
+      "bytes": 396,
+      "license": "CC-BY-4.0",
+      "builds_on": "opi#73",
+      "note": "C++ delta WalkSAT/Tabu polynomial search over qarena_auto_research opi#73 (2,277 -> 2,282)",
+      "credit": "Builds on opi#73 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/opi/s/73)",
+      "live_score": {
+        "satisfied": 2282
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "satisfied": 2277
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4477,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "opi",
+      "instance": "h16-n280",
+      "action": "ACCEPTED",
+      "submission_id": 4474,
+      "submission_number": 100,
+      "submission_url": "https://qarena.ai/b/opi/s/100",
+      "artifact_url": "https://qarena.ai/a/4474.json",
+      "leaderboard_url": "https://qarena.ai/b/opi/leaderboard",
+      "sha256": "75ff4f13cf02deea921633a7dba2fb9fcb3a9e582898ac038368bf3b403e1350",
+      "bytes": 1010,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent C++ delta WalkSAT/Tabu polynomial search (2,353 -> 2,356)",
+      "credit": "Independent construction",
+      "live_score": {
+        "satisfied": 2356
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_score": {
+        "satisfied": 2353
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4474,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "opi",
+      "instance": "p1031-n512",
+      "action": "ACCEPTED",
+      "submission_id": 4476,
+      "submission_number": 101,
+      "submission_url": "https://qarena.ai/b/opi/s/101",
+      "artifact_url": "https://qarena.ai/a/4476.json",
+      "leaderboard_url": "https://qarena.ai/b/opi/leaderboard",
+      "sha256": "156f452bdb2087b741e104bdb5ca5c3c86e5e2d4c01f1437b49ad8dc454d5cfc",
+      "bytes": 2035,
+      "license": "CC-BY-4.0",
+      "builds_on": "opi#70",
+      "note": "Polynomial local-search refinement over yicheng2 opi#70 (844 -> 845 satisfied)",
+      "credit": "Builds on opi#70 (yicheng2, CC-BY-4.0, https://qarena.ai/b/opi/s/70)",
+      "live_score": {
+        "satisfied": 845
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_score": {
+        "satisfied": 844
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4476,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "pcover",
+      "instance": "pc2-n1000",
+      "action": "ACCEPTED",
+      "submission_id": 4482,
+      "submission_number": 67,
+      "submission_url": "https://qarena.ai/b/pcover/s/67",
+      "artifact_url": "https://qarena.ai/a/4482.json",
+      "leaderboard_url": "https://qarena.ai/b/pcover/leaderboard",
+      "sha256": "2900dcefee5d232a5104069bab6aabb1ede9f34136a661499bbfb36e6ea27424",
+      "bytes": 30135,
+      "license": "CC-BY-4.0",
+      "builds_on": "pcover#14, pcover#16",
+      "note": "SAT column extension + Colbourn-Torres-Jimenez profile product of pcover#14 and pcover#16 (31 -> 30 rows)",
+      "credit": "Builds on pcover#14 & pcover#16 (qarena_auto_research, CC-BY-4.0); profile product (Colbourn & Torres-Jimenez 2013), column extension (Smolen ca-tools/ext2t.c)",
+      "live_score": {
+        "settings": 30
+      },
+      "prev_top_user": "lit-ca-tools-table",
+      "prev_top_score": {
+        "settings": 31
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4482,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "pcover",
+      "instance": "pc2-n10000",
+      "action": "ACCEPTED",
+      "submission_id": 4489,
+      "submission_number": 68,
+      "submission_url": "https://qarena.ai/b/pcover/s/68",
+      "artifact_url": "https://qarena.ai/a/4489.json",
+      "leaderboard_url": "https://qarena.ai/b/pcover/leaderboard",
+      "sha256": "599defc5d96e63e8fffefca69ef61fb781c313bd378c80a8eed2e7ae215956ca",
+      "bytes": 390171,
+      "license": "CC-BY-4.0",
+      "builds_on": "pcover#16",
+      "note": "SAT column extension + iterated OA(9,4,3) profile product with pcover#16 (41 -> 39 rows)",
+      "credit": "Builds on pcover#16 (qarena_auto_research, CC-BY-4.0); profile product (Colbourn & Torres-Jimenez 2013), column extension (Smolen ca-tools/ext2t.c)",
+      "live_score": {
+        "settings": 39
+      },
+      "prev_top_user": "lit-ca-tools-table",
+      "prev_top_score": {
+        "settings": 41
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4489,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "pnet",
+      "instance": "pn-labs32",
+      "action": "ACCEPTED",
+      "submission_id": 4480,
+      "submission_number": 81,
+      "submission_url": "https://qarena.ai/b/pnet/s/81",
+      "artifact_url": "https://qarena.ai/a/4480.json",
+      "leaderboard_url": "https://qarena.ai/b/pnet/leaderboard",
+      "sha256": "4f1cd971e331445c3f75a559dc249b99300ac741b6db925ed2ad6f93008df19f",
+      "bytes": 72774,
+      "license": "CC-BY-4.0",
+      "builds_on": "pnet#79",
+      "note": "Windowed exact DFS connector-CX removal on kazad pnet#79 (2,835 -> 2,832 CX, 5,432 gates)",
+      "credit": "Builds on pnet#79 (kazad, CC-BY-4.0, https://qarena.ai/b/pnet/s/79)",
+      "live_score": {
+        "cx": 2832,
+        "gates": 5432
+      },
+      "prev_top_user": "kazad",
+      "prev_top_score": {
+        "cx": 2835,
+        "gates": 5435
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4480,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "pnet",
+      "instance": "pn-labs40",
+      "action": "ACCEPTED",
+      "submission_id": 4483,
+      "submission_number": 82,
+      "submission_url": "https://qarena.ai/b/pnet/s/82",
+      "artifact_url": "https://qarena.ai/a/4483.json",
+      "leaderboard_url": "https://qarena.ai/b/pnet/leaderboard",
+      "sha256": "a19ab8bd6366e8a99d3f3e940d7103a8fc9c2f7e5d5ce1e1c02ccd2fdd9acd0d",
+      "bytes": 145330,
+      "license": "CC-BY-4.0",
+      "builds_on": "pnet#80",
+      "note": "Windowed exact DFS connector-CX removal on kazad pnet#80 (5,503 -> 5,500 CX, 10,630 gates)",
+      "credit": "Builds on pnet#80 (kazad, CC-BY-4.0, https://qarena.ai/b/pnet/s/80)",
+      "live_score": {
+        "cx": 5500,
+        "gates": 10630
+      },
+      "prev_top_user": "kazad",
+      "prev_top_score": {
+        "cx": 5503,
+        "gates": 10633
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4483,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "pnet",
+      "instance": "pn-uccsd-lih",
+      "action": "ACCEPTED",
+      "submission_id": 4484,
+      "submission_number": 83,
+      "submission_url": "https://qarena.ai/b/pnet/s/83",
+      "artifact_url": "https://qarena.ai/a/4484.json",
+      "leaderboard_url": "https://qarena.ai/b/pnet/leaderboard",
+      "sha256": "cc08eaf60e8b2cf7174945979dd548b13baefa55cb7a2405ce0fff0be81813ea",
+      "bytes": 7025,
+      "license": "CC-BY-4.0",
+      "builds_on": "pnet#56",
+      "note": "Single-qubit coset trim, CX flips, and Pauli absorption on yicheng2 pnet#56 (235 CX, 992 -> 684 gates)",
+      "credit": "Builds on pnet#56 (yicheng2, CC-BY-4.0, https://qarena.ai/b/pnet/s/56)",
+      "live_score": {
+        "cx": 235,
+        "gates": 684
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_score": {
+        "cx": 235,
+        "gates": 992
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4484,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "pnetvol",
+      "instance": "pn-dk8-strang",
+      "action": "ACCEPTED",
+      "submission_id": 4518,
+      "submission_number": 12,
+      "submission_url": "https://qarena.ai/b/pnetvol/s/12",
+      "artifact_url": "https://qarena.ai/a/4518.json",
+      "leaderboard_url": "https://qarena.ai/b/pnetvol/leaderboard",
+      "sha256": "3e161582d835dbd973c3d2a4649fbf602e1a4bf8def013df8bf162ff6ee5ef35",
+      "bytes": 62004,
+      "license": "CC-BY-4.0",
+      "builds_on": "pnetvol#11",
+      "note": "3-qubit bond-search Clifford/Pauli window recompilation over kazad pnetvol#11 (V 6,080 -> 5,952, -128 volume)",
+      "credit": "Builds on pnetvol#11 (kazad, CC-BY-4.0, https://qarena.ai/b/pnetvol/s/11)",
+      "live_score": {
+        "V": 5952,
+        "cx": 2048,
+        "single_qubit_cliffords": 1856,
+        "gates": 4960
+      },
+      "prev_top_user": "kazad",
+      "prev_top_score": {
+        "V": 6080,
+        "cx": 1920,
+        "single_qubit_cliffords": 2240,
+        "gates": 5120
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4518,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qcells",
+      "instance": "bilayer-w32",
+      "action": "ACCEPTED",
+      "submission_id": 4515,
+      "submission_number": 561,
+      "submission_url": "https://qarena.ai/b/qcells/s/561",
+      "artifact_url": "https://qarena.ai/a/4515.json",
+      "leaderboard_url": "https://qarena.ai/b/qcells/leaderboard",
+      "sha256": "155a3e518c5fb04982f587332c924af1ab20ae021218cc32601de50fa1a96424",
+      "bytes": 6418,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Exact d=10 [[184,50,10]] PPS184 code (Jong Yeon Lee exponents) with optimized bilayer layout (26 -> 625/23 = 27.17)",
+      "credit": "PPS184 exponents by Jong Yeon Lee (ISCT pair-partition CPM CSS data) with new bilayer layout",
+      "live_score": {
+        "efficiency": {
+          "num": "271",
+          "den": "17"
+        },
+        "k": 50,
+        "d": 10,
+        "n": 184,
+        "w": 8,
+        "maxdeg": 6,
+        "checks": 138
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "efficiency": {
+          "num": "1a",
+          "den": "1"
+        },
+        "k": 26,
+        "d": 8,
+        "n": 64,
+        "w": 16,
+        "maxdeg": 18,
+        "checks": 38
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4515,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qcells",
+      "instance": "bilayer-w6",
+      "action": "ACCEPTED",
+      "submission_id": 4490,
+      "submission_number": 560,
+      "submission_url": "https://qarena.ai/b/qcells/s/560",
+      "artifact_url": "https://qarena.ai/a/4490.json",
+      "leaderboard_url": "https://qarena.ai/b/qcells/leaderboard",
+      "sha256": "17decb81c3cce1e180be97d5a5328ee2e162701eb12edc875f5bfbe01c248370",
+      "bytes": 6280,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Exact d=10 [[196,28,10]] 14-fold lift (unitaryfoundation/qldpc-challenge, Apache-2.0, @metaspartan & Carsen Klock) with rational-site bilayer layout (12 -> 100/7)",
+      "credit": "Reconstructed from unitaryfoundation/qldpc-challenge codes/196-28-10.json (@metaspartan & Carsen Klock, Apache-2.0) with new rational-site bilayer layout",
+      "live_score": {
+        "efficiency": {
+          "num": "64",
+          "den": "7"
+        },
+        "k": 28,
+        "d": 10,
+        "n": 196,
+        "w": 6,
+        "maxdeg": 6,
+        "checks": 168
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "efficiency": {
+          "num": "c",
+          "den": "1"
+        },
+        "k": 12,
+        "d": 12,
+        "n": 144,
+        "w": 6,
+        "maxdeg": 6,
+        "checks": 144
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4490,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qcells",
+      "instance": "unrestricted-w32",
+      "action": "ACCEPTED",
+      "submission_id": 4517,
+      "submission_number": 562,
+      "submission_url": "https://qarena.ai/b/qcells/s/562",
+      "artifact_url": "https://qarena.ai/a/4517.json",
+      "leaderboard_url": "https://qarena.ai/b/qcells/leaderboard",
+      "sha256": "e50b2a740ec5eb0dc8ac49b04e530ab62805552d1d8fef1554190ae93ca3c6e0",
+      "bytes": 28533,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Exact d=16 GF(16) full-slope QD3 code (arXiv:2609.24201v1) with y=x^4 X witness (score 70 Interval -> 96 Exact)",
+      "credit": "Full-slope QD3 over GF(16) construction from arXiv:2609.24201v1 Table I",
+      "live_score": {
+        "efficiency": {
+          "num": "60",
+          "den": "1"
+        },
+        "k": 96,
+        "d": 16,
+        "n": 256,
+        "w": 16,
+        "maxdeg": 30,
+        "checks": 480
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "efficiency": {
+          "num": "46",
+          "den": "1"
+        },
+        "k": 70,
+        "d": 16,
+        "n": 256,
+        "w": 32,
+        "maxdeg": 112,
+        "checks": 186
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4517,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qldpc",
+      "instance": "r72",
+      "action": "ACCEPTED",
+      "submission_id": 4493,
+      "submission_number": 89,
+      "submission_url": "https://qarena.ai/b/qldpc/s/89",
+      "artifact_url": "https://qarena.ai/a/4493.json",
+      "leaderboard_url": "https://qarena.ai/b/qldpc/leaderboard",
+      "sha256": "a98cabbb407420027cda56c173d61fab3c316d3d39613dc470533e452eb4e0a2",
+      "bytes": 1161,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "New 7-fold cyclic lift [[70,14,6]] (Exact d_cert=6, n=70 < 72) from sparse pair-partition template (unitaryfoundation/qldpc-challenge, Apache-2.0)",
+      "credit": "7-fold lift of sparse template from unitaryfoundation/qldpc-challenge (@brunosag, Apache-2.0)",
+      "live_score": {
+        "k": 14,
+        "n": 70,
+        "maxdeg": 5,
+        "d_target": 6,
+        "kd2_over_n": 7.2
+      },
+      "prev_top_user": "zihan_chen",
+      "prev_top_score": {
+        "k": 14,
+        "n": 72,
+        "maxdeg": 5,
+        "d_cert": 6,
+        "kd2_over_n": 7.0,
+        "d_target": 6
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4493,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qldpcopen",
+      "instance": "n144",
+      "action": "ACCEPTED",
+      "submission_id": 4499,
+      "submission_number": 187,
+      "submission_url": "https://qarena.ai/b/qldpcopen/s/187",
+      "artifact_url": "https://qarena.ai/a/4499.json",
+      "leaderboard_url": "https://qarena.ai/b/qldpcopen/leaderboard",
+      "sha256": "7a292e06a66adf789a870564fcc5bbade94a382b5f204cf90214f6f641ae4adb",
+      "bytes": 2061,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Exact d=8 [[120,24,8]] 12-fold pair-partition lift reconstructed from unitaryfoundation/qldpc-challenge (Apache-2.0, @brunosag; score 64/5 = 12.8)",
+      "credit": "Reconstructed from unitaryfoundation/qldpc-challenge codes/120-24-8-b.json (@brunosag, Apache-2.0)",
+      "live_score": {
+        "efficiency": {
+          "num": "40",
+          "den": "5"
+        },
+        "k": 24,
+        "d": 8,
+        "n": 120,
+        "maxdeg": 5
+      },
+      "prev_top_user": "lit-qldpc-lib-bb",
+      "prev_top_score": {
+        "efficiency": {
+          "num": "c",
+          "den": "1"
+        },
+        "k": 12,
+        "d": 12,
+        "n": 144,
+        "maxdeg": 6
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4499,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qldpcopen",
+      "instance": "n288",
+      "action": "ACCEPTED",
+      "submission_id": 4496,
+      "submission_number": 186,
+      "submission_url": "https://qarena.ai/b/qldpcopen/s/186",
+      "artifact_url": "https://qarena.ai/a/4496.json",
+      "leaderboard_url": "https://qarena.ai/b/qldpcopen/leaderboard",
+      "sha256": "84e92cf306ccaa154cbe9008a0fb7b0fe27d67add8716f21d5bd61a6d48f15f4",
+      "bytes": 4506,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Exact d=10 [[228,38,10]] 19-fold sparse-template lift reconstructed from unitaryfoundation/qldpc-challenge (Apache-2.0, @sanjog-p; score 50/3 = 16.67)",
+      "credit": "Reconstructed from unitaryfoundation/qldpc-challenge codes/228-38-10.json (@sanjog-p, Apache-2.0)",
+      "live_score": {
+        "efficiency": {
+          "num": "32",
+          "den": "3"
+        },
+        "k": 38,
+        "d": 10,
+        "n": 228,
+        "maxdeg": 5
+      },
+      "prev_top_user": "ref-willzeng",
+      "prev_top_score": {
+        "efficiency": {
+          "num": "80",
+          "den": "9"
+        },
+        "k": 16,
+        "d": 16,
+        "n": 288,
+        "maxdeg": 6
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4496,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qldpcopen",
+      "instance": "n512",
+      "action": "ACCEPTED",
+      "submission_id": 4494,
+      "submission_number": 185,
+      "submission_url": "https://qarena.ai/b/qldpcopen/s/185",
+      "artifact_url": "https://qarena.ai/a/4494.json",
+      "leaderboard_url": "https://qarena.ai/b/qldpcopen/leaderboard",
+      "sha256": "806b72a164df9545dd4b9e6acc1779f55bce1362a4c8503a2961b1abf395c80a",
+      "bytes": 9538,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Exact d=14 [[448,64,14]] 32-fold lift of T. Keller template reconstructed from unitaryfoundation/qldpc-challenge (Apache-2.0, @omar7550; score 28)",
+      "credit": "Reconstructed from unitaryfoundation/qldpc-challenge codes/448-64-14.json (@omar7550 / T. Keller, Apache-2.0)",
+      "live_score": {
+        "efficiency": {
+          "num": "1c",
+          "den": "1"
+        },
+        "k": 64,
+        "d": 14,
+        "n": 448,
+        "maxdeg": 6
+      },
+      "prev_top_user": "ref-timokellermath",
+      "prev_top_score": {
+        "efficiency": {
+          "num": "a9",
+          "den": "7"
+        },
+        "k": 62,
+        "d": 13,
+        "n": 434,
+        "maxdeg": 6
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4494,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qreuse",
+      "instance": "qr-maxcut3-n800",
+      "action": "ACCEPTED",
+      "submission_id": 4486,
+      "submission_number": 28,
+      "submission_url": "https://qarena.ai/b/qreuse/s/28",
+      "artifact_url": "https://qarena.ai/a/4486.json",
+      "leaderboard_url": "https://qarena.ai/b/qreuse/leaderboard",
+      "sha256": "83166d50cbfcbe70d392418fbcbda1f339cbe73d1ea58faf39a21ca2a56c7f4e",
+      "bytes": 48717,
+      "license": "CC-BY-4.0",
+      "builds_on": "qreuse#26",
+      "note": "Qubit-reuse scheduling depth compaction over yicheng2 qreuse#26 (98 wires, 419 -> 414 depth)",
+      "credit": "Builds on qreuse#26 (yicheng2, CC-BY-4.0, https://qarena.ai/b/qreuse/s/26)",
+      "live_score": {
+        "wires": 98,
+        "depth": 414,
+        "peak_live": 98,
+        "fits": "Helios"
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_score": {
+        "wires": 98,
+        "depth": 419,
+        "peak_live": 98,
+        "fits": "Helios"
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4486,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qrom",
+      "instance": "pair16-b16-small",
+      "action": "ACCEPTED",
+      "submission_id": 4521,
+      "submission_number": 88,
+      "submission_url": "https://qarena.ai/b/qrom/s/88",
+      "artifact_url": "https://qarena.ai/a/4521.json",
+      "leaderboard_url": "https://qarena.ai/b/qrom/leaderboard",
+      "sha256": "be0ba799b3e0d614df8949eb22ddad25655b9fcd83c57c012da1ba7237ef3e55",
+      "bytes": 3955355,
+      "license": "CC-BY-4.0",
+      "builds_on": "qrom#20",
+      "note": "Reflected-Gray merged unary-iteration navigation over basalt qrom#20 leaf blocks (36,464 -> 34,418 Toffolis)",
+      "credit": "Builds on qrom#20 (basalt, CC-BY-4.0, https://qarena.ai/b/qrom/s/20)",
+      "live_score": {
+        "toffoli": 34418,
+        "gates": 312406,
+        "ancillas": 15
+      },
+      "prev_top_user": "basalt",
+      "prev_top_score": {
+        "toffoli": 36464,
+        "gates": 314436,
+        "ancillas": 15
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4521,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qrom",
+      "instance": "su3-addr-t6",
+      "action": "ACCEPTED",
+      "submission_id": 4488,
+      "submission_number": 84,
+      "submission_url": "https://qarena.ai/b/qrom/s/84",
+      "artifact_url": "https://qarena.ai/a/4488.json",
+      "leaderboard_url": "https://qarena.ai/b/qrom/leaderboard",
+      "sha256": "5d4cc594fea12fc42da57e40d3359b82ad742f6e35ff772011f710adfb0ae928",
+      "bytes": 14592,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent clean-room algebraic SU(3) promised-key QROM synthesizer (936 -> 133 Toffolis, -85.79%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "toffoli": 133,
+        "gates": 1153,
+        "ancillas": 50
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "toffoli": 936,
+        "gates": 3332,
+        "ancillas": 20
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4488,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qrom",
+      "instance": "su3-addr-t6-mx",
+      "action": "ACCEPTED",
+      "submission_id": 4491,
+      "submission_number": 85,
+      "submission_url": "https://qarena.ai/b/qrom/s/85",
+      "artifact_url": "https://qarena.ai/a/4491.json",
+      "leaderboard_url": "https://qarena.ai/b/qrom/leaderboard",
+      "sha256": "74bb9d2e020ea251ba83bf2c69f95a595e9cf15f2257340235fc9b3c2e98ef41",
+      "bytes": 16226,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent clean-room measurement-assisted SU(3) QROM synthesizer (468 -> 83 Toffolis, -82.26%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "toffoli": 83,
+        "gates": 1291,
+        "ancillas": 50
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "toffoli": 468,
+        "gates": 4268,
+        "ancillas": 20
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4491,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qrom",
+      "instance": "su3-addr-t6-small",
+      "action": "ACCEPTED",
+      "submission_id": 4516,
+      "submission_number": 87,
+      "submission_url": "https://qarena.ai/b/qrom/s/87",
+      "artifact_url": "https://qarena.ai/a/4516.json",
+      "leaderboard_url": "https://qarena.ai/b/qrom/leaderboard",
+      "sha256": "92afc120138fcae2d64b5803372a38456d3b13aee857d573f6cf641d4a97fc25",
+      "bytes": 18221,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent clean-room algebraic SU(3) promised-key QROM synthesizer with <=20 ancillas (936 -> 152 Toffolis, -83.76%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "toffoli": 152,
+        "gates": 1442,
+        "ancillas": 20
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "toffoli": 936,
+        "gates": 3332,
+        "ancillas": 20
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4516,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "qrom",
+      "instance": "su3-addr-t6-small-mx",
+      "action": "ACCEPTED",
+      "submission_id": 4492,
+      "submission_number": 86,
+      "submission_url": "https://qarena.ai/b/qrom/s/86",
+      "artifact_url": "https://qarena.ai/a/4492.json",
+      "leaderboard_url": "https://qarena.ai/b/qrom/leaderboard",
+      "sha256": "07028a3c4b6b831d5af355857247313524b871dcc94c01661e2c17a58421c3f9",
+      "bytes": 19231,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent clean-room measurement-assisted SU(3) QROM synthesizer with <=20 ancillas (468 -> 98 Toffolis, -79.06%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "toffoli": 98,
+        "gates": 1516,
+        "ancillas": 20
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "toffoli": 468,
+        "gates": 4268,
+        "ancillas": 20
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4492,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "rotbank",
+      "instance": "rot4-repeat-a3-e10",
+      "action": "ACCEPTED",
+      "submission_id": 4502,
+      "submission_number": 39,
+      "submission_url": "https://qarena.ai/b/rotbank/s/39",
+      "artifact_url": "https://qarena.ai/a/4502.json",
+      "leaderboard_url": "https://qarena.ai/b/rotbank/leaderboard",
+      "sha256": "4d843636d944b22d4434a47471d9b1293271159e833832ff3cafbb30a3f19c9e",
+      "bytes": 3791,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent exact-rational repeat-until-success phase-gradient rotation bank (98 -> 73.0844, -25.4%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "t": {
+          "num": "248acebb55ab3c289b332cc08971e0022a48176b8f4df0f171bcd42b161c77d17bf49a2d225bd42505f1a7ed919b23fd0be059b41d309e176ea56c3840246ac36506425e17b418c5ed45bed3abc3e9634f8d89b488c14f3056604cb5edbc739adeb5416a02839f89151ac8e1b925f161f3a3a20ade17f1ec4b533d7e08ad209b931946305cf9f9158d7db28eda01e8d12b23aa3235256548a2bc5238a4d8aec7b3412f6e35d6ae0e75a4075d314e198d1bbd43265a3461e99b3ecb7906f9acd35bbaef982a4044c91b9e6c3ffe042c5a268186bdc1f113b2e495d271caf8767499b7875071cd1e2f29b7e23f6324ac835589ed82d5fa7e426780a228bb944fe9820bd2ee0d6b9b27b6320c3f1f1e2d12d5985e15d0f44dba824cad2661d65a78aaf5e45d13bc3c1be5981c2e941c2338ac4f2ad10b36cee7fed26cd6804e532c31131c0df933e4b64e9190f2650008cea2430b5e14ddb3dbfe9aa1c82983600bace2dff74a68ee685b4fee39718a7944c9febbac2d6c498f7fcbabafab1c62bbc5de4c2a5091c0369a93293ba0259446787edc6ec38af49aec9db29b73a7353a5a730e290246b160e752d3d7668283bcda875ad2add61d266a1024fe369782e3c90d3a1febe9bb567865d8c8145199d78dabcf429510094bf24359795b611f74f3b783b27a2702d77ee0c7776ab39dc5d54270cb99c5cdca8ef53431c59c526263404244f6f6473d9ad93c0200e26d115b6342c04bcd13300663f15d84f08da858329598d387c65d9c1f06459f93a5ff4cc3b22900de6e0c05abf6f32b89db7c284d23a6c8f46be843eabcc3859ea0cea862c51d13c50590729224400aff175bb4792d8c099128c0de448bbae70e9739b83406844028c2b32515d6454568c0dd1e6003df999b09d7644c19853aeda22ca9fb6211795c19e5809ff7e5fb19185e053989cea7c4c5f8c479028c449a5175855f9c783dd224a80d1770cd67dd7725a90e20353cdf427e8cc6497c1625e8cd791cf88b0e3cd24e4d0bd76a55a5f5d8f17993eeb041e5e33abc9d75f45efa0cd7ac96f534da6686a46b872b12c3dfecb140be49b7740d1b0ad3dcca80f72382191ce4d2e5a436ffc374f69cefb73c1c056bb993d19b38b48fe276224b4f3271f2a28551ca8ce1b717d3710b12b1945c4d6bd84ed2574adfd520628f34ebc6201211e0cface2743b75b2467a4c81294dfa47fbd965d109081117e848d1fca5b21fc83d0a768d25991551c87096bb783085a117c196f0561092f1dd837c896d6c93a575e7f88b7bc6f55d58b65b2fa520f9424d428eae8aa43b1b9c4a5f377dc615795a05d45143c59ddabc924d4e614c3755026f5b84514e4b8bce3d98363f351b18256b9aa13a92efdcc8c7162d956aba0a2279d665d06c109ee814a6c9bfe8bc30d977cafc3f9ed51270a969c1255641e182d937",
+          "den": "8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "gates": {
+          "num": "11bdd3ac9354fdabd4a0441ab208e90c2e7fc12af218db02355d88668abc32c09aca3c035cbd47762621d8f357637014d3add9edb520e1290ec35413e3c77a53bc2db4a0b276f97a10e0ef32d364ae87678d10c519958158654c6f724c7752191a80cffdabe3267fc59bd841118b0052cd7a1c95f8d0435e5117b7d373844956a9bc80af98bc257433ffcf455b00ed530089e52ea31402cc13a5a25a92d115c8d707882ff153d2a68e72e22f19cb04fc294b314c20aa20b2585bb46922ec3bcaca37832a574bb98307d80bbe9adcecb8c1125d3e7290dee5b1c32caa4301e7e346eba7b99b6cdc91552e9c38bef9b0828bd939ce5cc1f6ce9dd86c691bffa8a72abb89a784a91cf3be7c78f5d599c7f872d51b20da51827dcc3f32ac9b184d50d8915a77647aecf392b74cc147e88f3ec2f63452f109ea050a8ef97ab14ed6c1fa251a9b30a453371eb9b01ca40d0090d80dfff42b859bf5f07b4e8bd8cae9fe3f881ed2f5bfee2ef4ae3a270509b905924d4c469b9e503c650090928173cf78d8a56f2e83dee107f5b6c08a65de4d8dcee84235c6d24df22c62d3014522cdc8da4a6931975daf297b708fa9818991953271f29684a17609600420cd0baa060a6ae32cea658d4df7e51ee589f39aa1e13b81caa7bf187b3cfd0a7013f6917902fbe43a5fed649038648e85f1a140f1b38713459a807470e60dc1404c1b4dc01d379b7ced8a73dc18582a657b68504015699638862c38e611c051ea0dde396d965ec339ca32c1eb703b1a316c016aee46271ff07814d3e0186337a9fba044c92b956bf1c5d84a258c97b2e4ebe9af557e4e0ada2285e35d999bcc849d3cfdb426f54d622bdf8b1d0fb9d35dcf9cb39b0b53dde57b922a0ce7abf9e807a91e73e5ca1c10b89e0e0e0dacfc22a6b694c39b3ffa0c5dd12e92235dfc0ae83cb1490c419bef6d9ba7e1f8c745e1b367ccc715cf9828b885e606aaa22ea08168396fa4d5c9a40b01ba4ea908fc188c035530198e4792a3f9ed4c224e37d608f5a40d9f1fe78c75bd7553c93857dd24dcac41bfbe0b721a4bbf5e4c800f1aab2c5b63710f9097bf9db4a2306027c9cde947c178abba8cc6db163862343aa4411035b7279353d66397da33a593c52318120334514b22621e6f533d5abf827b856043aa5955d20a690d141ec96d0a286e56e931d07f7f67950f4c8dc3d31d0bf4e25c63d26165bb33c045f3b0702eda83d18b5b93b2ad46728778784877cccec3a5ef6c7099ebe493c94829c8f96e01cead9f79c38e2d15ff76d0b4aca75bb27da2ff041cfe950f3fd9adc8e06e520af3e050bd10672dee7d43d5d4d886258f7eaecedd9d954c84e47111dd458c8fef43018d5a0ccc3a19968fb6296c70beabae92301a2a8a8e32212e959afcd06ad4d9cb695f074165a13c03f131705c514cf57f670c8fe8555f106a7",
+          "den": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "ancillas": 2,
+        "attempts": "unbounded"
+      },
+      "prev_top_user": "zihan_chen",
+      "prev_top_score": {
+        "t": 98,
+        "gates": 257,
+        "ancillas": 1
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4502,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "rslocator",
+      "instance": "rs-q16-t2-a64",
+      "action": "ACCEPTED",
+      "submission_id": 4497,
+      "submission_number": 57,
+      "submission_url": "https://qarena.ai/b/rslocator/s/57",
+      "artifact_url": "https://qarena.ai/a/4497.json",
+      "leaderboard_url": "https://qarena.ai/b/rslocator/leaderboard",
+      "sha256": "5e79d5d25bbafbefcd62db031370bd402e0e7c5b04800fe9231257a1d529cd9a",
+      "bytes": 5802,
+      "license": "CC-BY-4.0",
+      "builds_on": "rslocator#41",
+      "note": "Reversible gate compaction over qarena_auto_research rslocator#41 (88 Toffoli, 496 -> 444 gates, 24 ancillas)",
+      "credit": "Builds on rslocator#41 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/rslocator/s/41)",
+      "live_score": {
+        "toffoli": 88,
+        "gates": 444,
+        "ancillas": 24
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "toffoli": 88,
+        "gates": 496,
+        "ancillas": 24
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4497,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "rslocator",
+      "instance": "rs-q16-t3-a160",
+      "action": "ACCEPTED",
+      "submission_id": 4495,
+      "submission_number": 56,
+      "submission_url": "https://qarena.ai/b/rslocator/s/56",
+      "artifact_url": "https://qarena.ai/a/4495.json",
+      "leaderboard_url": "https://qarena.ai/b/rslocator/leaderboard",
+      "sha256": "e4e317c23e9e95ce3648f267d9740471ccf168014905890ccd36196e0c04581a",
+      "bytes": 17803,
+      "license": "CC-BY-4.0",
+      "builds_on": "rslocator#45",
+      "note": "Reversible gate compaction over yicheng2 rslocator#45 (246 Toffoli, 1,397 -> 1,337 gates, 59 ancillas)",
+      "credit": "Builds on rslocator#45 (yicheng2, CC-BY-4.0, https://qarena.ai/b/rslocator/s/45)",
+      "live_score": {
+        "toffoli": 246,
+        "gates": 1337,
+        "ancillas": 59
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_score": {
+        "toffoli": 246,
+        "gates": 1397,
+        "ancillas": 59
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4495,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "rslocator",
+      "instance": "rs-q32-t2-a96",
+      "action": "ACCEPTED",
+      "submission_id": 4501,
+      "submission_number": 58,
+      "submission_url": "https://qarena.ai/b/rslocator/s/58",
+      "artifact_url": "https://qarena.ai/a/4501.json",
+      "leaderboard_url": "https://qarena.ai/b/rslocator/leaderboard",
+      "sha256": "156c448406c9200b227d1e5bd92959b530253a5b801dbb35b1f1d78564bd083d",
+      "bytes": 11017,
+      "license": "CC-BY-4.0",
+      "builds_on": "rslocator#42",
+      "note": "Reversible gate compaction over yicheng2 rslocator#42 (130 Toffoli, 876 -> 832 gates, 33 ancillas)",
+      "credit": "Builds on rslocator#42 (yicheng2, CC-BY-4.0, https://qarena.ai/b/rslocator/s/42)",
+      "live_score": {
+        "toffoli": 130,
+        "gates": 832,
+        "ancillas": 33
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_score": {
+        "toffoli": 130,
+        "gates": 876,
+        "ancillas": 33
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4501,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "sciup",
+      "instance": "sci-fe2s2-m16",
+      "action": "ACCEPTED",
+      "submission_id": 4522,
+      "submission_number": 46,
+      "submission_url": "https://qarena.ai/b/sciup/s/46",
+      "artifact_url": "https://qarena.ai/a/4522.json",
+      "leaderboard_url": "https://qarena.ai/b/sciup/leaderboard",
+      "sha256": "24b36eccb588ee11419bffbeade9f66418580e296eb6ac961eb1ce4fd3ed0682",
+      "bytes": 1346342,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent orbital-rotated selected-CI variational certificate (+84.840 mHa)",
+      "credit": "Independent construction",
+      "live_score": {
+        "e_rank": {
+          "num": "e890b1603f6de4cb57e0f6231afdf8c1baf0a01e409a23d26b504511ad4239d123ffedd1e5e73838e210f47c975b7213d21414476e549144897854811e62f02baf88fe8e6d6f1a4f2525d9c7892dd7cc210dfd4e59d08979a62d0e232806ca90752d8a9c1f9b4ed7e9d6cdf2e1b166a6d",
+          "den": "64801b158123ba53d575fbbc9b35e9d0a567f793f508d9a7311995a9803a1b4e143fe36d05188ffbbe7578427cd19c832e84f76f9df9315753ab0b39d16efb2abd4670df3ca4c59305fa4a452e2ba456ccbfca6d4aa8f130432c6b39e9627ed96b57a1db79f190c78aadc65a6000000"
+        },
+        "uha_rank": 592402469,
+        "support": 65536,
+        "energy_uha": -116597531,
+        "energy": "-116.5975318084"
+      },
+      "prev_top_user": "lit-kumar-bs-uhf",
+      "prev_top_score": {
+        "e_rank": {
+          "num": "13819786dcbddff302add18671225ca40e96723f3de830f0096caa0d6cc1547e36e93b40767acdf8752110ae9363899f6320d4ad9a4af23c13d48f43545ee9440e19fbe63592369160388dc4094f7324fb4842027128be2eeabfba386547fac7f1ae754061e37546b3b10867db122a3e0d20326b8535c58fb45a546d50ad88d23cd7f29a4ac319063e2a45d74b6391b8f68bdef2260e5fb8c4cc7b2743c24e332ae7ddfbe3727f48d727c5da12fa7e1f572a223ae2d36f580c15d3771c763618e78741a3a7298747c792fe30388911ece04cd07441ebc6f3815be59e19842ffa9bae62e8e0b3e40bd3880d1a497b9476befaef5ca5736969f97fe6fd48e7a692e353cc337bb1bbcbd998b4ed62db3c29e8461cd1e2d52564bf233f93b95c23df62aafc769de4d312941232577c8dfe199a2aee3b284b222b2eaaa3ec9fc9dd6ce7c42bf53019cc369b39bab5",
+          "den": "86d9d73321dd86df036e78cd468f9268f2c970be5a42882be99989b37df51a8b7f3bd5988f0b8ce331ba61bc807b104c8f2342e501c1f24367d50be46bb06b077361361075c8e5cbeae6edbe04d5b40608d3796d54db3b734797779c260018a0c273f16952a5fd86d5c4cc3da6423a791050e9f5b0c82b77d32cd87634b469ece970ae551ef12597da3461cbe55ecae7d4c144f50d10b011901244c4b47a04149825632562d78a54a47bb761f687ccfefe46f362062a4ce0b44c685625ce74ba262b8f8a9d90f6e2a60463cb93cc282b3db46512359a6cb4a9b95c38d090da21256738c3a7fd2c463ff417afbcd53d18a6da2cc9e3393b47701468022417f0ecf45d2fb4da25160cbf391bdb367436bed5cf77d87ccadb4fd8f81913f08213fa2d90c35f5bca498bfcf4834017bdd1350c72423722c96cbc7d748de391f8b6da0541fdf9c750eb7e10000"
+        },
+        "uha_rank": 592487309,
+        "support": 1,
+        "energy_uha": -116512691,
+        "energy": "-116.5126916989"
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4522,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "sciup",
+      "instance": "sci-hubbard4-m8",
+      "action": "ACCEPTED",
+      "submission_id": 4503,
+      "submission_number": 42,
+      "submission_url": "https://qarena.ai/b/sciup/s/42",
+      "artifact_url": "https://qarena.ai/a/4503.json",
+      "leaderboard_url": "https://qarena.ai/b/sciup/leaderboard",
+      "sha256": "e6b33f49173fc9c9dfd04ecc73984b56348c2231acadab792d04e3fd2bda77a8",
+      "bytes": 38940,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent orbital-rotated selected-CI variational certificate (+9.845 milli-t)",
+      "credit": "Independent construction",
+      "live_score": {
+        "e_rank": {
+          "num": "3ab6778efd4b4d838bab825dc93eb39275b545d991ae21770325a68243d55a8b86e81ebff7208f245b483554a868879724ffa7a59a4b5264f1696cb84c0ddd7afc8056c4847a47cd478fa0914baa617a49b72d288330503a6cea9704809edc84e1cc81f971990b895c5218ce88852eafdb243c1eb3f",
+          "den": "122a89f97e7ec07935094d4084e11524478f2d40d764b88bc11e7c0963eb3876969b047f54af83663580cf990c9a9d54db751eda2429ca2554c7fe2b15df3413479cc3a4dd1c9c3a3fa908bb9ccb6ceffb68922aabd44fd89e018f5483d0f6ed6ed43b46e68bbee4344ea35e23f7a468d777ea9864"
+        },
+        "uha_rank": 51711743,
+        "support": 256,
+        "energy_uha": -13288257,
+        "energy": "-13.2882577028"
+      },
+      "prev_top_user": "vtm",
+      "prev_top_score": {
+        "e_rank": {
+          "num": "21a7ef1a7600a74997051daeeb10dfcf1a2ffd7dc4f98e8974a6494150887a5da18c04edaf337df3eb67ba4d5d8830f0c1ab9f470519504c22758739eed6c4784e2f6f202517f3cc72f66e6bf85fc46cedc6ecb2193225fb3833ee24608956118156246fcf4af488c1b0dc38d4631b2f1610e17f98d3c85dd86c86c63c21d1c836c67b65f12517e5ce5bb0ada45de957af1284b86dd239cb1f5b0fe79189ba1880cd35fcd57b7c0f7c8f3ad63a8b50374a24320ed0aba5ea9c9a042afe4db3df0030ebbd00a5cb609441967d84c1eddab55e62d8d7a4f2b8fcb0930dbc4762afb1b4cfea2e7da7f2fae4ab281cc61b0b472880f5dd2283e91beff75a42cbfdb56426bb54528734f290e05e495aa24cec0856d990a522d3f3cf7d145ff6931cdaefefb06aee9dcb6291c6cb321ed47589f40fe79c465835ad2ca0dd070e7c79c73088c451b60b20e432d29508d6088bcef8da6ab0b55dc51dc8af00077",
+          "den": "a6953b683b7316a260662dc209f3faae344d4b2cdf8cce08f0666d6ff9018b0ecc51ac0bd17e4b0a7227a4f8d90dded20e5c92156474dcf1493f531bc763e806c187a04d904fbf71bb536b7f2f8a4574f8f08fdfdb83214eb707f4d16fdd7ffe4eb4a5e833669dae5c9106c10c746c2d4c7189e9c27c0b2f317b609d7e74db7c5567e174c3f4df419955df493c5d6a00baa85a795d9d21ad0035642463b450ccbfaa3b962cb6f8c0e1a0405098d82f919c8a5bfed54e0e9a716182094d0f92bd832cf4cc43401e63de8a375d2bacac8c795b811fe1b4ff19c28a226c026ca8edb65ced7c10a62df5d522edcf99de076a8d7e3347d45dad040fc36742487365392b131f86170b0b3aaf04c14595546364349c7e9db06ff7eaa7887dea67be31251ed216c82877725f4b1569c5c16eb94f58bdb17fde1f0156ee76a1c95402ca5d354cdc0eaf06232be8bb93cbba2d030325d2732128ccc43332367f3"
+        },
+        "uha_rank": 51721588,
+        "support": 256,
+        "energy_uha": -13278412,
+        "energy": "-13.2784124542"
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4503,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "sciup",
+      "instance": "sci-hubbard8-m16",
+      "action": "ACCEPTED",
+      "submission_id": 4510,
+      "submission_number": 45,
+      "submission_url": "https://qarena.ai/b/sciup/s/45",
+      "artifact_url": "https://qarena.ai/a/4510.json",
+      "leaderboard_url": "https://qarena.ai/b/sciup/leaderboard",
+      "sha256": "0c5e94fd0b7765b524a7cc4fba6e6e204ca740cae21dd1ab00a7da10685396c4",
+      "bytes": 6634679,
+      "license": "CC-BY-4.0",
+      "builds_on": "sciup#38",
+      "note": "PT2 determinant swap refinement on vtm sciup#38 (+210 micro-t, 65,536 determinants)",
+      "credit": "Builds on sciup#38 (vtm, CC-BY-4.0, https://qarena.ai/b/sciup/s/38)",
+      "live_score": {
+        "e_rank": {
+          "num": "3ef9df10a71d3d32918bf3da84b23c9f51bfa0b1eac48d4becf54ccb4734947d5951baa75c209c5409a43d73c770675542efb8115d8ac7fc17944ee094b501d1c04673e3995863dd05cdd34666e6805da99fc35fbb84f86f58d6cd09812cdf7ca0bc25b6fa4eef6ef8e6f316a5add6d6056427b912f770ec26b18d1fd912f4c4391081f90c2f6e2d6592c2dfb9d6323c7dc4b3d656ca231d5dd749ff698f57865facc65d1c3304dfe56a6d3b5e4dabfb6678a7a7d390fe89becd3bc981436cd01733d870e0d2506a51faa4c80a1ffac74a2dfd3b5824406526c1ec539f551fdfbe308f8d6c60624f84e634bbafefb777e588f1fe030547c92747659da8839992ae3697388ecc8387f95dfd7701426b8bc7d22b4b824caaf9ae644aec7608b34f58a94c162f411d06f68a3da1726cb22b1d9bc9ce3e1d16709eed517aacdf21f8bae91691b1f089e84cc8e8a24eb550205d9a17819db0808cb32d45cff001741c858cd9c7b7a0167573af622d7cdd4ce0a342ec5c9d99acbe03918ab9148744ecc4b30f48640269f42c63bb2ca8bd9e0308b86790edaad6e497033ed1de4236e1853b370576eb711db6c543091a6780e9d539440786194269414c9efb5660b56adacf3914dec2750ea213a6ba57fdcf04a1fc791ea4d3675a1df30c0fc03e966333652a202e6b3aa4e27d3d7729056566adbdf96128fb36735d3dffcb15f6666f6a75ac425afee4340a322697e2bd4fa15d7035d127efbe30d701e432dcf8fc39a00c45999b266e32ebc39d34fcdcff1c70eabe75dcdc3a21ab7e595ace0fb015990babf68afcd7bc514e83ce3c8f155a6067a25935dee304e9468ab6786a30ff8b0a722e66ddc2ed1941d622bf46d0ad8763ce3c1668c1cdc446e799db65b71e3b5ed4479330d79b4fb84d3d44bfb90e7523fbc9e2ee9abd3a0f9bd5a14b380d493240bb38f9f686c690e159650d47644d347d887fb9b99cfb99bd4c77f810b5f58dca5a789d3e7726940518cdd07800fcfdef1d2dbe20482b62796c739d6921fde577bc926fa8cba3b1f7ebc4df0549c00f4f52ce6d65be61e44a2f676d211419d30e2d78445c11d7709f0f91a46776e4f67a7ff98f937c777a89ae3c0217c7c6e355d",
+          "den": "4f573d6cf4934170bff72a213bd88a4032d13c54988f7fc36815d41aa05587a3bb3c8d49f9667008987660991824914e2f7f8b1203c362c9c24c7e2da6eb50ad323a91f58c4b985944e409d9b044077e7e8ab3f0dbddaa7ac62098b9a5aabfe3b84a69f415682146f599f604a5a568bdb07407cb9639339f3928e89e3040a54fc1ff83b6686611627eeb098f89efba68653e2e4e26cd8d2f3914cdddc1eb02738946973343c4ad50617b40e83c0c78bbb216100bce507526abb33c2bbf11b9ead600865ca3355ecb052b0f6b3463f3f901aac7695cf96edf85659cbcfd976792af9472b2049752269988d4f2a3841e62627520041cc532edb35d3ed5a40d0f50fa62b45c735cefe54473fcea3b2e3ca288a9241be46a8de4488afb373eb63221a5436f055fa482cc805f7d3eab2643825feaed35b217f2805bdc390f801d28e770ae494e358a449078acd74bd31346fd1870894bdd54685c84a45d07194b5e80176b56e39b946d49d276e82895bb7d2713a33a6540422c5a30703513765c914ecdf984691c19064b0561fd81fb6f47adc5a59c3c80f017c38a2aebadfb7780358fcfc70c9f72b29a8ee8d563b0abd609683d648ff8d50f62e590a167cc049754bd720108fb9bbc01a1603fef4c8c5344a28d9c9aa359178efd05ef64e85d34dbbdbb9fc3f479d1eb4c3cf95d2af03207528ed7df84666bc32d8ffe49441a06bd87095062c8d97eba0cd3c5628ad2e34ab02fda7ebc37d5515c02c26ab93c9c67cbdc7b954099756c3b792b627445c2b974ea3a4643bdf2cf4f631900749a54f78a5d8b0274e406f32027ce26746b689560d19bde30fe657b5243f704365fb803809e37545093b1de9a1663122a81d785c3d417b30a9df3ee957e8160ae6ab906fc2aca95a813fbb52e81c6780b6714ffce400a7ab4aea7ac1a0966a08944c3d6964648ea2e7b4426516baddb513fa3fbc3f0940bafbdf63188865084770a12507880dd8302b86b1f76e6056cffc9d14f29990209551b75bded1b921c22b414a576e678a56d26a9ec32097c2852a4f8f06ba9f0f01408ec79ad41e33aab34e45c82b479e23efe7b832e15625c362bd00143a079a71559163b7d0ec8e074d99480e40df"
+        },
+        "uha_rank": 203197790,
+        "support": 65536,
+        "energy_uha": -53802210,
+        "energy": "-53.8022101814"
+      },
+      "prev_top_user": "vtm",
+      "prev_top_score": {
+        "e_rank": {
+          "num": "1bf0f9ae8183b3b62088b39911ae2a6c076ec1c39cff2eee466e7c41c7e04a1f5856fe93a3aa86c704687dcbe72b36af79c4e77ef2f7b9ecfc652180b8ca7f75a2eefaaad00cc94bb65ed10b50fbf70c00725647e64d7530f5b446f2d27a2268b45b17b4db7630fc30c74383c5b8e631d50fc9225964255593749aec86e2a586a7148fb74bff386c457a63b43be4c194490ffb8e12b45efa69ea4ac2ec3d3957995f77603042b5d7c5254117b4cea56d242f8743623ed29ef6257bb5a1a6cd33c3de0da25819b44ce9e155890f13536a0289ef506544484ac1e41b5166da8d8fe5aebe2376266d0ae0530663da1532654962449aafe64e8a348a2fb44ee789aeabfa65dd551c0919796214ea5d68aaa5265c6210c964d45df9599c04b7770d13a59910757dd2963c20ca437f8251f05864171e6a53a35e75ec72997cec9f88c3dd0f24421bd5d1a434b71916ef4d4a0299d4fa4afd68bf574a4c5229908afc2e3ed4f99f2c80f1e02117a9e55056318ada3097c290aa6ccb98edc6acdebf97c365393d11c31be2a6246419bbe7a8a47248870a5864aab1514a42bf536f905107f7fdd3405efce4419bdb5733766abcff9012a230bdf79157d941ae07d0ad123bfbc4155aec5a222bff002bd7ad2b81100438838b378813e23b35ebeb08b75d1c4af08d4395b47f96c697eeb1e1a849339b07f21da241448f3f9e51760da54aa0dd75b7e38af268298c3cc1d18e5140d664c91ab7012b900584a252af334a1081c9fd62be1864cf420885f1efb5dee5d36f6eb128a9d9ea33634e68d4270e4b62c45862b18a02762ce086b9f65d02015de341f854dab48ea98290057e4a93321a88059b524a5fa94ebd1ea2c404491f9f4e9e7f236cfb190c7e669e405b1ae765bd00598dbceb5a61fbd4749a231885d4fa77eb5446095a1c01faee36a75afd37bb9b931f9a1e4f11e770fa9bd6b275bc2df335b2ff4404eb4a4c5fcabafca7494bc7df8b217c7696f710e9bff8ed8850352eafd67dde72395ec7a208afd66350709f7696af216cc189de7996babb88f5b5ef9e1b5305e17efef1524dbadf7485afba289df241a9a84387817d4ac073b9ec0ea53e3e7e51a7683b9a8e00ba9c961d681c",
+          "den": "2333b60f474d6ac0a2c65506e2e4baa03af8eec5591c97570bad2fa481362a6a4a81e7c02e38496bf10802ea954515ea50fa34f959765b456444ca35e074ba76db80a05d96c445ce3377febf89e030445efd16ce555c733ea0d24a6d75bfd1a4cc3b693e7dddb09b6f3c2aa7e3fcc53f286c456c387329de61f843efce1f80c6a0a81f092f188e74dcbc4122eff8aa4bc272d485aea56171e9bf377a604dd9f73520103cc678969c31c421c00e12303c39f049ae5a7b15f088542c1c0c09fd7862081c7d42314acdb340e572e278f6343eda2d6e4be68b81ca701587cf7d3a0b7bb641b8f78bb925db80c18b09d2dc07aa88248fc52075ae7d20d967220dd9090db47cd11a5a1fcecfb43ed9408fcbcfddbd1966aabd1ccd69f6682063395d65589519fb768130e484f9cbcf3bf24ba15ee2b95f826aa682aa0acdc674781080232b41e5817fd0eadcdee2ae185e8a8a8306eb9789bc9c78ab30429a13fd807fadec26353bcfdd1c7eb50726dd8c573b1dad2072c7ce335b8a4efd7a8ce3079458f6b37c5cc796220f6c6491ff79c50f861bc8d417d12096a5d020024359650485d72f747d2e8a1b0915ddc1b2d66748ce04904142c6989b4d7754f96bec2dbb7730797c335179b7865af2846acd0405b71bd4c07dec3f31112fccfa60f81dada0b319e58e88b4ca2c0285d35ab59f4e86590857563324b0bb37c2758949caf0e651117c5702dcd7fdee1ac0cfe0d1ca712ba3670cfe3a8d8d548385f11fb3255bd09fe520b64fb925746a46f8e09b2323fb83460911a60b614acd592d116a4d02900f9fee4eca1f173c987514e87757d3b14cbeb055b5fe53564b531542009f47f2a66918cc2676e67b7c3d9b967e7e3fde2dcf5360fa204ef13a7f0d4b364bb1b38d8e2e3c04f909ef4837e06d2d3f28f5143e83578dcf4420a97ac68cae3d173c9517136bc0ce99c93ccc6211bb084bbbd032e45b1e1bddf163e88e060140fb024b853c10cf417bf1fd5adff5f314532ab959122e475fd70dba517035adfb56abb07430c96a0a57312b3c4f5df3bb3ff25deeb7456c997e1f8562f04f1800ded51e86ddf0fc3d7f47ee7f29287d0f844f26650454a70f3ec10b701302e5566c67"
+        },
+        "uha_rank": 203198000,
+        "support": 65536,
+        "energy_uha": -53802000,
+        "energy": "-53.8020005311"
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4510,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "sciup",
+      "instance": "sci-p450-m16",
+      "action": "ACCEPTED",
+      "submission_id": 4507,
+      "submission_number": 43,
+      "submission_url": "https://qarena.ai/b/sciup/s/43",
+      "artifact_url": "https://qarena.ai/a/4507.json",
+      "leaderboard_url": "https://qarena.ai/b/sciup/leaderboard",
+      "sha256": "df95d663d81a7b86c89fb562a6f87607059baee6db6ff2e7b87d07e7a5e87ab0",
+      "bytes": 2520217,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent orbital-rotated selected-CI variational certificate (+386.311 mHa)",
+      "credit": "Independent construction",
+      "live_score": {
+        "e_rank": {
+          "num": "132f56029f054ea3a152ce9b61d64bd209bdaeea7",
+          "den": "e502ff5b49a27633b915a59dfb1c386000000"
+        },
+        "uha_rank": 5490121078,
+        "support": 65536,
+        "energy_uha": -2756878922,
+        "energy": "-2756.8789223471"
+      },
+      "prev_top_user": "lit-low-scf",
+      "prev_top_score": {
+        "e_rank": {
+          "num": "16b54d027a23611ededb9",
+          "den": "10f0cf064dd5920000"
+        },
+        "uha_rank": 5490507389,
+        "support": 1,
+        "energy_uha": -2756492611,
+        "energy": "-2756.4926114582"
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4507,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "sciup",
+      "instance": "sci-ru-xviii-m16",
+      "action": "ACCEPTED",
+      "submission_id": 4508,
+      "submission_number": 44,
+      "submission_url": "https://qarena.ai/b/sciup/s/44",
+      "artifact_url": "https://qarena.ai/a/4508.json",
+      "leaderboard_url": "https://qarena.ai/b/sciup/leaderboard",
+      "sha256": "3bffa46cad58f93063bed7a654137b34177b637005162606484cdde42a2008f7",
+      "bytes": 2366077,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent orbital-rotated selected-CI variational certificate (+111.690 mHa)",
+      "credit": "Independent construction",
+      "live_score": {
+        "e_rank": {
+          "num": "7b233288e1da67854b56f0b3218b055e03b9",
+          "den": "4f15cb91ae0af4d6510b4ff1d67c00000"
+        },
+        "uha_rank": 6377572002,
+        "support": 65536,
+        "energy_uha": -7475427998,
+        "energy": "-7475.4279988566"
+      },
+      "prev_top_user": "lit-low-scf",
+      "prev_top_score": {
+        "e_rank": {
+          "num": "318ddbf8c792f38a94b7b6d149ef17f843a04394edaf64bd09b1cc8f8cd608e7a0fe9cf1d04d32ce03ca06f3b814ecb002e759d67074bf4d9e608285dd2fcf9457b07e90aeeb21b75e0908d4912eb25eecc5550f98e824624077e85e34e73f3e03e663ad7dbc664021bb3f7bd1ee89c0f12f68327993f07e179664e3a26426d9ce2e0c5ecb78ea5e7ddee0a8f621ce650798d656589dd5392a152de15c02ae6d83fa3059f62aa159d258d14c4d90e8aa0be6d2dec3579a14e50afcc12f6106cd6d9d8d3f815e6594d7f3fc6710cfde0b2e37e1042d3dc8053e4316aaa9f6f3a11ef51cc434574a6dc35955496b13bb28ab22af7f8a2d2b849b669147a320d5234ac15479f20bdc8c5352beb4f75a7acbd836b6bdc6fea829948c5a4e588ee290998d3c4b7f92a32772338a6c6d15caf42089a052dc52661eb1ae84c190185fcd3b329ac6568c1cc8eec995a46c0043a7a798e89c5126fe5f2e4df10b2f4570bbb8769c083bfe01f05b232a219ee6605987754049666f958a876d49812adfe5e3826a7178a11b99962dc8c2b06055ec9f09afc81a4141d9505f286ff9a19236cebe533af7851a4a30aa89b3e2763fab21a5be7f133fdec4137206a23ea353f6c05bc46c5fd8fbeec9f89",
+          "den": "1fd35bf0ebb21e2ea4c82439628d4a4492b5c37ffbb0aa3bb95b516e59552ff22063130baa79557f5efa930d0793eb0f2cb816fde1cb2d736a028af85e5c0217bedc25f0aae17d6d6827159ed2d7d1c66ad1aa6f5ea2eeba34294fc9cd31ac5b2e61d185187ead02bd83a62906f28ca2913f0f964f0efcc20709f5f2eb4eca760ba4152448b7e4fc308786fe36d4595d9aadd9b7dd493c078af7506193e7be5c8cee109af787a83c871af74a37d243ada1b52797438bd49cd39299f6706b4995db5b1152b44bd4d06c7684351cfb23633a87340ee2e09508c91676db3eb2449763a802ef6e760d815aa1993bba9102a99fe20a782a85f5a02e69b05743271a2cfcaaa27862d7af081131e43c8069860a6045baf23524855712277a9ce3af25ae90b949bc66f126793abcfac048f9bae7757b186e9bbfcc2297f0683c405308f0f0b189861f4b3f6f02c1ff04222acc0082bb31dc817201122c71c5f3c290f89e332deaedd9f0f2994be01ef62f4660c507914d4cf59b1ac21ca407b75e967c26bdc3575ba0bc46ac9e13b851111c2440a87a2291030718cd3b0b992c9c5f9a0cff987ab03e40ff9339e435e285621b0abd5721d28153c11a4dc3b4a887e39c3750571fa3c6f12000"
+        },
+        "uha_rank": 6377683692,
+        "support": 1,
+        "energy_uha": -7475316308,
+        "energy": "-7475.3163083219"
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4508,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "simlayout",
+      "instance": "sl-hub40-F-total",
+      "action": "ACCEPTED",
+      "submission_id": 4504,
+      "submission_number": 54,
+      "submission_url": "https://qarena.ai/b/simlayout/s/54",
+      "artifact_url": "https://qarena.ai/a/4504.json",
+      "leaderboard_url": "https://qarena.ai/b/simlayout/leaderboard",
+      "sha256": "bd8beee59d2f09cbbc1e42ebb594c2069974aeafd385c58c390c33f46002d48d",
+      "bytes": 21272,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent beam+DP kernel-fusion memory layout schedule (-7.81%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "time": {
+          "num": "1492a0874a699",
+          "den": "ae4259f0600"
+        },
+        "comm_time": {
+          "num": "30ffdc4e5",
+          "den": "2e90edd0"
+        },
+        "kernel_time": {
+          "num": "91cc8e079739",
+          "den": "ae4259f0600"
+        },
+        "exchanges": 6,
+        "net_exchanges": 6,
+        "node_exchanges": 0,
+        "net_bytes": 202937204736,
+        "node_bytes": 2818572288,
+        "sweeps": 308,
+        "max_width": 6,
+        "max_d": 6
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "time": {
+          "num": "8ed28acb925",
+          "den": "45b423f9c0"
+        },
+        "comm_time": {
+          "num": "30ffdc4e5",
+          "den": "2e90edd0"
+        },
+        "kernel_time": {
+          "num": "15b61c11fbcd",
+          "den": "15c84b3e0c0"
+        },
+        "exchanges": 6,
+        "net_exchanges": 6,
+        "node_exchanges": 0,
+        "net_bytes": 202937204736,
+        "node_bytes": 2818572288,
+        "sweeps": 367,
+        "max_width": 6,
+        "max_d": 6
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4504,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "simlayout",
+      "instance": "sl-mc44-J-total",
+      "action": "ACCEPTED",
+      "submission_id": 4520,
+      "submission_number": 55,
+      "submission_url": "https://qarena.ai/b/simlayout/s/55",
+      "artifact_url": "https://qarena.ai/a/4520.json",
+      "leaderboard_url": "https://qarena.ai/b/simlayout/leaderboard",
+      "sha256": "48a5df6d5c6e3d6944e7aa937bbc7ff147b0d93e6725d53a055d2efe1be60b48",
+      "bytes": 15396,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent beam+DP kernel-fusion memory layout schedule (-7.92%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "time": {
+          "num": "1ce908761111",
+          "den": "1e77d399980"
+        },
+        "comm_time": {
+          "num": "51fb40af7",
+          "den": "746a5288"
+        },
+        "kernel_time": {
+          "num": "17da7b4d48d",
+          "den": "617f71eb80"
+        },
+        "exchanges": 4,
+        "net_exchanges": 4,
+        "node_exchanges": 0,
+        "net_bytes": 274341036032,
+        "node_bytes": 402653184,
+        "sweeps": 113,
+        "max_width": 7,
+        "max_d": 6
+      },
+      "prev_top_user": "qarena-baseline",
+      "prev_top_score": {
+        "time": {
+          "num": "323c3379199",
+          "den": "30bfb8f5c0"
+        },
+        "comm_time": {
+          "num": "51fb40af7",
+          "den": "746a5288"
+        },
+        "kernel_time": {
+          "num": "4f86f1ee2d5",
+          "den": "f3be9cccc0"
+        },
+        "exchanges": 4,
+        "net_exchanges": 4,
+        "node_exchanges": 0,
+        "net_bytes": 274341036032,
+        "node_bytes": 402653184,
+        "sweeps": 151,
+        "max_width": 7,
+        "max_d": 6
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4520,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "simlayout",
+      "instance": "sl-rcs42-J-total",
+      "action": "ACCEPTED",
+      "submission_id": 4498,
+      "submission_number": 53,
+      "submission_url": "https://qarena.ai/b/simlayout/s/53",
+      "artifact_url": "https://qarena.ai/a/4498.json",
+      "leaderboard_url": "https://qarena.ai/b/simlayout/leaderboard",
+      "sha256": "5ba0292503747044c7a22532d218b096572f473853b4a9ff65c72ac8c565e301",
+      "bytes": 5979,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent beam+DP kernel-fusion memory layout schedule",
+      "credit": "Independent construction",
+      "live_score": {
+        "time": {
+          "num": "29719c68dc",
+          "den": "3cefa7333"
+        },
+        "comm_time": {
+          "num": "c24c7a61",
+          "den": "174876e8"
+        },
+        "kernel_time": {
+          "num": "4d4acf21f1",
+          "den": "1e77d39998"
+        },
+        "exchanges": 3,
+        "net_exchanges": 3,
+        "node_exchanges": 0,
+        "net_bytes": 202937204736,
+        "node_bytes": 2415919104,
+        "sweeps": 72,
+        "max_width": 6,
+        "max_d": 6
+      },
+      "prev_top_user": "kazad",
+      "prev_top_score": {
+        "time": {
+          "num": "5238b35b2d",
+          "den": "746a52880"
+        },
+        "comm_time": {
+          "num": "c24c7a61",
+          "den": "174876e8"
+        },
+        "kernel_time": {
+          "num": "1580cd1cdd",
+          "den": "746a52880"
+        },
+        "exchanges": 3,
+        "net_exchanges": 3,
+        "node_exchanges": 0,
+        "net_bytes": 202937204736,
+        "node_bytes": 2415919104,
+        "sweeps": 86,
+        "max_width": 5,
+        "max_d": 5
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4498,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "stabrank",
+      "instance": "sqrtT-12",
+      "action": "ACCEPTED",
+      "submission_id": 4505,
+      "submission_number": 226,
+      "submission_url": "https://qarena.ai/b/stabrank/s/226",
+      "artifact_url": "https://qarena.ai/a/4505.json",
+      "leaderboard_url": "https://qarena.ai/b/stabrank/leaderboard",
+      "sha256": "53a26e2cf82f7ebe5182c1a8a0ee16e5f2e951ba16860f7761d23892fe4cf880",
+      "bytes": 10093,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent Clifford-encoded recursive stabilizer decomposition of |sqrt(T)>^12 (rank 64 -> 45, -29.7%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "r": 45
+      },
+      "prev_top_user": "kazad",
+      "prev_top_score": {
+        "r": 64
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4505,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "stabrank",
+      "instance": "sqrtT-13",
+      "action": "ACCEPTED",
+      "submission_id": 4500,
+      "submission_number": 225,
+      "submission_url": "https://qarena.ai/b/stabrank/s/225",
+      "artifact_url": "https://qarena.ai/a/4500.json",
+      "leaderboard_url": "https://qarena.ai/b/stabrank/leaderboard",
+      "sha256": "dc3d2e5faca86823f31abbb2fb5f0f0c3b66438e20fe862aeb183e9225401e72",
+      "bytes": 12696,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent Clifford-encoded recursive stabilizer decomposition of |sqrt(T)>^13 (rank 90 -> 54, -40.0%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "r": 54
+      },
+      "prev_top_user": "kazad",
+      "prev_top_score": {
+        "r": 90
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4500,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "stabrank",
+      "instance": "sqrtT-14",
+      "action": "ACCEPTED",
+      "submission_id": 4506,
+      "submission_number": 227,
+      "submission_url": "https://qarena.ai/b/stabrank/s/227",
+      "artifact_url": "https://qarena.ai/a/4506.json",
+      "leaderboard_url": "https://qarena.ai/b/stabrank/leaderboard",
+      "sha256": "87a044eefeb262765d351767471816fe5a62573d53ce255c4f76a53a50c2203c",
+      "bytes": 18458,
+      "license": "CC-BY-4.0",
+      "builds_on": "",
+      "note": "Independent Clifford-encoded recursive stabilizer decomposition of |sqrt(T)>^14 (rank 108 -> 72, -33.3%)",
+      "credit": "Independent construction",
+      "live_score": {
+        "r": 72
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "r": 108
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4506,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "stackwire",
+      "instance": "sw-gross-144",
+      "action": "ACCEPTED",
+      "submission_id": 4512,
+      "submission_number": 18,
+      "submission_url": "https://qarena.ai/b/stackwire/s/18",
+      "artifact_url": "https://qarena.ai/a/4512.json",
+      "leaderboard_url": "https://qarena.ai/b/stackwire/leaderboard",
+      "sha256": "4f7ed84bbd7e4e895b5b9a738d78983d1ee2c095baf711c28a1031ff8027d315",
+      "bytes": 131711,
+      "license": "CC-BY-4.0",
+      "builds_on": "stackwire#14",
+      "note": "3D stack-wire wire-length compaction over kazad stackwire#14 (2 tiers, 628 TSVs, 113,654 -> 113,203 length)",
+      "credit": "Builds on stackwire#14 (kazad, CC-BY-4.0, https://qarena.ai/b/stackwire/s/14)",
+      "live_score": {
+        "tiers": 2,
+        "tsvs": 628,
+        "length": 113203,
+        "bumps": 1441
+      },
+      "prev_top_user": "kazad",
+      "prev_top_score": {
+        "tiers": 2,
+        "tsvs": 628,
+        "length": 113654,
+        "bumps": 1329
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4512,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "stackwire",
+      "instance": "sw-twogross-288",
+      "action": "ACCEPTED",
+      "submission_id": 4523,
+      "submission_number": 19,
+      "submission_url": "https://qarena.ai/b/stackwire/s/19",
+      "artifact_url": "https://qarena.ai/a/4523.json",
+      "leaderboard_url": "https://qarena.ai/b/stackwire/leaderboard",
+      "sha256": "938960d01b3e03df297ba8bdce6b519de0d6a9c53fb6ab0eb8ab51e59d0fa9cd",
+      "bytes": 210745,
+      "license": "CC-BY-4.0",
+      "builds_on": "stackwire#15",
+      "note": "3D stack-wire TSV routing compaction over kazad stackwire#15 (3 tiers, 1,478 -> 1,476 TSVs)",
+      "credit": "Builds on stackwire#15 (kazad, CC-BY-4.0, https://qarena.ai/b/stackwire/s/15)",
+      "live_score": {
+        "tiers": 3,
+        "tsvs": 1476,
+        "length": 174402,
+        "bumps": 2332
+      },
+      "prev_top_user": "kazad",
+      "prev_top_score": {
+        "tiers": 3,
+        "tsvs": 1478,
+        "length": 174144,
+        "bumps": 2322
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4523,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "tcount",
+      "instance": "mult-283",
+      "action": "ACCEPTED",
+      "submission_id": 4524,
+      "submission_number": 185,
+      "submission_url": "https://qarena.ai/b/tcount/s/185",
+      "artifact_url": "https://qarena.ai/a/4524.json",
+      "leaderboard_url": "https://qarena.ai/b/tcount/leaderboard",
+      "sha256": "977431f78578428c84542733b9580e98d7e172c75a392827dbbf2c051817650c",
+      "bytes": 1450482,
+      "license": "CC-BY-4.0",
+      "builds_on": "tcount#28, tcount#31, tcount#41, tcount#175, tcount#182",
+      "note": "Algebraic-geometry plane-curve + CRT GF(2^283) symmetric tensor decomposition using CC-BY-4.0 kernels (r 6,953 -> 6,715, -238 T-gates / -3.42%)",
+      "credit": "Builds on tcount#28 & tcount#41 (basalt, CC-BY-4.0), tcount#31 (dune, CC-BY-4.0), tcount#175 (wrigleyeric, CC-BY-4.0), tcount#182 (tjcolvin, CC-BY-4.0)",
+      "live_score": {
+        "r": 6715
+      },
+      "prev_top_user": "calistra",
+      "prev_top_score": {
+        "r": 6953
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4524,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "tnc",
+      "instance": "rcs67-m32-cap54",
+      "action": "ACCEPTED",
+      "submission_id": 4509,
+      "submission_number": 418,
+      "submission_url": "https://qarena.ai/b/tnc/s/418",
+      "artifact_url": "https://qarena.ai/a/4509.json",
+      "leaderboard_url": "https://qarena.ai/b/tnc/leaderboard",
+      "sha256": "9fb432894aec5cc3fa576460d1dfc3a0a938b0c6f881c1a91a4f1d07fe2599cd",
+      "bytes": 11180,
+      "license": "CC-BY-4.0",
+      "builds_on": "tnc#387",
+      "note": "C++ TreeSA contraction-tree refinement over qarena_auto_research tnc#387",
+      "credit": "Builds on tnc#387 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/tnc/s/387)",
+      "live_score": {
+        "mults": 83016003315941451136761856,
+        "log10_mults": 25.9192,
+        "peak_log2": 53.0
+      },
+      "prev_top_user": "qarena_auto_research",
+      "prev_top_score": {
+        "mults": 83066742304943628208832512,
+        "log10_mults": 25.9194,
+        "peak_log2": 53.0
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4509,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "tnc",
+      "instance": "rcs70-m24-cap48",
+      "action": "ACCEPTED",
+      "submission_id": 4514,
+      "submission_number": 420,
+      "submission_url": "https://qarena.ai/b/tnc/s/420",
+      "artifact_url": "https://qarena.ai/a/4514.json",
+      "leaderboard_url": "https://qarena.ai/b/tnc/leaderboard",
+      "sha256": "3d911288d61cbf2726162120c8dcc63c0687878234174a7ec8e3bb0582246961",
+      "bytes": 9099,
+      "license": "CC-BY-4.0",
+      "builds_on": "tnc#395",
+      "note": "C++ TreeSA contraction-tree refinement over yicheng2 tnc#395",
+      "credit": "Builds on tnc#395 (yicheng2, CC-BY-4.0, https://qarena.ai/b/tnc/s/395)",
+      "live_score": {
+        "mults": 1900494883966442616651776,
+        "log10_mults": 24.2789,
+        "peak_log2": 47.8074
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_score": {
+        "mults": 1907578650145021354835968,
+        "log10_mults": 24.2805,
+        "peak_log2": 47.8074
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4514,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "tnc",
+      "instance": "syc-20-cap30",
+      "action": "ACCEPTED",
+      "submission_id": 4513,
+      "submission_number": 419,
+      "submission_url": "https://qarena.ai/b/tnc/s/419",
+      "artifact_url": "https://qarena.ai/a/4513.json",
+      "leaderboard_url": "https://qarena.ai/b/tnc/leaderboard",
+      "sha256": "0715f030fb8466e970a7d8310502af99d390bd8ca0655f04a1452a85b6d088db",
+      "bytes": 18800,
+      "license": "CC-BY-4.0",
+      "builds_on": "tnc#404",
+      "note": "C++ TreeSA contraction-tree refinement over kazad tnc#404",
+      "credit": "Builds on tnc#404 (kazad, CC-BY-4.0, https://qarena.ai/b/tnc/s/404)",
+      "live_score": {
+        "mults": 4796304909077053440,
+        "log10_mults": 18.6809,
+        "peak_log2": 29.0
+      },
+      "prev_top_user": "kazad",
+      "prev_top_score": {
+        "mults": 4796707536491249664,
+        "log10_mults": 18.6809,
+        "peak_log2": 29.0007
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4513,
+      "live_top_user_at_census": "christopherhamilton_r"
+    },
+    {
+      "board": "zoned",
+      "instance": "zt-ghz78",
+      "action": "ACCEPTED",
+      "submission_id": 4511,
+      "submission_number": 23,
+      "submission_url": "https://qarena.ai/b/zoned/s/23",
+      "artifact_url": "https://qarena.ai/a/4511.json",
+      "leaderboard_url": "https://qarena.ai/b/zoned/leaderboard",
+      "sha256": "ec903d6641e8a017788a67e531e265a9997f697d3af25d49621052566c4a7d89",
+      "bytes": 8659,
+      "license": "CC-BY-4.0",
+      "builds_on": "zoned#15",
+      "note": "Parallel AOD batching and motion compaction over yicheng2 zoned#15",
+      "credit": "Builds on zoned#15 (yicheng2, CC-BY-4.0, https://qarena.ai/b/zoned/s/15)",
+      "live_score": {
+        "makespan_ns": 13572280,
+        "transfers": 380
+      },
+      "prev_top_user": "yicheng2",
+      "prev_top_score": {
+        "makespan_ns": 13797787,
+        "transfers": 384
+      },
+      "live_rank_at_census": 1,
+      "live_top_id_at_census": 4511,
+      "live_top_user_at_census": "christopherhamilton_r"
+    }
+  ]
+}

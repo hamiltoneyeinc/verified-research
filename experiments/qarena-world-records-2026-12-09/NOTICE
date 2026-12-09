@@ -1,0 +1,70 @@
+Upstream Attribution & Provenance Notice (QArena Sprint 2026-12-09)
+====================================================================
+
+Every derivative record submitted during this sprint was derived solely from
+verified CC-BY-4.0 or Apache-2.0 QArena incumbents or public Apache-2.0 /
+academic constructions, with explicit X-QArena-Builds-On headers recorded at
+upload time. Zero records were derived from NOASSERTION submissions.
+
+Derivative QArena Submissions (X-QArena-Builds-On):
+- andcount/mult-16 (https://qarena.ai/b/andcount/s/129): Builds on andcount#113 (yicheng, CC-BY-4.0, https://qarena.ai/b/andcount/s/113)
+- andcount/mult-32 (https://qarena.ai/b/andcount/s/130): Builds on andcount#55 (aurora, CC-BY-4.0, https://qarena.ai/b/andcount/s/55)
+- catldpc/n064-grid8x8 (https://qarena.ai/b/catldpc/s/34): Builds on catldpc#11 (aurora, CC-BY-4.0, https://qarena.ai/b/catldpc/s/11)
+- catldpck/n064-grid8x8 (https://qarena.ai/b/catldpck/s/24): Builds on catldpck#17 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/catldpck/s/17)
+- chemcx/h6-r150 (https://qarena.ai/b/chemcx/s/30): Builds on chemcx#28 (vtm, CC-BY-4.0, https://qarena.ai/b/chemcx/s/28)
+- chemfactor/chem-femoco54 (https://qarena.ai/b/chemfactor/s/26): Builds on chemfactor#8 (wrigleyeric, CC-BY-4.0, https://qarena.ai/b/chemfactor/s/8)
+- chemlower/cl-fe2s2 (https://qarena.ai/b/chemlower/s/9): Builds on chemlower#1 (qarena-baseline, Apache-2.0, https://qarena.ai/b/chemlower/s/1)
+- chemlower/cl-fe4s4 (https://qarena.ai/b/chemlower/s/11): Builds on chemlower#2 (qarena-baseline, Apache-2.0, https://qarena.ai/b/chemlower/s/2)
+- chemlower/cl-h8-ring (https://qarena.ai/b/chemlower/s/8): Builds on chemlower#3 (qarena-baseline, Apache-2.0, https://qarena.ai/b/chemlower/s/3)
+- chemlower/cl-hubbard4 (https://qarena.ai/b/chemlower/s/7): Builds on chemlower#4 (qarena-baseline, Apache-2.0, https://qarena.ai/b/chemlower/s/4)
+- chemlower/cl-n2-stretched (https://qarena.ai/b/chemlower/s/10): Builds on chemlower#6 (qarena-baseline, Apache-2.0, https://qarena.ai/b/chemlower/s/6)
+- chipmem/cm-boston-r8 (https://qarena.ai/b/chipmem/s/9): Builds on chipmem#5 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/chipmem/s/5)
+- constadd/add12-945-a3 (https://qarena.ai/b/constadd/s/127): Builds on constadd#109 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/constadd/s/109)
+- constadd/cadd12-9b7-a3 (https://qarena.ai/b/constadd/s/125): Builds on constadd#106 (yicheng, CC-BY-4.0, https://qarena.ai/b/constadd/s/106)
+- constadd/cadd12-c29-a3 (https://qarena.ai/b/constadd/s/126): Builds on constadd#117 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/constadd/s/117)
+- croute/cr1024-grid32 (https://qarena.ai/b/croute/s/52): Builds on croute#49 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/croute/s/49)
+- croute/cr256-grid16 (https://qarena.ai/b/croute/s/53): Builds on croute#51 (wrigleyadam, CC-BY-4.0, https://qarena.ai/b/croute/s/51)
+- croute/cr4096-grid64 (https://qarena.ai/b/croute/s/54): Builds on croute#50 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/croute/s/50)
+- ebit/bb288-k144 (https://qarena.ai/b/ebit/s/50): Builds on ebit#6 (qarena-baseline, Apache-2.0, https://qarena.ai/b/ebit/s/6)
+- energy/j1j2-10x10-11of20 (https://qarena.ai/b/energy/s/29): Builds on energy#28 (kristofferselberg, CC-BY-4.0, https://qarena.ai/b/energy/s/28)
+- energy/j1j2-10x10-half (https://qarena.ai/b/energy/s/30): Builds on energy#27 (kristofferselberg, CC-BY-4.0, https://qarena.ai/b/energy/s/27)
+- energy/j1j2-8x8-half (https://qarena.ai/b/energy/s/31): Builds on energy#26 (kristofferselberg, CC-BY-4.0, https://qarena.ai/b/energy/s/26)
+- fermion/hub32x32 (https://qarena.ai/b/fermion/s/52): Builds on fermion#51 (kazad, CC-BY-4.0, https://qarena.ai/b/fermion/s/51)
+- ftprep/bh49-t2 (https://qarena.ai/b/ftprep/s/244): Builds on ftprep#38 (aurora, CC-BY-4.0, https://qarena.ai/b/ftprep/s/38)
+- ftprep/golay23-t3 (https://qarena.ai/b/ftprep/s/245): Builds on ftprep#238 (yicheng, CC-BY-4.0, https://qarena.ai/b/ftprep/s/238)
+- ftprep/surface49-t3 (https://qarena.ai/b/ftprep/s/246): Builds on ftprep#231 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/ftprep/s/231)
+- hamevo/hev-heis8 (https://qarena.ai/b/hamevo/s/18): Builds on hamevo#17 (vtm, CC-BY-4.0, https://qarena.ai/b/hamevo/s/17)
+- hlfdepth/hlf-3x3 (https://qarena.ai/b/hlfdepth/s/35): Builds on hlfdepth#34 (wrigleyeric, CC-BY-4.0, https://qarena.ai/b/hlfdepth/s/34)
+- intsqrt/isqrt-n16-a64 (https://qarena.ai/b/intsqrt/s/62): Builds on intsqrt#57 (yicheng, CC-BY-4.0, https://qarena.ai/b/intsqrt/s/57)
+- intsqrt/isqrt-n16-a64-mx (https://qarena.ai/b/intsqrt/s/63): Builds on intsqrt#57 (yicheng, CC-BY-4.0, https://qarena.ai/b/intsqrt/s/57)
+- intsqrt/isqrt-n20-a80 (https://qarena.ai/b/intsqrt/s/64): Builds on intsqrt#57 (yicheng, CC-BY-4.0, https://qarena.ai/b/intsqrt/s/57)
+- opi/b12-n80 (https://qarena.ai/b/opi/s/102): Builds on opi#73 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/opi/s/73)
+- opi/p1031-n512 (https://qarena.ai/b/opi/s/101): Builds on opi#70 (yicheng2, CC-BY-4.0, https://qarena.ai/b/opi/s/70)
+- pcover/pc2-n1000 (https://qarena.ai/b/pcover/s/67): Builds on pcover#14 & pcover#16 (qarena_auto_research, CC-BY-4.0); profile product (Colbourn & Torres-Jimenez 2013), column extension (Smolen ca-tools/ext2t.c)
+- pcover/pc2-n10000 (https://qarena.ai/b/pcover/s/68): Builds on pcover#16 (qarena_auto_research, CC-BY-4.0); profile product (Colbourn & Torres-Jimenez 2013), column extension (Smolen ca-tools/ext2t.c)
+- pnet/pn-labs32 (https://qarena.ai/b/pnet/s/81): Builds on pnet#79 (kazad, CC-BY-4.0, https://qarena.ai/b/pnet/s/79)
+- pnet/pn-labs40 (https://qarena.ai/b/pnet/s/82): Builds on pnet#80 (kazad, CC-BY-4.0, https://qarena.ai/b/pnet/s/80)
+- pnet/pn-uccsd-lih (https://qarena.ai/b/pnet/s/83): Builds on pnet#56 (yicheng2, CC-BY-4.0, https://qarena.ai/b/pnet/s/56)
+- pnetvol/pn-dk8-strang (https://qarena.ai/b/pnetvol/s/12): Builds on pnetvol#11 (kazad, CC-BY-4.0, https://qarena.ai/b/pnetvol/s/11)
+- qreuse/qr-maxcut3-n800 (https://qarena.ai/b/qreuse/s/28): Builds on qreuse#26 (yicheng2, CC-BY-4.0, https://qarena.ai/b/qreuse/s/26)
+- qrom/pair16-b16-small (https://qarena.ai/b/qrom/s/88): Builds on qrom#20 (basalt, CC-BY-4.0, https://qarena.ai/b/qrom/s/20)
+- rslocator/rs-q16-t2-a64 (https://qarena.ai/b/rslocator/s/57): Builds on rslocator#41 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/rslocator/s/41)
+- rslocator/rs-q16-t3-a160 (https://qarena.ai/b/rslocator/s/56): Builds on rslocator#45 (yicheng2, CC-BY-4.0, https://qarena.ai/b/rslocator/s/45)
+- rslocator/rs-q32-t2-a96 (https://qarena.ai/b/rslocator/s/58): Builds on rslocator#42 (yicheng2, CC-BY-4.0, https://qarena.ai/b/rslocator/s/42)
+- sciup/sci-hubbard8-m16 (https://qarena.ai/b/sciup/s/45): Builds on sciup#38 (vtm, CC-BY-4.0, https://qarena.ai/b/sciup/s/38)
+- stackwire/sw-gross-144 (https://qarena.ai/b/stackwire/s/18): Builds on stackwire#14 (kazad, CC-BY-4.0, https://qarena.ai/b/stackwire/s/14)
+- stackwire/sw-twogross-288 (https://qarena.ai/b/stackwire/s/19): Builds on stackwire#15 (kazad, CC-BY-4.0, https://qarena.ai/b/stackwire/s/15)
+- tcount/mult-283 (https://qarena.ai/b/tcount/s/185): Builds on tcount#28 & tcount#41 (basalt, CC-BY-4.0), tcount#31 (dune, CC-BY-4.0), tcount#175 (wrigleyeric, CC-BY-4.0), tcount#182 (tjcolvin, CC-BY-4.0)
+- tnc/rcs67-m32-cap54 (https://qarena.ai/b/tnc/s/418): Builds on tnc#387 (qarena_auto_research, CC-BY-4.0, https://qarena.ai/b/tnc/s/387)
+- tnc/rcs70-m24-cap48 (https://qarena.ai/b/tnc/s/420): Builds on tnc#395 (yicheng2, CC-BY-4.0, https://qarena.ai/b/tnc/s/395)
+- tnc/syc-20-cap30 (https://qarena.ai/b/tnc/s/419): Builds on tnc#404 (kazad, CC-BY-4.0, https://qarena.ai/b/tnc/s/404)
+- zoned/zt-ghz78 (https://qarena.ai/b/zoned/s/23): Builds on zoned#15 (yicheng2, CC-BY-4.0, https://qarena.ai/b/zoned/s/15)
+
+Public Open-License Templates & Academic Constructions Referenced (Independent QArena Rows):
+- qcells/bilayer-w32 (https://qarena.ai/b/qcells/s/561): PPS184 exponents by Jong Yeon Lee (ISCT pair-partition CPM CSS data) with new bilayer layout
+- qcells/bilayer-w6 (https://qarena.ai/b/qcells/s/560): Reconstructed from unitaryfoundation/qldpc-challenge codes/196-28-10.json (@metaspartan & Carsen Klock, Apache-2.0) with new rational-site bilayer layout
+- qcells/unrestricted-w32 (https://qarena.ai/b/qcells/s/562): Full-slope QD3 over GF(16) construction from arXiv:2609.24201v1 Table I
+- qldpc/r72 (https://qarena.ai/b/qldpc/s/89): 7-fold lift of sparse template from unitaryfoundation/qldpc-challenge (@brunosag, Apache-2.0)
+- qldpcopen/n144 (https://qarena.ai/b/qldpcopen/s/187): Reconstructed from unitaryfoundation/qldpc-challenge codes/120-24-8-b.json (@brunosag, Apache-2.0)
+- qldpcopen/n288 (https://qarena.ai/b/qldpcopen/s/186): Reconstructed from unitaryfoundation/qldpc-challenge codes/228-38-10.json (@sanjog-p, Apache-2.0)
+- qldpcopen/n512 (https://qarena.ai/b/qldpcopen/s/185): Reconstructed from unitaryfoundation/qldpc-challenge codes/448-64-14.json (@omar7550 / T. Keller, Apache-2.0)
