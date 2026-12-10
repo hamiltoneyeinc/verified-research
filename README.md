@@ -1,6 +1,7 @@
 # Verified Research Archive
 
 **Author:** Christopher Hamilton, O.D. (Independent Researcher)  
+**ORCID:** https://orcid.org/0009-0007-5367-8615  
 **Contact:** `christopherhamiltonresearch@gmail.com`  
 **Overview & Write-Ups:** https://hamiltoneyeinc.github.io/
 
@@ -12,7 +13,7 @@ This repository collects standalone, machine-checked research artifacts — form
 |---|---|---|---|
 | [`experiments/ramsey-n134-ext-unsat/`](experiments/ramsey-n134-ext-unsat/) | `ramsey-n134-ext-unsat-v1.1.0` | [`10.5281/zenodo.24636965`](https://doi.org/10.5281/zenodo.24636965) | `cake_lpr` `s VERIFIED UNSAT` (`59.30 MB` LRAT `65d61425...`) + standalone pure Lean 4 (`v4.33.1`) CNF soundness proof + wrong-CNF & corruption rejection + `kissat 4.0.4` cross-solve/polarity check + dual encoders |
 | [`experiments/qarena-world-records-2026-12/`](experiments/qarena-world-records-2026-12/) | `qarena-wr-sprint-2026-12-02-v2` | — | **112 Rank `#1` QArena records** across **44 boards** at the `2026-12-02 05:58 UTC` sprint snapshot (**107 Rank `#1` records** across **43 boards** live on [QArena](https://qarena.ai/u/christopherhamilton_r) at `2026-12-02 15:58 EST`; `0` rejections, `108` SHA-256-verified artifacts embedded, `4` large >5 MiB pinned by SHA-256 + canonical QArena URL, `CC-BY-4.0`) |
-| [`experiments/qarena-world-records-2026-12-09/`](experiments/qarena-world-records-2026-12-09/) | `qarena-wr-sprint-2026-12-09` | — | **90 new Rank `#1` QArena records** across **38 boards** (`90` accepted, `0` rejections, `2026-12-09 05:36 EST` live audit; **179 total live Rank `#1` records** across **55 boards** on [QArena](https://qarena.ai/u/christopherhamilton_r); summaries, scores, SHA-256 digests & canonical QArena links only, `CC-BY-4.0`) |
+| [`experiments/qarena-world-records-2026-12-09/`](experiments/qarena-world-records-2026-12-09/) | `qarena-wr-sprint-2026-12-09` | [`10.5281/zenodo.25051404`](https://doi.org/10.5281/zenodo.25051404) (v1.0.0: `25051405`) | **90 new Rank `#1` QArena records** across **38 boards** (`90` accepted, `0` rejections, `2026-12-09 05:36 EST` live audit; **179 total live Rank `#1` records** across **55 boards** at Dec 9 census on [QArena](https://qarena.ai/u/christopherhamilton_r); summaries, scores, SHA-256 digests & canonical QArena links only, `CC-BY-4.0`) |
 
 ## Related Standalone Repositories
 
