@@ -1,11 +1,13 @@
 {
-  "formalgen_version_root": "upstream FormalGen (commit 84c9d2a)",
+  "formalgen_upstream": "https://github.com/lamm-mit/FormalGen (commit 84c9d2a)",
   "lean_toolchain": "leanprover/lean4:v4.12.0",
-  "runtime_seconds": 46.902,
+  "source_bundle_sha256": "f206dcb1837024e258f65faaac5a313268b8c8644e7953d3658b4bfa0f10eb4e",
+  "runtime_seconds": 53.679,
   "certificates": {
     "parent_a_single_period": {
       "status": "passed",
       "candidate_sha256": "2c4c3776d867bf537e3a88e113e3f494288658d698ef6000771b60209524535c",
+      "source_sha256": "f206dcb1837024e258f65faaac5a313268b8c8644e7953d3658b4bfa0f10eb4e",
       "certificate_sha256": "f6fb7156868e51baa87991fccbc4acd3e4d747f8995c0a9943a90e928b72f852",
       "certificate_file": "formalgen/parent_a_single_period/repaired/certificate.lean",
       "num_declarations_audited": 90,
@@ -18,6 +20,7 @@
     "carry_repair_donor": {
       "status": "passed",
       "candidate_sha256": "39234e744cd84019caed9300999cbb45fa4d2df83d8cd407f01522ffce3dc730",
+      "source_sha256": "f206dcb1837024e258f65faaac5a313268b8c8644e7953d3658b4bfa0f10eb4e",
       "certificate_sha256": "bcecbd19e235e3521444cf9846c844d3f247cd9b827378343b02be85947b6e44",
       "certificate_file": "formalgen/carry_repair_donor/certificate.lean",
       "num_declarations_audited": 40,
@@ -30,6 +33,7 @@
     "child_b_two_scale_carry": {
       "status": "passed",
       "candidate_sha256": "30cbe1bc77e2f18d40314681066af4ad8800b01f29971752fcbc22e28a1887dc",
+      "source_sha256": "f206dcb1837024e258f65faaac5a313268b8c8644e7953d3658b4bfa0f10eb4e",
       "certificate_sha256": "4830848c1ea5e7ce32f32d0aaf2c2f75035281c396d21c2b3449c5825009b89f",
       "certificate_file": "formalgen/child_b_two_scale_carry/certificate.lean",
       "num_declarations_audited": 115,
@@ -89,13 +93,13 @@
       "status": "unsat",
       "expected": "unsat"
     },
-    "factorial_without_majorization": {
+    "negative_margin_scaling_sign_check": {
       "status": "unsat",
       "expected": "unsat"
     },
     "theoretical_bound_crossover": {
       "crossover_T_at_Q_half_V": 20,
-      "z3_strict_dominance_above_crossover_negation": "unsat",
+      "z3_illustrative_constant_order_check": "unsat",
       "sample_coeffs": [
         {
           "T": 4,

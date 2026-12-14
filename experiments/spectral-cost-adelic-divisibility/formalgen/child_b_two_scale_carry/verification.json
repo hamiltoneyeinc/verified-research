@@ -1359,7 +1359,7 @@
       "right_identity",
       "associativity"
     ],
-    "family_category": "Discrete Parameters ⥤ Type",
+    "family_category": "Discrete Parameters \u2964 Type",
     "declarations": [
       "LeanStaticComposition.identity_O1",
       "LeanStaticComposition.family_O1",
@@ -1430,8 +1430,8 @@
   },
   "candidate_sha256": "30cbe1bc77e2f18d40314681066af4ad8800b01f29971752fcbc22e28a1887dc",
   "reference_sha256": "abea0b2e4108dc7f496d40b3ac755b28d3b5d613497eb8c9d656798c8a2025b6",
-  "source_sha256": "67208b2c69acfd187917cc573ad0149e1044509bffea0209e31a4a0308f1e374",
-  "claim_hash": "4fdd3386112bb4d8ef29bb5a99ab9320f8455d421856bbb5ea464a6fdd08577d",
+  "source_sha256": "f206dcb1837024e258f65faaac5a313268b8c8644e7953d3658b4bfa0f10eb4e",
+  "claim_hash": "327beffb523d662854b484ebceef2b7adfc9f6dde21a1e8c7c7bd8b96deb0f51",
   "engine": "Lean 4 plus mathlib only",
   "reference": {
     "objects": [

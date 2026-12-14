@@ -2,7 +2,7 @@
 """Generate publication-grade vector (PDF) and raster (PNG, 300 DPI) figures
 directly from verified Oracle A + FormalGen JSON artifacts.
 
-Every plotted data point is read verbatim from:
+Every plotted series is derived deterministically from:
   - artifacts/oracle_a_results.json
   - artifacts/formalgen_suite_results.json
 """
@@ -102,7 +102,8 @@ def make_fig1(oa: dict) -> None:
     ax1.set_xlabel(r"Scale parameter $X$")
     ax1.set_ylabel(r"Variational cost $\epsilon(c) + \{K,B\}(c)/X$")
     ax1.set_xlim(Xs[0] * 0.9, Xs[-1] * 1.1)
-    ax1.set_ylim(lb_curve[-1] * 0.55, cheb_B[0] * 1.35)
+    y_top = max(float(cheb_B.max()), float(env_b_B.max()), float(env_a_B.max())) * 1.45
+    ax1.set_ylim(lb_curve[-1] * 0.55, y_top)
     ax1.legend(loc="lower left", frameon=True, framealpha=0.92)
 
     # Panel B: E_B(X)
@@ -158,7 +159,7 @@ def make_fig2(oa: dict, fg: dict) -> None:
 
     # Panel A: Normalized excess T*eps/V (Theoretical vs Empirical)
     ax1.semilogx(Ta, th_a, color=C_BLUE, ls="--", lw=1.5, label=r"Var A bound: $H_{T-1} + Q/V$")
-    ax1.semilogx(Tb, th_b, color=C_VERM, ls="--", lw=1.5, label=r"Var B bound (log-free, Thm 2D)")
+    ax1.semilogx(Tb, th_b, color=C_VERM, ls="--", lw=1.5, label=r"Var B bound (log-free, Thm 2B)")
     ax1.semilogx(Tb, emp_b, color=C_VERM, ls="-", lw=1.8, marker="^", ms=4.2, label=r"Var B actual $T\epsilon/V$")
     ax1.semilogx(Ta, emp_a, color=C_BLUE, ls="-", lw=1.8, marker="o", ms=4.2, label=r"Var A actual $T\epsilon/V$ (empirical)")
     ax1.axvline(crossover_T, color="#555555", ls=":", lw=1.15)
@@ -211,7 +212,7 @@ def make_fig3(oa: dict) -> None:
         ax1.loglog(xs, es, color=col, ls="-", lw=1.8, marker=mk, ms=4.5, label=lbl_b)
         ax1.loglog(xs, lbs, color=col, ls="--", lw=1.2, alpha=0.8, label=rf"Thm 1 lower ($b={blk['b']}$)")
 
-    ax1.set_title(r"(a) Planted Off-Line Zero Control: Exact $-1/2 \to -1/4$ Shift")
+    ax1.set_title(r"(a) Planted Zero Controls: Exact $-1/2 \to -1/4$ Shift")
     ax1.set_xlabel(r"Balanced scale $\hat{X}_n = K_n / \epsilon_n$")
     ax1.set_ylabel(r"Constructed cost $J_n = \epsilon_n + K_n/\hat{X}_n$")
     ax1.legend(loc="lower left", frameon=True, framealpha=0.92, fontsize=7.6)
@@ -268,13 +269,13 @@ def make_fig4(fg: dict) -> None:
     # Shared prefix
     draw_box(0.1, 5.5, 4.3, 1.2, "Shared Prefix (O1–O4)\nMöbius variation → signed round\n→ balance atom ($K=Q, B\\leq 2V$)", "#EEF5FB", C_BLUE)
     # Parent A branch
-    draw_box(0.1, 3.2, 4.3, 1.45, "Parent A: Single-Period (Thm 2A–B)\n$f_{\\mathrm{periodicity}}$ ($L=T$)\n$\\epsilon \\leq (H_{T-1}V+Q)/T$\n90 Lean decls audited (PASS)", "#E8F6F0", C_GREEN)
+    draw_box(0.1, 3.2, 4.3, 1.45, "Parent A: Single-Period (Thm 2A)\n$f_{\\mathrm{periodicity}}$ ($L=T$)\n$\\epsilon \\leq (H_{T-1}V+Q)/T$\n90 Lean decls audited (PASS)", "#E8F6F0", C_GREEN)
     # Donor
-    draw_box(5.6, 5.5, 4.5, 1.2, "Carry-Repair Donor (Thm 2D)\n$f_{\\mathrm{carry\\_repair}}$ ($q=2T, L=2T^2$)\n$K=5V, B=10V$, log-free $\\epsilon$\n40 Lean decls audited (PASS)", "#FFF4E5", C_ORANGE)
+    draw_box(5.6, 5.5, 4.5, 1.2, "Carry-Repair Donor (Thm 2B)\n$f_{\\mathrm{carry\\_repair}}$ ($q=2T, L=2T^2$)\nContract bounds: $K\\leq 5V, B\\leq 10V$\n40 Lean decls audited (PASS)", "#FFF4E5", C_ORANGE)
     # Child B branch
     draw_box(5.6, 3.2, 4.5, 1.45, "Child B: Typed Crossover Graft\nSubstitute $f_{\\mathrm{periodicity}}$ with\n$[f_{\\mathrm{enter}}, f_{\\mathrm{carry\\_repair}}, f_{\\mathrm{exit}}]$\n115 Lean decls audited (PASS)", "#FDEEE7", C_VERM)
     # Shared suffix
-    draw_box(0.9, 0.65, 8.4, 1.4, "Shared Suffix (O5–O6): Variational Envelope\n$f_{\\mathrm{variational\\_cost}}$: $E_K = \\epsilon + K/X \\leq E_B = \\epsilon + B/X$\nStaticFamily functoriality + axioms $\\subseteq \\{\\mathrm{propext},\\mathrm{choice},\\mathrm{Quot}\\}$", "#F4EFFA", C_PURPLE)
+    draw_box(0.9, 0.65, 8.4, 1.4, "Shared Suffix (O5–O6): Contract Upper-Bound Envelope\n$f_{\\mathrm{variational\\_cost}}$: $E_K^{\\mathrm{ub}} = \\epsilon_{\\mathrm{ub}} + K/X \\leq E_B^{\\mathrm{ub}} = \\epsilon_{\\mathrm{ub}} + B/X$\nStaticFamily functoriality + axioms $\\subseteq \\{\\mathrm{propext},\\mathrm{choice},\\mathrm{Quot}\\}$", "#F4EFFA", C_PURPLE)
 
     arrow_kw = dict(arrowstyle="-|>", lw=1.3, color="#333333", mutation_scale=11)
     ax1.annotate("", xy=(2.25, 4.78), xytext=(2.25, 5.42), arrowprops=arrow_kw)

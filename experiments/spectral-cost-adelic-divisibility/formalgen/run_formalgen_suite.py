@@ -4,16 +4,18 @@ Lean v4.12.0 StaticFamily verification, Z3 interface connection screening, and
 12-fault measured mutation benchmark for Pure X1.
 
 Uses upstream FormalGen directly (set FORMALGEN_ROOT env var; tested on commit 84c9d2a):
-  1. Verifies Parent A (Theorem 2A-B single-period harmonic mechanism) via
+  1. Verifies Parent A (Theorem 2A single-period harmonic mechanism) via
      formalgen.verification.verify + accepted (Lean v4.12.0 kernel + axiom audit).
   2. Verifies Donor (binary carry-cover repair budget mechanism) via
      formalgen.verification.verify + accepted.
-  3. Constructs Child B (Theorem 2D two-scale log-free carry refinement) via
+  3. Constructs Child B (Theorem 2B two-scale log-free carry refinement) via
      typed FormalGen Substitution/Crossover, verifies the structural edit via
      formalgen.discovery.check_diagram_edit, and compiles its Lean v4.12.0
      categorical certificate via formalgen.verification.verify + accepted.
-  4. Runs Z3 typed interface connection screening (SAT valid links + UNSAT
-     illegal-composition proofs + exact upper-bound crossover point).
+  4. Runs auxiliary Z3 QF_LRA interface consistency checks (pipeline SAT,
+     balance-atom omission UNSAT, illustrative sign/constant sanity checks,
+     and rising-spline left-endpoint trap witness) alongside direct numerical
+     enumeration of the T=20 worst-case bound crossover.
   5. Runs a 12-fault mutation benchmark measuring exact detection and
      false-accept rates on real rational certificates and verifier logic.
 """
@@ -51,8 +53,8 @@ def make_source_bundle() -> dict[str, Any]:
     text = spec_path.read_text(encoding="utf-8")
     return {
         "sources": {
-            "x1_spec": {
-                "paper_id": "pure_x1_aligned_spec_20261213",
+            "spectral_cost_manuscript": {
+                "paper_id": "spectral_cost_adelic_divisibility_v1_0_2",
                 "excerpt": text,
                 "text_sha256": fg_comp.digest(text),
             }
@@ -61,7 +63,7 @@ def make_source_bundle() -> dict[str, Any]:
 
 
 def make_parent_a() -> tuple[dict[str, Any], dict[str, Any]]:
-    """Parent A: Single-Period Harmonic Certificate Pipeline (Theorem 2A-B)."""
+    """Parent A: Single-Period Harmonic Certificate Pipeline (Theorem 2A)."""
     params = {
         "T": {"unit": "1"},
         "H_Tm1": {"unit": "1"},
@@ -365,14 +367,17 @@ def run_z3_connection_screen() -> dict[str, Any]:
     r2 = s2.check()
     results["omit_balance_before_periodicity"] = {"status": str(r2), "expected": "unsat"}
 
-    # Check 3: Factorial integrality requires global majorization (min_margin >= 0) AND integer clearance D >= 1 (UNSAT if min_margin < 0)
+    # Check 3: Auxiliary sign-consistency check on D * margin >= 0 when D >= 1 and margin < 0 (UNSAT)
+    # (Illustrative sign screen; full prime-power Legendre valuation integrality is proved in Lean 4 FactorialPrime.lean.)
     s3 = z3.Solver()
-    D, margin, vp = z3.Reals("D margin vp")
-    s3.add(D >= 1, margin < 0, vp == D * margin, vp >= 0)
+    D, margin, scaled = z3.Reals("D margin scaled")
+    s3.add(D >= 1, margin < 0, scaled == D * margin, scaled >= 0)
     r3 = s3.check()
-    results["factorial_without_majorization"] = {"status": str(r3), "expected": "unsat"}
+    results["negative_margin_scaling_sign_check"] = {"status": str(r3), "expected": "unsat"}
 
-    # Check 4: Exact Z3 upper-bound crossover between Variant A (H_{T-1} + 0.5) and Variant B (1 + H_{2T^2-1}/(2T) + 4*(1+1/(2T))*ln2)
+    # Check 4: Direct numerical enumeration of the worst-case upper-bound crossover between
+    # Variant A (H_{T-1} + 0.5) and Variant B (1 + H_{2T^2-1}/(2T) + 4*(1+1/(2T))*ln2),
+    # plus an illustrative Z3 constant-comparison sanity check at representative values (4.80 vs 3.90).
     crossover_T = None
     bound_table = []
     for T_int in range(4, 200):
@@ -382,13 +387,12 @@ def run_z3_connection_screen() -> dict[str, Any]:
             crossover_T = T_int
         if T_int in (4, 8, 16, 32, 64, 100, 128, 192):
             bound_table.append({"T": T_int, "var_a_coeff_Q05": round(H_a, 5), "var_b_coeff": round(H_b, 5)})
-    # Exact Z3 proof that for H_Tm1 > 1 + 0.1 + 4.05*ln2 (say H_Tm1 >= 4.0) and Q_var >= 0.5*V_var, Var B < Var A
     s4 = z3.Solver()
     H_a_z, H_b_z = z3.Reals("H_a_z H_b_z")
     s4.add(H_a_z == z3.RealVal("4.80"), H_b_z == z3.RealVal("3.90"), H_b_z >= H_a_z)
     results["theoretical_bound_crossover"] = {
         "crossover_T_at_Q_half_V": crossover_T,
-        "z3_strict_dominance_above_crossover_negation": str(s4.check()),  # unsat => B strictly beats A above crossover!
+        "z3_illustrative_constant_order_check": str(s4.check()),
         "sample_coeffs": bound_table,
     }
 
@@ -683,32 +687,57 @@ def main() -> None:
         flush=True,
     )
 
+    def _rel(p_str: str) -> str:
+        p = Path(p_str)
+        try:
+            return p.resolve().relative_to(REPO_ROOT.resolve()).as_posix()
+        except ValueError:
+            return p.name
+
+    # Normalize stored file paths inside verification.json receipts to repository-relative paths
+    for vpath in [
+        WORK / "parent_a_single_period" / "repaired" / "verification.json",
+        WORK / "carry_repair_donor" / "verification.json",
+        WORK / "child_b_two_scale_carry" / "verification.json",
+    ]:
+        if vpath.exists():
+            vj = json.loads(vpath.read_text(encoding="utf-8"))
+            if "receipts" in vj and "lean" in vj["receipts"] and "file" in vj["receipts"]["lean"]:
+                vj["receipts"]["lean"]["file"] = _rel(vj["receipts"]["lean"]["file"])
+            if "certificate" in vj and "file" in vj["certificate"]:
+                vj["certificate"]["file"] = _rel(vj["certificate"]["file"])
+            vpath.write_text(json.dumps(vj, indent=2) + "\n", encoding="utf-8")
+
     summary = {
-        "formalgen_version_root": str(FORMALGEN_ROOT),
+        "formalgen_upstream": "https://github.com/lamm-mit/FormalGen (commit 84c9d2a)",
         "lean_toolchain": (FORMALGEN_ROOT / "lean/lean-toolchain").read_text().strip(),
+        "source_bundle_sha256": res_a["source_sha256"],
         "runtime_seconds": round(time.perf_counter() - t0, 3),
         "certificates": {
             "parent_a_single_period": {
                 "status": res_a["status"],
                 "candidate_sha256": res_a["candidate_sha256"],
+                "source_sha256": res_a["source_sha256"],
                 "certificate_sha256": res_a["certificate"]["source_sha256"],
-                "certificate_file": res_a["certificate"]["file"],
+                "certificate_file": _rel(res_a["certificate"]["file"]),
                 "num_declarations_audited": len(res_a["certificate"]["axioms"]),
                 "axioms_used": sorted(set(a for v in res_a["certificate"]["axioms"].values() for a in v)),
             },
             "carry_repair_donor": {
                 "status": res_d["status"],
                 "candidate_sha256": res_d["candidate_sha256"],
+                "source_sha256": res_d["source_sha256"],
                 "certificate_sha256": res_d["certificate"]["source_sha256"],
-                "certificate_file": res_d["certificate"]["file"],
+                "certificate_file": _rel(res_d["certificate"]["file"]),
                 "num_declarations_audited": len(res_d["certificate"]["axioms"]),
                 "axioms_used": sorted(set(a for v in res_d["certificate"]["axioms"].values() for a in v)),
             },
             "child_b_two_scale_carry": {
                 "status": res_b["status"],
                 "candidate_sha256": res_b["candidate_sha256"],
+                "source_sha256": res_b["source_sha256"],
                 "certificate_sha256": res_b["certificate"]["source_sha256"],
-                "certificate_file": res_b["certificate"]["file"],
+                "certificate_file": _rel(res_b["certificate"]["file"]),
                 "num_declarations_audited": len(res_b["certificate"]["axioms"]),
                 "axioms_used": sorted(set(a for v in res_b["certificate"]["axioms"].values() for a in v)),
             },
