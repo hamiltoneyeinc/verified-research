@@ -1,0 +1,217 @@
+{
+  "formalgen_version_root": "upstream FormalGen (commit 84c9d2a)",
+  "lean_toolchain": "leanprover/lean4:v4.12.0",
+  "runtime_seconds": 46.902,
+  "certificates": {
+    "parent_a_single_period": {
+      "status": "passed",
+      "candidate_sha256": "2c4c3776d867bf537e3a88e113e3f494288658d698ef6000771b60209524535c",
+      "certificate_sha256": "f6fb7156868e51baa87991fccbc4acd3e4d747f8995c0a9943a90e928b72f852",
+      "certificate_file": "formalgen/parent_a_single_period/repaired/certificate.lean",
+      "num_declarations_audited": 90,
+      "axioms_used": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "carry_repair_donor": {
+      "status": "passed",
+      "candidate_sha256": "39234e744cd84019caed9300999cbb45fa4d2df83d8cd407f01522ffce3dc730",
+      "certificate_sha256": "bcecbd19e235e3521444cf9846c844d3f247cd9b827378343b02be85947b6e44",
+      "certificate_file": "formalgen/carry_repair_donor/certificate.lean",
+      "num_declarations_audited": 40,
+      "axioms_used": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "child_b_two_scale_carry": {
+      "status": "passed",
+      "candidate_sha256": "30cbe1bc77e2f18d40314681066af4ad8800b01f29971752fcbc22e28a1887dc",
+      "certificate_sha256": "4830848c1ea5e7ce32f32d0aaf2c2f75035281c396d21c2b3449c5825009b89f",
+      "certificate_file": "formalgen/child_b_two_scale_carry/certificate.lean",
+      "num_declarations_audited": 115,
+      "axioms_used": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "discovery_crossover_receipt": {
+    "kind": "static_parent_crossover",
+    "parent_id": "variant_a_single_period",
+    "parent_candidate_sha256": "2c4c3776d867bf537e3a88e113e3f494288658d698ef6000771b60209524535c",
+    "candidate_sha256": "30cbe1bc77e2f18d40314681066af4ad8800b01f29971752fcbc22e28a1887dc",
+    "edit_sha256": "7b70745285c5ef97c397aa346a4a07fcd738054fa3679d6b7fff736dc966b223",
+    "replaced": [
+      "f_periodicity_bound"
+    ],
+    "inserted": [
+      "f_enter_two_scale",
+      "f_carry_repair_bound",
+      "f_exit_carry_cert"
+    ],
+    "added_objects": [
+      "carry_repaired_state",
+      "two_scale_balanced_input"
+    ],
+    "retained_maps": [
+      "f_variation_total",
+      "f_signed_grid_round",
+      "f_balance_atom",
+      "f_variational_cost"
+    ],
+    "scope": "Declared typed substitution. Changed laws, dependent domains, restoration and behavior require source review and full Lean verification.",
+    "changed_records": {
+      "objects": [],
+      "maps": [],
+      "params": [],
+      "conditions": [
+        "H_Lm1 >= 1",
+        "ln2 > 0"
+      ]
+    },
+    "donor_id": "carry_repair_donor",
+    "donor_candidate_sha256": "39234e744cd84019caed9300999cbb45fa4d2df83d8cd407f01522ffce3dc730",
+    "inherited_donor_maps": [
+      "f_carry_repair_bound"
+    ]
+  },
+  "z3_connection_screen": {
+    "valid_variant_a_pipeline": {
+      "status": "sat",
+      "expected": "sat"
+    },
+    "omit_balance_before_periodicity": {
+      "status": "unsat",
+      "expected": "unsat"
+    },
+    "factorial_without_majorization": {
+      "status": "unsat",
+      "expected": "unsat"
+    },
+    "theoretical_bound_crossover": {
+      "crossover_T_at_Q_half_V": 20,
+      "z3_strict_dominance_above_crossover_negation": "unsat",
+      "sample_coeffs": [
+        {
+          "T": 4,
+          "var_a_coeff_Q05": 2.33333,
+          "var_b_coeff": 4.62257
+        },
+        {
+          "T": 8,
+          "var_a_coeff_Q05": 3.09286,
+          "var_b_coeff": 4.28496
+        },
+        {
+          "T": 16,
+          "var_a_coeff_Q05": 3.81823,
+          "var_b_coeff": 4.07219
+        },
+        {
+          "T": 32,
+          "var_a_coeff_Q05": 4.52725,
+          "var_b_coeff": 3.94406
+        },
+        {
+          "T": 64,
+          "var_a_coeff_Q05": 5.22827,
+          "var_b_coeff": 3.86916
+        },
+        {
+          "T": 100,
+          "var_a_coeff_Q05": 5.67738,
+          "var_b_coeff": 3.83886
+        },
+        {
+          "T": 128,
+          "var_a_coeff_Q05": 5.92533,
+          "var_b_coeff": 3.82629
+        },
+        {
+          "T": 192,
+          "var_a_coeff_Q05": 6.3321,
+          "var_b_coeff": 3.8105
+        }
+      ]
+    },
+    "rising_spline_left_endpoint_trap_witness": {
+      "status": "sat",
+      "expected": "sat",
+      "witness_t": "7/4"
+    }
+  },
+  "mutation_benchmark": {
+    "total_faults": 12,
+    "caught_faults": 12,
+    "false_accepts": 0,
+    "measured_detection_rate": 1.0,
+    "faults": [
+      {
+        "id": "F01_wrong_rounding_direction",
+        "caught": true,
+        "reason": "majorization_failed(min_margin=-1/2 at t=1)"
+      },
+      {
+        "id": "F02_missing_balance_atom",
+        "caught": true,
+        "reason": "exception:ValueError:Certificate not balanced: sum c_i a_i = 38497/120120"
+      },
+      {
+        "id": "F03_wrong_period_claimed",
+        "caught": true,
+        "reason": "exception:AssertionError:Frequency out of (0, 1] grid"
+      },
+      {
+        "id": "F04_missing_carry_repair_branch",
+        "caught": true,
+        "reason": "majorization_failed(min_margin=-13459697700051327582832075163569932429963953831/16662192337114938460316118287156527277331663600 at t=7936/63)"
+      },
+      {
+        "id": "F05_insufficient_carry_multiplier",
+        "caught": true,
+        "reason": "majorization_failed(min_margin=-332890235205545007637000203992882090090094762311/416554808427873461507902957178913181933291590000 at t=7936/63)"
+      },
+      {
+        "id": "F06_rising_spline_endpoint_only_trap",
+        "caught": true,
+        "naive_endpoint_check_false_accepted": true,
+        "reason": "majorization_failed(min_margin=-1 at t=1)"
+      },
+      {
+        "id": "F07_invalid_denominator_clearance",
+        "caught": true,
+        "reason": "all_integer=False"
+      },
+      {
+        "id": "F08_missing_higher_prime_powers",
+        "caught": true,
+        "reason": "exact_v2=18 != j1_only=10"
+      },
+      {
+        "id": "F09_reversed_jensen_smith_pressure",
+        "caught": true,
+        "reason": "lhs=0.58779 < rhs=1.09861"
+      },
+      {
+        "id": "F10_wrong_mellin_exponent",
+        "caught": true,
+        "reason": "z3_unsat(beta=1/2 => beta-1 != -1/4)"
+      },
+      {
+        "id": "F11_spline_interior_mellin_zero",
+        "caught": true,
+        "reason": "factor(1/2)=0.00e+00 vanishes in critical strip"
+      },
+      {
+        "id": "F12_formalgen_domain_contract_violation",
+        "caught": true,
+        "reason": "z3_unsat(V>0, K=2V, K<=V)"
+      }
+    ]
+  }
+}

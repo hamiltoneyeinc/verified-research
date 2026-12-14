@@ -1,0 +1,97 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lake_build_passed": true,
+  "axiom_audit_passed": true,
+  "leanchecker_passed": true,
+  "forbidden_token_hits": [],
+  "total_loc": 3127,
+  "total_declarations_audited": 213,
+  "axioms_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": [
+    {
+      "file": "AxiomAudit.lean",
+      "loc": 230,
+      "theorems_and_lemmas": 0,
+      "defs_and_structures": 0,
+      "sha256": "674692b3967aae4f26532f12dd81d46e4d02386d58c1c341ae6bdf70ff46cb5b",
+      "private_theorems_and_lemmas": 0
+    },
+    {
+      "file": "SpectralCost/Bathtub.lean",
+      "loc": 125,
+      "theorems_and_lemmas": 5,
+      "defs_and_structures": 0,
+      "sha256": "1ec607618d66fa4327ad7cffab10c3b4003de4b4766ea120fb2ab779461f4b1e",
+      "private_theorems_and_lemmas": 0
+    },
+    {
+      "file": "SpectralCost/CarryRefinement.lean",
+      "loc": 489,
+      "theorems_and_lemmas": 36,
+      "defs_and_structures": 10,
+      "sha256": "abbf0cf5f2b970e9f90e3df33772e342de413106a152914cbd7a9eb9bd861021",
+      "private_theorems_and_lemmas": 0
+    },
+    {
+      "file": "SpectralCost/Certificate.lean",
+      "loc": 517,
+      "theorems_and_lemmas": 47,
+      "defs_and_structures": 15,
+      "sha256": "9c9e6669f5126a392930bbab2f6c69e4be8a99cedcfc562e37d2f39d810d41df",
+      "private_theorems_and_lemmas": 2
+    },
+    {
+      "file": "SpectralCost/Exponent.lean",
+      "loc": 238,
+      "theorems_and_lemmas": 15,
+      "defs_and_structures": 5,
+      "sha256": "3c80a46821e0a157c1fab50008c6a0f1d97a41719b9f01d99048a21a6fc8a855",
+      "private_theorems_and_lemmas": 0
+    },
+    {
+      "file": "SpectralCost/FactorialPrime.lean",
+      "loc": 312,
+      "theorems_and_lemmas": 20,
+      "defs_and_structures": 10,
+      "sha256": "6f6c316540987e5098faa4263ba09c87c50698b1309e8425bcdebd59cfbc0d37",
+      "private_theorems_and_lemmas": 3
+    },
+    {
+      "file": "SpectralCost/PlantedZero.lean",
+      "loc": 280,
+      "theorems_and_lemmas": 22,
+      "defs_and_structures": 7,
+      "sha256": "2a991fd517bfe8ef7a51f3d30fc721b167588caabcc4f437c1c5926f06b7d28b",
+      "private_theorems_and_lemmas": 1
+    },
+    {
+      "file": "SpectralCost/SinglePeriod.lean",
+      "loc": 797,
+      "theorems_and_lemmas": 59,
+      "defs_and_structures": 23,
+      "sha256": "54494c0917c132e430bdb7c1a3772fbcd38a85d967d57dc44199fd20107d7540",
+      "private_theorems_and_lemmas": 2
+    },
+    {
+      "file": "SpectralCost/Spline.lean",
+      "loc": 131,
+      "theorems_and_lemmas": 9,
+      "defs_and_structures": 1,
+      "sha256": "9af87e65e05b3db341631e41f65ffe916f8611f52015f3b933ecb00083bfb5e3",
+      "private_theorems_and_lemmas": 3
+    },
+    {
+      "file": "SpectralCost.lean",
+      "loc": 8,
+      "theorems_and_lemmas": 0,
+      "defs_and_structures": 0,
+      "sha256": "d90302388d24feaeb751515648f746e869081f05c28bfbc2338dd190152d464c",
+      "private_theorems_and_lemmas": 0
+    }
+  ],
+  "total_private_theorems_and_lemmas": 11
+}
