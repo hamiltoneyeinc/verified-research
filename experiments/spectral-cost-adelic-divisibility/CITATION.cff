@@ -9,7 +9,7 @@ authors:
     affiliation: "Hamilton Eye, Brandon & Plant City, FL, USA"
     email: "christopherhamiltonresearch@gmail.com"
 license: Apache-2.0
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-14"
 doi: "10.5281/zenodo.25177525"
 repository-code: "https://github.com/hamiltoneyeinc/verified-research/tree/main/experiments/spectral-cost-adelic-divisibility"

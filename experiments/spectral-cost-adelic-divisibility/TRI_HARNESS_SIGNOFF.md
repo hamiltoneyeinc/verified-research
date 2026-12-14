@@ -2,7 +2,7 @@
 
 - **Manuscript:** `paper/spectral_cost_adelic_divisibility.pdf` (25 pages, US Letter, 0 compiler warnings)
 - **Locked PDF SHA-256:** `6a01784dcbf886b579ded0bd7828c473bfa9b91e8162f37335d9d8144267f82f`
-- **Zenodo DOI (`v1.0.0`):** `10.5281/zenodo.25177525` (concept DOI: `10.5281/zenodo.25177524`)
+- **Zenodo DOI (`v1.0.1`):** `10.5281/zenodo.25177525` (concept DOI: `10.5281/zenodo.25177524`)
 - **Date:** 2026-12-14
 
 ## Deterministic Verification Oracles

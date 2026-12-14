@@ -5,9 +5,9 @@
 > **Preprint (not yet peer reviewed).** Author: Christopher Hamilton ([ORCID `0009-0007-5367-8615`](https://orcid.org/0009-0007-5367-8615); `christopherhamiltonresearch@gmail.com`). Apache-2.0 License.
 
 - **Preprint PDF (25 pages):** [`paper/spectral_cost_adelic_divisibility.pdf`](paper/spectral_cost_adelic_divisibility.pdf) (SHA-256 `6a01784dcbf886b579ded0bd7828c473bfa9b91e8162f37335d9d8144267f82f`)
-- **Zenodo DOI (`v1.0.0`):** [`10.5281/zenodo.25177525`](https://doi.org/10.5281/zenodo.25177525) (concept DOI: [`10.5281/zenodo.25177524`](https://doi.org/10.5281/zenodo.25177524))
+- **Zenodo DOI (`v1.0.1`):** [`10.5281/zenodo.25177525`](https://doi.org/10.5281/zenodo.25177525) (concept DOI: [`10.5281/zenodo.25177524`](https://doi.org/10.5281/zenodo.25177524))
 - **Research Summary Page:** [hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility](https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/)
-- **Immutable Git Tag:** [`spectral-cost-adelic-divisibility-v1.0.0`](https://github.com/hamiltoneyeinc/verified-research/tree/spectral-cost-adelic-divisibility-v1.0.0/experiments/spectral-cost-adelic-divisibility)
+- **Immutable Git Tag:** [`spectral-cost-adelic-divisibility-v1.0.1`](https://github.com/hamiltoneyeinc/verified-research/tree/spectral-cost-adelic-divisibility-v1.0.1/experiments/spectral-cost-adelic-divisibility)
 
 ---
 
@@ -15,9 +15,9 @@
 
 Chebyshev's elementary method bounds primes via nonnegative balanced rational floor combinations $f_c(t) = \sum_i c_i \lfloor a_i t \rfloor$, which simultaneously realize integral factorial ratios $N_n(c) = \prod_i \lfloor a_i n \rfloor!^{D c_i} \in \mathbb{Z}_{>0}$ via Legendre's formula and yield explicit prime-power inequalities via Stirling's approximation.
 
-This paper and verification archive establish a sharp, unconditional spectral law governing one-sided Chebyshev/factorial majorization of the canonical tent spline $g(t) = 2(t-1)_+ - 3(t-2)_+ + (t-4)_+$:
+This paper and verification archive establish a sharp, unconditional spectral law governing one-sided Chebyshev/factorial majorization of the canonical tent spline $`g(t) = 2(t-1)_+ - 3(t-2)_+ + (t-4)_+`$:
 
-1. **Exact linear height collapse (Proposition 2.3):** Extending the Chebyshev–Landau–Bober reflection identity to rational weights and to the defect $h_c = f_c - g$, every admissible certificate $c \in \mathcal{C}(g)$ satisfies $\|f_c\|_\infty = \|f_c - g\|_\infty = K(c) = -\sum_i c_i \le B(c) = \sum_i |c_i|$, collapsing the supremum-norm variational problem $\mathcal{E}_K(X)$ to an exact linear program on every finite rational grid.
+1. **Exact linear height collapse (Proposition 2.3):** Extending the Chebyshev–Landau–Bober reflection identity to rational weights and to the defect $h_c = f_c - g$, every admissible certificate $c \in \mathcal{C}(g)$ satisfies $`\|f_c\|_\infty = \|f_c - g\|_\infty = K(c) = -\sum_i c_i \le B(c) = \sum_i |c_i|`$, collapsing the supremum-norm variational problem $`\mathcal{E}_K(X)`$ to an exact linear program on every finite rational grid.
 2. **Unconditional zero-by-zero spectral lower bound & bounded-height floor (Theorem 1 & Corollary 1.1):** Combining critical-strip Mellin continuation with a sharp bathtub rearrangement inequality proves
 
    ```math
@@ -25,7 +25,7 @@ This paper and verification archive establish a sharp, unconditional spectral la
    ```
 
    for every nontrivial zero $\rho = \beta + i\gamma$ of $\zeta(s)$. At $\rho_1 \approx \tfrac{1}{2} + 14.134725i$, this forces $\varepsilon(c)K(c) \ge 3.9665\times 10^{-4}$ unconditionally; in particular, bounded-height certificates ($K = 2$) hit a hard floor $\varepsilon \ge 1.9832\times 10^{-4}$ and cannot drive $\varepsilon \to 0$.
-3. **Two explicit Möbius-convolution majorant families (Theorems 2A–2B & 2D):** Truncating $G = \mu * g$ at horizon $T \ge 4$ produces Variant A (single-period harmonic bound $\varepsilon \le (H_{T-1}V(T) + Q(T))/T$, $K = Q(T) \le V(T)$, $B \le 2V(T)$) and Variant B (two-scale binary carry-cover refinement on $L = 2T^2$ removing $\log T$: $K \le 5V(T)$, $B \le 10V(T)$, $\varepsilon \le (2 + \tfrac{9}{2}\log 2)V(T)/T$).
+3. **Two explicit Möbius-convolution majorant families (Theorems 2A–2B & 2D):** Truncating $G = \mu * g$ at horizon $T \ge 4$ produces Variant A (single-period harmonic bound $`\varepsilon \le (H_{T-1}V(T) + Q(T))/T`$, $`K = Q(T) \le V(T)`$, $`B \le 2V(T)`$) and Variant B (two-scale binary carry-cover refinement on $L = 2T^2$ removing $\log T$: $`K \le 5V(T)`$, $`B \le 10V(T)`$, $`\varepsilon \le (2 + \tfrac{9}{2}\log 2)V(T)/T`$).
 4. **Exact variational scaling law for $\Theta = \sup \operatorname{Re}\rho$ (Theorem 3):** Combining Theorem 1, Variant B, and Littlewood–Titchmarsh gives unconditionally
 
    ```math
@@ -67,7 +67,7 @@ All proved theorems are self-contained and logically independent of any unrefere
 
 ### 3. Independent Dual-Oracle Computation
 
-- **Oracle A ([`experiments/run_oracle_a.py`](experiments/run_oracle_a.py)):** `python-flint` (80-digit Arb) + `HiGHS 1.16.0` + exact rational left-limit breakpoint sweeps. Computes E1 ($T \le 512$ Variant A, $T \le 256$ Variant B), E2 ($2\times$ Chebyshev + 92 exact rational feasible LP primals on $L \in \{60, 120\}$, $X \in [4, 32768]$ with outward-rounded pure-Arb dual lower bounds: max $L=120$ gap $\le 8.57\times 10^{-9}$ on $\mathcal{E}_B$ and $\le 3.46\times 10^{-8}$ on $\mathcal{E}_K$ via Möbius jump inversion $\Sigma(60)=261, \Sigma(120)=602$), E3 (50 Riemann zeros, $\min R_{\rho_k} > 410.8108$), and E4 (planted-zero controls + $N_8$ infeasibility).
+- **Oracle A ([`experiments/run_oracle_a.py`](experiments/run_oracle_a.py)):** `python-flint` (80-digit Arb) + `HiGHS 1.16.0` + exact rational left-limit breakpoint sweeps. Computes E1 ($T \le 512$ Variant A, $T \le 256$ Variant B), E2 ($2\times$ Chebyshev + 92 exact rational feasible LP primals on $L \in \{60, 120\}$, $X \in [4, 32768]$ with outward-rounded pure-Arb dual lower bounds: max $L=120$ gap $\le 8.57\times 10^{-9}$ on $`\mathcal{E}_B`$ and $\le 3.46\times 10^{-8}$ on $`\mathcal{E}_K`$ via Möbius jump inversion $`\Sigma(60)=261, \Sigma(120)=602`$), E3 (50 Riemann zeros, $`\min R_{\rho_k} > 410.8108`$), and E4 (planted-zero controls + $`N_8`$ infeasibility).
 - **Independent Oracle B ([`verifiers/oracle_b_verify.py`](verifiers/oracle_b_verify.py)):** Disjoint `PARI/GP` + `mpmath` (80 dps) + `Z3 QF_LRA` implementation auditing [`artifacts/oracle_a_results.json`](artifacts/oracle_a_results.json) across six categories — **6/6 PASS, 0 discrepancies** ([`artifacts/oracle_b_verification.json`](artifacts/oracle_b_verification.json)), covering 26 archived certificates (592,161 exact breakpoints + 400 tail probes), 462 `Z3 QF_LRA` intervals + 13 truncated-integral LP relaxations, 50 Riemann zeros, Corollary 4 valuations, and 16-variable $N_8$ `UNSAT`.
 
 ---
@@ -102,7 +102,7 @@ python3 verifiers/oracle_b_verify.py
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
-  version      = {1.0.0},
+  version      = {1.0.1},
   doi          = {10.5281/zenodo.25177525},
   url          = {https://doi.org/10.5281/zenodo.25177525}
 }
