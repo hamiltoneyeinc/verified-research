@@ -1,5 +1,22 @@
 # Verification & Internal Cross-Family Audit Record
 
+## Version `v1.1.0` Rule 18 Presentation & Vector Figure Release Sign-Off (2026-12-17)
+
+- **Manuscript (`v1.1.0`):** `paper/spectral_cost_adelic_divisibility.pdf` (27 pages, US Letter, 0 compiler warnings, deterministic `--creation-timestamp 1797465600`)
+- **Locked `v1.1.0` PDF SHA-256:** `75810ea33a88632fe5b4b28615c1810c7521291de7cd9a728a1158667f3b2baf`
+- **Zenodo DOI (`v1.1.0`):** `10.5281/zenodo.25330535` (evergreen concept DOI: `10.5281/zenodo.25177524`; historical `v1.0.2`: `10.5281/zenodo.25178503`)
+- **Date:** 2026-12-17
+
+| Independent Family | Model / Configuration | Verdict | Key Verification Scope |
+|---|---|---|---|
+| Anthropic Claude | Claude Opus 5.5 (`xhigh`, read-only R1–R2) | `VERDICT: APPROVED` | Complete `v1.0.2 -> v1.1.0` diff fidelity check (zero dropped theorems, formulas, constants, or caveats), FormalGen bundle hash (`f206dcb1...`) vs. `v1.0.2` source file hash (`c4aefe8c...`) consistency, `REPRODUCE.md` overwrite warnings, Rule 18 compliance |
+| Google Gemini | Gemini 4 Neon (`XHigh`) | `APPROVED` | Zero-STIX pure sans-serif vector figures (`Liberation Sans` / `DejaVu Sans` verified by `pdffonts` across 4/4 PDFs), Rule 18 `check_paper_style` (`ok=True`, 0 violations), 100%-zoom visual inspection, `qpdf --check`, Oracle B replay (`6/6 PASS`, `0` discrepancies), `44/44` experiment `MANIFEST.sha256` & `6/6` root `SHA256SUMS` |
+| OpenAI Codex | Codex Astra (`xhigh`, stateless council R1–R3) | `VERDICT: APPROVED` | Exact tag verification against `spectral-cost-adelic-divisibility-v1.0.2` (`27/27` protected files byte-identical), independent reconstruction of FormalGen bundle hash `f206dcb1...`, 500/500 plotted vertices across 27 series within `10^-6` PDF pt of Oracle A, 88/88 PDF link destinations, 0 HIGH / 0 MED / 0 LOW |
+
+**Unanimous Tri-Harness Verdict (`v1.1.0`): 3–0 `APPROVED`.**
+
+---
+
 ## Historical `v1.0.2` Release Record (2026-12-14)
 
 *(The table below records the locked `v1.0.2` verification and audit baseline. All Lean 4.33.1 proofs, FormalGen Lean 4.12.0 contracts/receipts, and Oracle A/B computational artifacts are carried forward unchanged into `v1.1.0`, which revises manuscript presentation and figures only; see `README.md` for the `v1.1.0` PDF SHA-256 and DOI `10.5281/zenodo.25330535`.)*
