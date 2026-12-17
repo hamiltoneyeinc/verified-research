@@ -3,7 +3,7 @@
 **Author:** Christopher Hamilton (Independent Researcher, ORCID [0009-0007-5367-8615](https://orcid.org/0009-0007-5367-8615))  
 **Contact:** `christopherhamiltonresearch@gmail.com`  
 **Zenodo DOI (`v1.2.0`):** [`10.5281/zenodo.25334746`](https://doi.org/10.5281/zenodo.25334746) (Concept DOI: [`10.5281/zenodo.24636965`](https://doi.org/10.5281/zenodo.24636965); previous `v1.1.0`: [`10.5281/zenodo.24755042`](https://doi.org/10.5281/zenodo.24755042))  
-**Preprint PDF (9 pages, v1.2.0):** [`paper/main.pdf`](paper/main.pdf) (SHA-256 `1c380e5a59699f26857004e7f07f96072a75dcff99777732ce39c6f7994128d3`; [LaTeX source](paper/main.tex), [bibliography](paper/references.bib), [figure script](paper/make_figures.py))  
+**Preprint PDF (9 pages, v1.2.0):** [`paper/main.pdf`](paper/main.pdf) (SHA-256 `ae0fd2e153400fb6749376d73a4adf715fa29f5ee635c1c87259b6e92c661c42`; [LaTeX source](paper/main.tex), [bibliography](paper/references.bib), [figure script](paper/make_figures.py))  
 **Audit:** [AUDIT.md](AUDIT.md) | **Overview:** https://hamiltoneyeinc.github.io/posts/secp256k1-dna-minimizers-ramsey-20261128/
 
 ## Abstract
@@ -30,7 +30,7 @@ The standalone pure Lean 4 (`v4.33.1`, `Init` + `Std` only, zero Mathlib, zero `
 - `cremer_no_red_k6`, `cremer_no_blue_k8`, and **`ramsey_6_8_gt_134`**: Cremer's 134-vertex graph contains no red $K_6$ and no blue $K_8$, proving **$R(6, 8) \ge 135$** in Lean 4's kernel via 23 independent-set color-cover certificate modules (5 red, 18 blue; 23,981 cover nodes; axioms `[propext, Classical.choice, Quot.sound]`);
 - **`cremer_no_oneVertexExt_of_cnf_unsat`** (`no_oneVertexExt_of_cnf_unsat`): formal soundness linking unsatisfiability of a `(K_5, K_7)` 1-vertex extension formula to non-existence of any valid 1-vertex `(6, 8)`-Ramsey extension of Cremer's graph.
 
-*(Note: `lean/RamseyN134/Theorem.lean` is an unimported leftover file preserved from `v1.1.0`; `RamseyN134.lean` does not import it and no result depends on it.)*
+*(Note: `lean/RamseyN134Certs/Theorem.lean` is an unimported leftover file preserved from `v1.1.0`; `lean/RamseyN134Certs.lean` does not import it and no result depends on it.)*
 
 ```bash
 cd lean

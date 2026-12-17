@@ -84,7 +84,7 @@ The proof is computational, so most of the paper concerns what has been checked 
 \begin{figure}[!t]
 \centering
 \includegraphics[width=\textwidth]{figures/fig1_graph_and_clause_loads.pdf}
-\caption{Vertex 133 lies in fewer red $K_5$ and more blue $K_7$ than the average vertex. (a)~Adjacency matrix of Cremer's coloring. Diagonal bands appear where consecutive rows are shifts of one another. (b,~c)~Number of clauses that contain each vertex, against its red degree. The mean over vertices is about 2,161 red and 13,316 blue clauses. The ringed vertex 133 lies in 410 red and 20,805 blue clauses, and the positive control withholds it.}
+\caption{Vertex 133 lies in fewer red $K_5$ and more blue $K_7$ than the average vertex. (a)~Adjacency matrix of Cremer's coloring. Diagonal bands appear where shifted segments of adjacent rows coincide. (b,~c)~Number of clauses that contain each vertex, against its red degree. The mean over vertices is about 2,161 red and 13,316 blue clauses. The ringed vertex 133 lies in 410 red and 20,805 blue clauses, and the positive control withholds it.}
 \label{fig:graph}
 \end{figure}
 
@@ -305,7 +305,7 @@ File & SHA-256 \\
 
 \textbf{Small Ramsey numbers.} The survey of \citet{radziszowski2026} collects the known values and bounds. The earlier bound $R(6,8) \ge 134$ is due to \citet{exoo2015}. Cremer starts from their coloring of $K_{133}$, adds a copy of one vertex, and repairs the resulting monochromatic cliques by local search that may recolor any edge \citep{cremer2026}. Theorem~\ref{thm:main} shows that a step from $\Gc$ to 135 vertices also needs at least one change to an existing edge.
 
-\textbf{Extending small colorings.} Computer proofs of Ramsey bounds often extend or glue families of smaller colorings. \citet{mckay1995} proved $R(4,5) = 25$ in this way, and \citet{gauthier2024} later gave a formal proof in HOL4. For $R(5,5)$, \citet{mckay1997} gave evidence that exactly 656 colorings of $K_{42}$ avoid a monochromatic $K_5$ and that none exists on 43 vertices. The present result is much narrower. It treats one coloring and makes no claim about the set of all valid colorings of $K_{134}$.
+\textbf{Extending small colorings.} Computer proofs of Ramsey bounds often extend or glue families of smaller colorings. \citet{mckay1995} proved $R(4,5) = 25$ in this way, and \citet{gauthier2024} later gave a formal proof in HOL4. For $R(5,5)$, \citet{mckay1997} gave evidence that there are exactly 656 non-isomorphic $(5,5)$-colorings of $K_{42}$ (counted up to vertex relabeling, not color reversal) and that none extends to 43 vertices. The present result is much narrower. It treats one coloring and makes no claim about the set of all valid colorings of $K_{134}$.
 
 \textbf{Checked SAT proofs.} Clausal proof formats let an independent program check a solver's unsatisfiability verdict \citep{wetzler2014, cruz2017efficient}. The checker \texttt{cake\_lpr} adds a formal proof of the checking program itself \citep{tan2021cakelpr, tan2023}. These tools establish a fact about a formula. The Lean theorem in Section~\ref{sec:lean} covers the remaining logical step from the formula to the graph.
 
@@ -351,7 +351,7 @@ The header of \path{CliqueCert.lean} says that the file does not use \texttt{Cla
 \addlinespace
 The Zenodo description places the Lean proofs under the MIT License. & \path{LICENSE-DATA} places them under CC-BY-4.0, and this paper follows it. \\
 \addlinespace
-CaDiCaL and kissat both solve the control formula. & The archived transcript records only the kissat result. The CaDiCaL result appears only in \path{README.md}, so Table~\ref{tab:controls} omits it. \\
+CaDiCaL and kissat both solve the control formula. & The archived transcript records only the kissat result. The CaDiCaL result appears only in the prior \path{README.md} and manuscript, so Table~\ref{tab:controls} omits it. \\
 \addlinespace
 A corrupted proof is rejected. & The changed byte is not ASCII, so the rejection can occur during parsing. \\
 \addlinespace
