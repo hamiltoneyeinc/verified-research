@@ -122,6 +122,12 @@
 #let Im = $op("Im")$
 
 // Title Block
+#let VERSION = "1.1.0"
+#let RELEASE_DATE = "December 17, 2026"
+#let ZENODO_DOI = "10.5281/zenodo.25330535"
+#let CONCEPT_DOI = "10.5281/zenodo.25177524"
+#let V1_0_2_DOI = "10.5281/zenodo.25178503"
+
 #align(center)[
   #text(size: 15.5pt, weight: "bold")[
     The Spectral Cost of Adelic Divisibility:\
@@ -134,8 +140,8 @@
   #set par(justify: false)
   #text(size: 8.8pt, fill: luma(80))[
     Independent Researcher #sym.dot.c ORCID: #link("https://orcid.org/0009-0007-5367-8615")[`0009-0007-5367-8615`] #sym.dot.c `christopherhamiltonresearch@gmail.com`\
-    Preprint (not yet peer reviewed) #sym.dot.c December 2026 #sym.dot.c DOI: #link("https://doi.org/10.5281/zenodo.25178503")[`10.5281/zenodo.25178503`]\
-    Code: #link("https://github.com/hamiltoneyeinc/verified-research/tree/spectral-cost-adelic-divisibility-v1.0.2/experiments/spectral-cost-adelic-divisibility")[`github.com/hamiltoneyeinc/verified-research`] (`experiments/spectral-cost-adelic-divisibility`)
+    Preprint v#VERSION (not yet peer reviewed) #sym.dot.c #RELEASE_DATE #sym.dot.c DOI: #link("https://doi.org/" + ZENODO_DOI)[#raw(ZENODO_DOI)]\
+    Code: #link("https://github.com/hamiltoneyeinc/verified-research/tree/spectral-cost-adelic-divisibility-v" + VERSION + "/experiments/spectral-cost-adelic-divisibility")[`github.com/hamiltoneyeinc/verified-research`] (`experiments/spectral-cost-adelic-divisibility`)
   ]
 ]
 
@@ -145,7 +151,7 @@
 #pad(left: 0.35in, right: 0.35in)[
   #set text(size: 9.1pt)
   #set par(first-line-indent: 0pt)
-  *Abstract.* Chebyshev's method bounds primes by encoding divisibility through nonnegative balanced linear combinations of floor functions $f_c (t) = sum_i c_i floor(a_i t)$ with denominator clearance $D in ZZ_(>0)$, which simultaneously realize integral factorial ratios $N_n = product_i floor(a_i n)!^(D c_i) in ZZ_(>0)$ via Legendre's formula and yield explicit prime-power bounds via Stirling's approximation. While Diamond and Erdős proved in 1980 that Chebyshev's elementary method yields arbitrarily sharp prime-number estimates via truncated Möbius inverses, the exact quantitative trade-off between approximation excess $epsilon(c)$ and certificate complexity---and its precise dependence on the zeros of $zeta(s)$---has remained implicit.
+  *Abstract.* Chebyshev's method bounds primes by encoding divisibility through nonnegative balanced linear combinations of floor functions $f_c (t) = sum_i c_i floor(a_i t)$ with denominator clearance $D in ZZ_(>0)$, which simultaneously realize integral factorial ratios $N_n = product_i floor(a_i n)!^(D c_i) in ZZ_(>0)$ via Legendre's formula and yield explicit prime-power bounds via Stirling's approximation. While Diamond and Erdős proved in 1980 that Chebyshev's elementary method yields arbitrarily sharp prime-number estimates via truncated Möbius inverses, the exact quantitative trade-off between approximation excess $epsilon(c)$ and certificate complexity, and its precise dependence on the zeros of $zeta(s)$, has remained implicit.
 
   We establish a sharp, unconditional spectral law governing one-sided Chebyshev/factorial majorization of the canonical tent spline $g(t) = 2(t-1)_+ - 3(t-2)_+ + (t-4)_+$. First, extending Bober's reflection identity for integral factorial-ratio step functions to rational weights and to the defect $f_c - g$, we show that $f_c (t) + f_c (L - t) = -sum_i c_i$ away from breakpoints collapses the nonlinear supremum height $norm(f_c)_infinity = norm(f_c - g)_infinity$ to the exact linear functional $K(c) = -sum_i c_i lt.eq B(c) = sum_i |c_i|$. Second, combining critical-strip Mellin continuation with a sharp bathtub rearrangement inequality yields the unconditional spectral lower bound $epsilon(c)^beta K(c)^(1-beta) gt.eq beta |calM g(rho)|$ for every nontrivial zero $rho = beta + i gamma$ of $zeta(s)$, giving the variational frontier $calE_B (X) gt.eq calE_K (X) gt.eq |calM g(rho)| (beta/(1-beta))^(1-beta) X^(beta-1)$ and an immediate bounded-height barrier forbidding $epsilon(c) arrow.r 0$ at fixed $K(c)$. Third, we construct two explicit rational majorant families from the Möbius convolution $G = mu * g$: a single-period signed-rounding family achieving $B lt.eq 2 V(T)$, $K = Q(T) lt.eq V(T)$, and $epsilon lt.eq (H_(T-1) V(T) + Q(T))/T$, and a two-scale binary carry-cover refinement eliminating the logarithmic factor with $B lt.eq 10 V(T)$, $K lt.eq 5 V(T)$, and $epsilon lt.eq (2 + 9/2 log 2) V(T)/T$. Together with the Littlewood--Titchmarsh characterization of the Mertens function, these upper and lower bounds prove the exact variational scaling law $lim_(X arrow.r infinity) (log calE_K (X))/(log X) = lim_(X arrow.r infinity) (log calE_B (X))/(log X) = Theta - 1$, where $Theta = sup {Re rho : zeta(rho) = 0}$.
 
@@ -170,7 +176,7 @@ Diamond and Erdős @diamond1980sharp (see also @diamond1982elementary) showed th
 1. *Exact spectral cost of one-sided majorization.* Given a target precision $epsilon(c) > 0$, how large must the certificate height $K(c) = norm(f_c)_infinity$ and $ell^1$ budget $B(c) = sum_i |c_i|$ be, and how sharply does this lower bound depend on the real parts $Re rho$ of the nontrivial zeros of $zeta(s)$?
 2. *Sharp constructive matching and scaling exponent.* Can explicit, finite-support rational floor certificates match the spectral lower-bound exponent $X^(Theta - 1)$ across the variational frontiers $calE_K (X) = inf_c (epsilon(c) + K(c)/X)$ and $calE_B (X) = inf_c (epsilon(c) + B(c)/X)$, and what happens to the finite-horizon constants when logarithmic factors are removed by compositional carry repair?
 
-== Summary of Main Contributions
+== Main Contributions
 
 We fix the canonical piecewise-linear tent spline
 $ g(t) := 2(t-1)_+ - 3(t-2)_+ + (t-4)_+, quad (u)_+ := max(u, 0), $ <eq:g>
@@ -194,7 +200,7 @@ Our main theoretical, formal, and experimental results are:
   $ lim_(X arrow.r infinity) (log calE_K (X))/(log X) = lim_(X arrow.r infinity) (log calE_B (X))/(log X) = Theta - 1. $
   Defining the inverse variational scales $X_(min,K)(m) := inf {X > 0 : calE_K (X) lt.eq 1/m}$, $X_(min,B)(m) := inf {X > 0 : calE_B (X) lt.eq 1/m}$ and raw-complexity infima $kappa_K (m) := inf {K(c) : epsilon(c) lt.eq 1/m}$, $kappa_B (m) := inf {B(c) : epsilon(c) lt.eq 1/m}$, the Riemann Hypothesis ($Theta = 1/2$) is equivalent to each of $X_(min,K)(m) = m^(2 + o(1))$, $X_(min,B)(m) = m^(2 + o(1))$, $kappa_K (m) = m^(1 + o(1))$, and $kappa_B (m) = m^(1 + o(1))$.
 - *Direct factorial-ratio and prime-power realization (Corollary 4 & Remark 5).* Every $c in calC(g)$ produces positive integers $N_n (c)$ satisfying exact prime-power inequalities linking Chebyshev's prime sums to Stirling's entropy $log 2 + epsilon(c)$ with explicit constant $C_"Stirl" = 3$, together with a clean, elementary Jensen comparison to unit-distance Smith pressure in arithmetic tensor geometry.
-- *Planted-zero sharpness & real-zero impossibility (Theorem 5 & Proposition 6).* Replacing floor dilates by the compact generator $K_b (t) = g(t) + b g(t/16)$ ($b in {4, 8}$) plants an explicit Mellin zero at $Re rho_b = (log b)/(log 16) in {1/2, 3/4}$ and exhibits exact telescoping majorants matching Theorem 1's exponent ($-1/2 arrow.r -1/4$) within constant product ratios $2.554$ ($b=4$) and $1.550$ ($b=8$) and constant plotted cost ratios $2.554$ ($b=4$) and $1.766$ ($b=8$). Conversely (Proposition 6), any real-valued measurable kernel with an absolutely convergent Mellin zero at a *real* point $sigma_0 in (0, 1)$---and in particular any *balanced* combination of dilates of $N_8 (t) = floor(t) - 8 floor(t/16)$ ($sigma_0 = 3/4$)---admits *no* bounded majorant $f gt.eq g$ vanishing on $(0, 1)$.
+- *Planted-zero sharpness & real-zero impossibility (Theorem 5 & Proposition 6).* Replacing floor dilates by the compact generator $K_b (t) = g(t) + b g(t/16)$ ($b in {4, 8}$) plants an explicit Mellin zero at $Re rho_b = (log b)/(log 16) in {1/2, 3/4}$ and exhibits exact telescoping majorants matching Theorem 1's exponent ($-1/2 arrow.r -1/4$) within constant product ratios $2.554$ ($b=4$) and $1.550$ ($b=8$) and constant plotted cost ratios $2.554$ ($b=4$) and $1.766$ ($b=8$). Conversely (Proposition 6), any real-valued measurable kernel with an absolutely convergent Mellin zero at a *real* point $sigma_0 in (0, 1)$ (and in particular any *balanced* combination of dilates of $N_8 (t) = floor(t) - 8 floor(t/16)$, where $sigma_0 = 3/4$) admits *no* bounded majorant $f gt.eq g$ vanishing on $(0, 1)$.
 - *Machine-checked proofs, FormalGen crossover, and dual-oracle verification.* We verify the analytic and combinatorial core in Lean 4 (`v4.33.1`), verify the algebraic and categorical contract crossover (`Parent A` $arrow.r$ `Child B`) in FormalGen (`v4.12.0`, 245 declarations across three `StaticFamily` certificates plus a 12-fault heterogeneous mutation benchmark), and cross-verify six specified computational audit categories across two disjoint software stacks (`FLINT/Arb + HiGHS` vs. an independent `PARI/GP + mpmath + Z3` implementation) with zero recorded discrepancies.
 
 == Organization
@@ -202,10 +208,10 @@ Our main theoretical, formal, and experimental results are:
 Section 2 develops the canonical spline $g$, the exact height identity (Proposition 2.3), and the unconditional spectral lower bound (Theorem 1). Section 3 constructs Variants A and B (Theorems 2A and 2B) via a unified two-scale rounding analysis and derives the variational scaling equivalence with $Theta$ (Theorem 3). Section 4 proves the factorial-ratio and prime-power realization (Corollary 4) and records the exact Jensen comparison to unit-distance Smith pressure (Remark 5). Section 5 presents the planted-zero control (Theorem 5) and real-zero impossibility (Proposition 6). Section 6 details the Lean 4 (`v4.33.1`) and FormalGen (`v4.12.0`) formalizations with explicit scope boundaries, and Section 7 reports the dual-oracle computational experiments and empirical findings.
 
 // =========================================================================
-= The Canonical Spline, Linear Height, and Spectral Lower Bound
+= Spline and Spectral Bound
 // =========================================================================
 
-== Properties of the Target Spline $g$
+== Target Spline
 
 Let $g(t) = 2(t-1)_+ - 3(t-2)_+ + (t-4)_+$. Explicitly,
 $ g(t) = cases(
@@ -229,7 +235,7 @@ Thus $g$ is continuous, piecewise affine with breakpoints only at $t in {1, 2, 4
   Writing $4^(1-s) = (2^(1-s))^2$ and $4^(-s) = 4^(-1) (2^(1-s))^2$, putting both terms over the common denominator $s(s-1)$ simplifies the numerator identically to $(2^(1-s) - 1)(2^(1-s) - 2)$. Finally, if $0 < Re s < 1$, then $1 < 2^(1 - Re s) = |2^(1-s)| < 2$, so neither $2^(1-s) - 1$ nor $2^(1-s) - 2$ can vanish.
 ]
 
-== Exact Antisymmetry and Linear Height Identity
+== Linear Height Identity
 
 Extending the classical reflection symmetry of balanced factorial-ratio step functions (going back to Chebyshev and Landau, and recorded cleanly in Bober @bober2009factorial, Lemma 3.4) to rational weights and to the defect $h_c = f_c - g$, we establish the exact linear height law on our admissible certificate family.
 
@@ -263,7 +269,7 @@ Extending the classical reflection symmetry of balanced factorial-ratio step fun
   (4) For any $t in RR$, choosing $n in NN$ so that $t + n L > 0$ gives $f_c (t) = f_c (t + n L) gt.eq g(t + n L) gt.eq 0$. Since $f_c$ is right-continuous and locally constant on the right at every $t$, there exists $u > t$ with $f_c (u) = f_c (t)$ and $a_i u in.not ZZ$ for all $i$. By (3) and nonnegativity, $f_c (t) = f_c (u) = K(c) - f_c (L - u) lt.eq K(c)$. Thus $0 lt.eq h_c (t) = f_c (t) - g(t) lt.eq f_c (t) lt.eq K(c)$ for all $t > 0$. Equality of both suprema with $K(c)$ is attained at $t = 2L - 1/2 > 4$, where $g(t) = 0$ and $f_c (2L - 1/2) = f_c (L - 1/2) = K(c)$. Finally, $K(c) = sum_i (-c_i) lt.eq sum_i |c_i| = B(c)$.
 ]
 
-== Mellin Continuation, Bathtub Rearrangement, and Theorem 1
+== Spectral Lower Bound
 
 #lemma("2.4", title: "Critical-strip Mellin identity and closed-form excess")[
   For every balanced family $c = {(a_i, c_i)}_(i=1)^m$:
@@ -318,7 +324,7 @@ Theorem 1 provides an $L^infinity$/$L^1$ one-sided counterpart to Burnol's $L^2$
 ]
 
 // =========================================================================
-= Explicit Constructive Upper Bounds and Exact Scaling Law
+= Constructive Bounds
 // =========================================================================
 
 To match Theorem 1 from above, we adapt the truncated Möbius-convolution device of Diamond and Erdős @diamond1980sharp quantitatively to our canonical spline $g$, defining for $u > 0$:
@@ -328,7 +334,7 @@ $ s_k := G(k+1) - G(k) = 2 sum_(floor(k/2) < n lt.eq k) (mu(n))/n - sum_(floor(k
 For any integer truncation horizon $T gt.eq 4$, define the exact positive, negative, and total variation masses of $G$ on $[1, T]$:
 $ P(T) := sum_(k=1)^(T-1) (s_k)_+, quad Q(T) := sum_(k=1)^(T-1) (-s_k)_+, quad V(T) := P(T) + Q(T) = sum_(k=1)^(T-1) |s_k|. $ <eq:PQV>
 
-== Variant A: Single-Period Signed-Rounding Family ($L = T$)
+== Variant A
 
 Our first construction works directly on the single-period grid ${1/T, 2/T, dots, T/T}$ and closes the linear balance defect with a single atom at $a = 1/T$.
 
@@ -363,7 +369,7 @@ Our first construction works directly on the single-period grid ${1/T, 2/T, dots
   Integrating against $d G_+ + d G_- = |d G|$ yields $integral_0^T (f_T^((A)) - g) t^(-2) d t lt.eq H_(T-1) V(T)/T$; adding the tail bound $Q(T)/T$ gives @eq:varA-eps. Finally, substituting @eq:varA-eps and $K(c^((A))) lt.eq V(T)$ into @eq:thm1-prod gives $beta |calM g(rho)| lt.eq (V(T) (H_(T-1) + 1)/T)^beta V(T)^(1-beta) = V(T) ((H_(T-1) + 1)/T)^beta$, proving (3).
 ]
 
-== Variant B: Two-Scale Log-Free Carry-Cover Refinement ($L = 2T^2$)
+== Variant B
 
 The single-period bound @eq:varA-eps carries a logarithmic factor $H_(T-1) approx log T$. By lifting the rounding grid to a two-scale period $L = q T$ with even multiplier $q = 2T$ ($L = 2T^2$) and grafting a balanced binary carry-cover repair sum $R(t)$ to restore nonnegativity on $[T, L)$, we remove $H_(T-1)$ completely.
 
@@ -426,18 +432,18 @@ The single-period bound @eq:varA-eps carries a logarithmic factor $H_(T-1) appro
   Summing the three terms yields the first inequality in @eq:varB-eps. By Cauchy--Schwarz, $H_L^2 lt.eq L sum_(j=1)^L j^(-2) lt.eq 2 L = 4 T^2$, so $H_(L-1) lt.eq H_L lt.eq 2T$, whence $H_(L-1)/(2T) lt.eq 1$, while $4(1 + 1/(2T)) lt.eq 9/2$ for $T gt.eq 4$, establishing the uniform constant $2 + 9/2 log 2 approx 5.119$.
 ]
 
-== Exact Variational Equivalence with the Supremum of Zero Real Parts
+== Scaling Equivalence
 
 Let $M(x) := sum_(1 lt.eq n lt.eq x) mu(n)$ denote the Mertens function and $Theta := sup {Re rho : zeta(rho) = 0, 0 < Re rho < 1} in [1/2, 1]$. For $m > 0$, define the *inverse variational scales* and *raw-complexity infima*
 $ X_(min,K)(m) := inf {X > 0 : calE_K (X) lt.eq 1/m}, quad X_(min,B)(m) := inf {X > 0 : calE_B (X) lt.eq 1/m}, $ <eq:Xmin>
 $ kappa_K (m) := inf {K(c) : c in calC(g), thin epsilon(c) lt.eq 1/m}, quad kappa_B (m) := inf {B(c) : c in calC(g), thin epsilon(c) lt.eq 1/m}. $ <eq:kappa>
 
 #theorem("3", title: "Exact variational scaling law")[
-  1. *(Conditional Mertens-to-frontier power bound --- power bounds kernel-checked in Lean; logarithmic consequences derived below)* Suppose $theta in [1/2, 1)$ and $M(x) = O_eta (x^(theta + eta))$ for every $eta > 0$. Then for every $eta > 0$ there exist $C'_eta, C''_eta > 0$ such that $V(T) lt.eq C'_eta T^(theta + eta)$ for all $T gt.eq 4$ and $calE_B (X) lt.eq C''_eta X^(theta - 1 + eta)$ for all $X gt.eq 4$. Consequently,
+  1. *(Conditional Mertens-to-frontier power bound; power bounds kernel-checked in Lean, logarithmic consequences derived below)* Suppose $theta in [1/2, 1)$ and $M(x) = O_eta (x^(theta + eta))$ for every $eta > 0$. Then for every $eta > 0$ there exist $C'_eta, C''_eta > 0$ such that $V(T) lt.eq C'_eta T^(theta + eta)$ for all $T gt.eq 4$ and $calE_B (X) lt.eq C''_eta X^(theta - 1 + eta)$ for all $X gt.eq 4$. Consequently,
      $ limsup_(X arrow.r infinity) (log calE_K (X))/(log X) lt.eq limsup_(X arrow.r infinity) (log calE_B (X))/(log X) lt.eq theta - 1. $ <eq:thm3-upper>
-  2. *(Unconditional zero lower bound --- power bound kernel-checked in Lean; logarithmic consequence derived below)* For every nontrivial zero $rho$ of $zeta(s)$, there exists $c_0 > 0$ such that $calE_K (X) gt.eq c_0 X^(Re rho - 1)$ for all $X > 0$, and consequently
+  2. *(Unconditional zero lower bound; power bound kernel-checked in Lean, logarithmic consequence derived below)* For every nontrivial zero $rho$ of $zeta(s)$, there exists $c_0 > 0$ such that $calE_K (X) gt.eq c_0 X^(Re rho - 1)$ for all $X > 0$, and consequently
      $ liminf_(X arrow.r infinity) (log calE_B (X))/(log X) gt.eq liminf_(X arrow.r infinity) (log calE_K (X))/(log X) gt.eq Re rho - 1. $ <eq:thm3-lower>
-  3. *(Exact scaling law via Littlewood--Titchmarsh --- paper deduction)* Combining (1)--(2) with Littlewood's zero-free-half-plane reciprocal-zeta bound and Perron inversion (extending the RH proof in Titchmarsh @titchmarsh1986theory, §14.2 and Theorem 14.25(C), to arbitrary $Theta in [1/2, 1)$), we obtain unconditionally
+  3. *(Exact scaling law via Littlewood--Titchmarsh; paper deduction)* Combining (1)--(2) with Littlewood's zero-free-half-plane reciprocal-zeta bound and Perron inversion (extending the RH proof in Titchmarsh @titchmarsh1986theory, §14.2 and Theorem 14.25(C), to arbitrary $Theta in [1/2, 1)$), we obtain unconditionally
      $ lim_(X arrow.r infinity) (log calE_K (X))/(log X) = lim_(X arrow.r infinity) (log calE_B (X))/(log X) = Theta - 1. $ <eq:thm3-exact>
      In particular, the Riemann Hypothesis ($Theta = 1/2$) is equivalent to $lim_(X arrow.r infinity) (log calE_K (X))/(log X) = -1/2$, equivalently $X_(min,K)(m) = m^(2 + o(1))$ (or $X_(min,B)(m) = m^(2 + o(1))$), and equivalently $kappa_K (m) = m^(1 + o(1))$ (or $kappa_B (m) = m^(1 + o(1))$).
 ]
@@ -457,7 +463,7 @@ $ kappa_K (m) := inf {K(c) : c in calC(g), thin epsilon(c) lt.eq 1/m}, quad kapp
 *Non-attainment over rational certificates.* For any positive rational $m in QQ_(>0)$ with $m > 8 / (|calM g(rho_1)|^2) approx 5042$ (respectively $m > 40 / (|calM g(rho_1)|^2) approx 25211$), the infimum $kappa_K (m)$ (respectively $kappa_B (m)$) is never attained in $calC(g)$: Theorem 1(3) forces $K(c) > 2$ (respectively $B(c) > 10$) for every feasible $c$, while $e^(epsilon(c)) = (1/2) product_i a_i^(c_i a_i)$ is algebraic whereas $e^(1/m)$ is transcendental by Hermite--Lindemann, guaranteeing strict slack $epsilon(c) < 1/m$. Because $calC(g)$ is convex, $epsilon$ and $K$ are affine/linear, and $B$ is convex, taking a sufficiently small positive rational convex combination with the $2times$ Chebyshev certificate ($K = 2, B = 10$) preserves $epsilon < 1/m$ while strictly decreasing the relevant objective ($K$ when $K(c) > 2$, and $B$ when $B(c) > 10$).
 
 // =========================================================================
-= Factorial Ratios, Prime Sums, and Unit-Distance Smith Pressure
+= Factorial Ratios
 // =========================================================================
 
 #corollary("4", title: "Direct factorial integrality and Chebyshev prime-power bounds")[
@@ -486,10 +492,10 @@ $ kappa_K (m) := inf {K(c) : c in calC(g), thin epsilon(c) lt.eq 1/m}, quad kapp
 ]
 
 // =========================================================================
-= Planted Zero Controls and Real-Zero Impossibility
+= Planted Zero Controls
 // =========================================================================
 
-To verify that Theorem 1's exponent $beta - 1$ is genuinely sharp---and that no hidden artifact of our proof forces $-1/2$ independently of zero locations---we analyze a compact-generator family with an explicitly planted complex Mellin zero (contrasting the critical-line case $b = 4, beta = 1/2$ against the off-line case $b = 8, beta = 3/4$), together with a contrasting real-zero obstruction.
+To verify that Theorem 1's exponent $beta - 1$ is genuinely sharp (and that no hidden artifact of our proof forces $-1/2$ independently of zero locations), we analyze a compact-generator family with an explicitly planted complex Mellin zero (contrasting the critical-line case $b = 4, beta = 1/2$ against the off-line case $b = 8, beta = 3/4$), together with a contrasting real-zero obstruction.
 
 #theorem("5", title: "Planted zero control and exact exponent shift")[
   For $b in (1, 16)$, define the compactly supported generator $K_b (t) := g(t) + b g(t/16)$ and the complex point
@@ -532,12 +538,12 @@ Proposition 6 sharpens the distinction between real and complex zeros in one-sid
 On the specific finite grid $L = 16$ ($f(t) = S(t) - 8 S(t/16)$ where $S(t) = sum_(m=1)^(16) c_m floor(m t / 16)$ and $sum_(m=1)^(16) m c_m = 0$), there is also an elementary two-point proof of impossibility: balance gives $S(32) = 2 sum_(m=1)^(16) m c_m = 0$ while $S(1/8) = 0$; majorization at $t = 2$ forces $S(2) = f(2) gt.eq g(2) = 2$, whence $f(32) = S(32) - 8 S(2) lt.eq -16 < 0 = g(32)$, a direct contradiction.
 
 // =========================================================================
-= Machine-Checked Verification in Lean 4 and FormalGen
+= Formal Verification
 // =========================================================================
 
 To guarantee mathematical accuracy across both the analytic theorems and the compositional mechanism design, we combine two distinct formal verification layers with clearly delineated scopes.
 
-== Core Analytic & Number-Theoretic Formalization (Lean 4 `v4.33.1`)
+== Lean 4 Core
 
 The analytic, combinatorial, and factorial-ratio core is formalized in Lean 4 (`v4.33.1`, Mathlib) across eight modular source files plus a root import (`SpectralCost.lean`) and axiom-audit harness (`AxiomAudit.lean`), totaling *3,127 lines of Lean code*, *213 publicly audited theorems and lemmas* (plus 11 private auxiliary lemmas, 224 proved results total). Independent verification confirms:
 - `lake build` compiles cleanly (3,679 jobs, zero errors);
@@ -565,7 +571,7 @@ The analytic, combinatorial, and factorial-ratio core is formalized in Lean 4 (`
     [`Exponent.lean`],        [238], [15], [Abel summation & power bounds underlying Theorem 3(1)--(2)],
     [`FactorialPrime.lean`],  [312], [20], [Legendre integrality, $C_"Stirl" = 3$ bound (Cor. 4), Remark 5 Jensen],
     [`PlantedZero.lean`],     [280], [22], [Compact generator $K_b$, `planted_two_sided` ($X gt.eq 16$), $-1/2 arrow.r -1/4$],
-    [`SpectralCost.lean` + `AxiomAudit.lean`], [238], [---], [Root aggregation and `#print axioms` audit of all 213 public theorems and lemmas],
+    [`SpectralCost.lean` + `AxiomAudit.lean`], [238], [n/a], [Root aggregation and `#print axioms` audit of all 213 public theorems and lemmas],
     table.hline(stroke: 0.6pt),
     [*Total*], [*3,127*], [*213*], [*`lake build` + `leanchecker` PASS; axioms $subset.eq$ `{propext, choice, Quot}`*],
     table.hline(stroke: 1.0pt),
@@ -573,22 +579,22 @@ The analytic, combinatorial, and factorial-ratio core is formalized in Lean 4 (`
   caption: [Lean 4 (`v4.33.1`) formalization audit across all modules of `SpectralCost` (plus 11 private auxiliary lemmas). All 213 public theorems and lemmas pass `lake build`, `#print axioms`, and standalone `leanchecker` kernel replay with zero `sorry` or non-standard axioms.],
 ) <tab:lean>
 
-== Compositional Contract Verification and Typed Crossover in FormalGen (`v4.12.0`)
+== FormalGen Contracts
 
-Complementing the analytic formalization in Lean `v4.33.1`, we instantiate the upstream FormalGen categorical verification framework @marom2026formalgen (Lean `v4.12.0` + `StaticFamily`) to verify the *algebraic, domain-preservation, and categorical contract composition* linking Möbius variation parameters $(P, Q, V)$ to the variational envelopes $(E_K, E_B)$ and to audit the typed substitution crossover from Variant A to Variant B. To be explicit about scope: these `StaticFamily` certificates verify validity preservation, expression definedness, algebraic equality to frozen endpoint formulas, and functorial commutation on real-valued parameter records (taking $H_(T-1), H_(L-1), log 2$, and upper-bound constants $5V, 10V$ as typed interface parameters whose analytic derivations from floor functions and Möbius inversion are proved separately in Lean `v4.33.1`):
+Complementing the analytic formalization in Lean `v4.33.1`, we instantiate the upstream FormalGen categorical verification framework @marom2026formalgen (Lean `v4.12.0` + `StaticFamily`, summarized in @fig:formalgen) to verify the *algebraic, domain-preservation, and categorical contract composition* linking Möbius variation parameters $(P, Q, V)$ to the variational envelopes $(E_K, E_B)$ and to audit the typed substitution crossover from Variant A to Variant B. The archived FormalGen receipts bind `source_sha256` to the locked `v1.0.2` manuscript text (the mathematical statements, proofs, and constants are unchanged in `v1.1.0`). To be explicit about scope: these `StaticFamily` certificates verify validity preservation, expression definedness, algebraic equality to frozen endpoint formulas, and functorial commutation on real-valued parameter records (taking $H_(T-1), H_(L-1), log 2$, and upper-bound constants $5V, 10V$ as typed interface parameters whose analytic derivations from floor functions and Möbius inversion are proved separately in Lean `v4.33.1`):
 
 1. *Parent A (`parent_a_single_period`):* A 6-object, 5-map pipeline (`mobius_variation_input` $arrow.r$ `variation_profile` $arrow.r$ `signed_grid_state` $arrow.r$ `balanced_single_period` $arrow.r$ `periodicity_certificate` $arrow.r$ `variational_envelope`). Including the contract invariant `B_budget >= K_height` on `balanced_single_period` and `periodicity_certificate` (ensuring $E_B gt.eq E_K$ downstream) and applying FormalGen's byte-preserving proof repair (`repair_proof`) to the two generated obligations left unproved by the initial auto-tactic (`candidate_equals_reference` and `family_commutes`), all *90* emitted declarations passed the Lean `v4.12.0` kernel and axiom audit with standard axioms `{Classical.choice, Quot.sound, propext}` only.
 2. *Carry-Repair Donor (`carry_repair_donor`):* A 2-object, 1-map algebraic contract encoding Theorem 2B's log-free contract upper-bound parameters ($K = 5V$, $B = 10V$, $epsilon = (V/T)(1 + H_(L-1)/(2T) + 4(1 + 1/(2T)) log 2)$). All *40* declarations passed automatically with standard axioms only.
 3. *Typed Crossover Child B (`child_b_two_scale_carry`):* Constructed by FormalGen's typed substitution `static_parent_crossover`, replacing `f_periodicity_bound` in Parent A with `[f_enter_two_scale, f_carry_repair_bound, f_exit_carry_cert]` inheriting `f_carry_repair_bound` verbatim from the Donor. Both `check_diagram_edit` and the Lean `v4.12.0` kernel accepted all *115* declarations (*245* kernel-audited declarations total across the three certificates, zero `sorry`, standard axioms only).
-4. *Interface Screening & 12-Fault Heterogeneous Mutation Benchmark:* Direct numerical threshold enumeration across $T gt.eq 4$ in the suite script (at representative $Q/V = 0.5$, and independently confirmed at the same threshold using exact Möbius $Q(T)/V(T)$) identifies the worst-case upper-bound crossover at *$T = 20$*, where Variant B's log-free excess coefficient drops strictly below Variant A's harmonic bound $H_(T-1) + Q/V$. Auxiliary Z3 `QF_LRA` interface checks confirm pipeline satisfiability (`SAT`), structural inconsistency when omitting the balance atom before periodicity (`UNSAT`), illustrative constant/sign sanity checks, and the rising-spline left-endpoint verification trap (explicit counterexample witness $t = 7/4 in [1, 2)$). Finally, a heterogeneous 12-fault mutation benchmark---combining exact rational breakpoint sweeps on real $T = 16$ Variant A and $T = 8$ Variant B certificates, exact balance/denominator/Legendre checks, floating-point Jensen and Mellin checks, and Z3 domain contradictions---achieved *12/12 detections (0 false accepts)* on the twelve selected faults. Notably, testing an intermediate carry weight of $0.1 V / q$ at $T = 8$ produced a distinct valid certificate with smaller excess and complexity (demonstrating that the universal $4 V / q$ carry constant is conservative by more than an order of magnitude at small $T$), whereas $0.001 V / q$ genuinely breaks majorization (minimum margin $approx -0.7992$) and is caught immediately by the exact left-limit sweep.
+4. *Interface Screening & 12-Fault Heterogeneous Mutation Benchmark:* Direct numerical threshold enumeration across $T gt.eq 4$ in the suite script (at representative $Q/V = 0.5$, and independently confirmed at the same threshold using exact Möbius $Q(T)/V(T)$) identifies the worst-case upper-bound crossover at *$T = 20$*, where Variant B's log-free excess coefficient drops strictly below Variant A's harmonic bound $H_(T-1) + Q/V$. Auxiliary Z3 `QF_LRA` interface checks confirm pipeline satisfiability (`SAT`), structural inconsistency when omitting the balance atom before periodicity (`UNSAT`), illustrative constant/sign sanity checks, and the rising-spline left-endpoint verification trap (explicit counterexample witness $t = 7/4 in [1, 2)$). Finally, a heterogeneous 12-fault mutation benchmark (combining exact rational breakpoint sweeps on real $T = 16$ Variant A and $T = 8$ Variant B certificates, exact balance/denominator/Legendre checks, floating-point Jensen and Mellin checks, and Z3 domain contradictions) achieved *12/12 detections (0 false accepts)* on the twelve selected faults (@fig:formalgen, panel b). Notably, testing an intermediate carry weight of $0.1 V / q$ at $T = 8$ produced a distinct valid certificate with smaller excess and complexity (demonstrating that the universal $4 V / q$ carry constant is conservative by more than an order of magnitude at small $T$), whereas $0.001 V / q$ genuinely breaks majorization (minimum margin $approx -0.7992$) and is caught immediately by the exact left-limit sweep.
 
 #figure(
   image("figures/fig4_formalgen_architecture_and_mutations.pdf", width: 100%),
-  caption: [*(a)* FormalGen `StaticFamily` typed crossover grafting the binary carry-cover donor (`40` audited Lean `v4.12.0` declarations) into Parent A (`90` declarations) to produce Child B (`115` declarations), all passing with standard axioms only. *(b)* Heterogeneous 12-fault mutation benchmark (`12/12` detected, `0` false accepts), including `F06` where naive integer-endpoint checking false-accepts while exact left-limit breakpoint verification catches the rising-spline violation on $[1, 2)$.],
+  caption: [*(a)* FormalGen `StaticFamily` typed crossover grafting the binary carry-cover donor (`40` audited Lean `v4.12.0` declarations) into Parent A (`90` declarations) to produce Child B (`115` declarations), all passing with standard axioms only. *(b)* Heterogeneous 12-fault mutation benchmark (`12/12` detected, `0` false accepts), including `F06` where naive integer-endpoint checking false-accepts while exact left-limit breakpoint verification catches the rising-spline violation on $1 lt.eq t < 2$.],
 ) <fig:formalgen>
 
 // =========================================================================
-= Dual-Oracle Computational Experiments and Empirical Findings
+= Computational Experiments
 // =========================================================================
 
 All primal certificates are constructed in memory as exact rational numbers (`fractions.Fraction`) and verified without floating-point trust on feasibility using exact incremental left-limit breakpoint sweeps over the partition merging the jump points of $f_c$ with the spline knots ${1, 2, 4}$ (checking $f_c (t_r) gt.eq max(g(t_r), g(t_(r+1)))$ on every interval $[t_r, t_(r+1))$, which is necessary and sufficient because $g$ is affine between its knots). A representative archive of 26 exact rational coefficient vectors is persisted to disk for blind audit (7 Variant A, 6 Variant B, the $2times$ Chebyshev anchor, and 12 of the 92 LP primals including both $X = 1536$ certificates, while oversized rational summary strings for Variant B at $T gt.eq 96$ are abbreviated after full in-memory exact evaluation). Exact verification coverage is as follows:
@@ -598,7 +604,7 @@ All primal certificates are constructed in memory as exact rational numbers (`fr
 
 Real-valued excesses $epsilon(c)$, Riemann zeros $rho_1, dots, rho_50$, and outward-rounded residual-corrected LP dual lower bounds (for both $calE_K$ and $calE_B$) were enclosed in 80-decimal-digit Arb ball arithmetic (`python-flint`) in *Oracle A*, while *Oracle B* (`PARI/GP` + `mpmath` at 80 digits + `Z3 QF_LRA`) audited the six independent verification categories listed in @tab:oracleb (evaluating an independent truncated-integral relaxation in `Z3 QF_LRA` rather than replaying Oracle A's internal dual multipliers).
 
-== E1: Constructive Scaling and the Worst-Case vs. Empirical Gap
+== E1: Constructive Scaling
 
 @tab:e1 and @fig:crossover compare Variant A ($T in [4, 512]$) against Variant B ($T in [4, 256]$, $L = 2T^2$ up to 131,072).
 
@@ -619,7 +625,7 @@ Real-valued excesses $epsilon(c)$, Riemann zeros $rho_1, dots, rho_50$, and outw
     [64],  [19.048], [0.5006], [1.2517], [0.430836], [1.4476], [4.0013], [0.834090], [2.8025],
     [128], [25.506], [0.5061], [1.1883], [0.302068], [1.5159], [4.0048], [0.556380], [2.7922],
     [256], [35.729], [0.4880], [1.1698], [0.209227], [1.4991], [3.9996], [0.387904], [2.7794],
-    [512], [49.580], [0.5197], [1.1239], [0.152388], [1.5737], [---],    [---],      [---],
+    [512], [49.580], [0.5197], [1.1239], [0.152388], [1.5737], [n/a],    [n/a],      [n/a],
     table.hline(stroke: 1.0pt),
   ),
   caption: [Selected horizons (8 of 14 Variant A and 7 of 12 Variant B horizons) of constructive scaling for Variant A (single-period harmonic, $L = T$) and Variant B (two-scale carry repair, $L = 2T^2$). All Variant A entries are full-period exact-breakpoint verified (up to 79,852 breakpoints at $T=512$); Variant B entries at $T = 128, 256$ are evaluated in Oracle A and satisfy Theorem 2B analytically.],
@@ -637,7 +643,7 @@ Three quantitative observations emerge from @tab:e1 and @fig:crossover:
    $ 0.672384 approx 1/n sum_(p lt.eq n) g(n/p) log p &lt.eq 1/n sum_(p^j lt.eq n) g(n/p^j) log p approx 0.690915 \
      &lt.eq (log N_n)/(D n) approx 1.288335 lt.eq log 2 + epsilon(c_32) approx 1.305529. $
 
-== E2 & E3: Grid-Restricted LP Frontiers, the Near-Floor Height Regime, and 50 Riemann Zeros
+== E2–E3: LP Frontiers
 
 Using `HiGHS 1.16.0` on exact left-limit breakpoint constraints over the grids $L = 60$ and $L = 120$ across 23 scale values spanning four decades ($X in [4, 32768]$), we reconstructed 92 exact rational feasible primal coefficient vectors (each verified over the full period $[0, L)$, adding a small exact rational repair pulse whenever float-to-rational rounding created a tiny feasibility deficit), and enclosed their transcendental objective values in 80-digit Arb ball arithmetic. To obtain rigorous finite-grid dual lower bounds without trusting floating-point solver tolerances, we evaluate the entire residual-corrected dual bound in 80-digit Arb before final directed `nextafter` rounding:
 - For the $ell^1$-budget objective $calE_B$, any feasible $c$ improving on primal upper bound $U$ obeys $B(c) lt.eq X U$, giving an unconditional Arb dual lower bound with maximum $L = 120$ gap $lt.eq 8.57 times 10^(-9)$.
@@ -670,23 +676,23 @@ Using `HiGHS 1.16.0` on exact left-limit breakpoint constraints over the grids $
   caption: [Reconstructed feasible grid-LP costs (80-digit Arb enclosures of exact rational certificates) on $L = 60$ and $L = 120$, with outward-rounded Arb primal--dual gap upper bounds on $calE_B^((120))(X)$. Across all 23 scales, the reconstructed $L = 120$ height-objective certificates satisfy $2 < K < 2 + 1.20 times 10^(-7)$ (with $B approx 15.037$ and Möbius-corrected Arb primal--dual gap $lt.eq 3.46 times 10^(-8)$), while the separate $L = 120$ budget-objective certificates satisfy $6 < B < 6 + 10^(-7)$ for $X lt.eq 24$.],
 ) <tab:e2>
 
-@tab:e2 reveals a striking pre-asymptotic regime: across all 23 sampled scales on $L = 120$, the reconstructed feasible height certificates satisfy $2 < K < 2 + 1.20 times 10^(-7)$---indistinguishable from the pointwise lower bound $K gt.eq 2$ at displayed precision---while driving $epsilon$ down from $approx 1.149437$ ($2times$ Chebyshev, $L=30$) to $approx 0.144162$ ($L=60$) and $approx 0.081475$ ($L=120$, a $14.1times$ improvement at near-minimal height). By contrast, $calE_B^((120))(X)$ smoothly trades off $ell^1$ budget from $B approx 6.000$ ($X lt.eq 24$, improving on $2times$ Chebyshev's $B = 10$ in both budget and excess) up to $B approx 15.029$ at $X = 32768$, with outward-rounded Arb duality gaps uniformly at most $8.57 times 10^(-9)$. Crucially, Corollary 1.1 proves that this bounded-height ($K approx 2$) regime *cannot* persist along any sequence driving $epsilon arrow.r 0$: at the first nontrivial zero $rho_1 = 1/2 + 14.1347251417dots i$ (ball-enclosed in 80-digit Arb arithmetic along with $rho_2, dots, rho_50$), we obtain
+@fig:frontier and @tab:e2 reveal a striking pre-asymptotic regime: across all 23 sampled scales on $L = 120$, the reconstructed feasible height certificates satisfy $2 < K < 2 + 1.20 times 10^(-7)$ (indistinguishable from the pointwise lower bound $K gt.eq 2$ at displayed precision), while driving $epsilon$ down from $approx 1.149437$ ($2times$ Chebyshev, $L=30$) to $approx 0.144162$ ($L=60$) and $approx 0.081475$ ($L=120$, a $14.1times$ improvement at near-minimal height). By contrast, $calE_B^((120))(X)$ smoothly trades off $ell^1$ budget from $B approx 6.000$ ($X lt.eq 24$, improving on $2times$ Chebyshev's $B = 10$ in both budget and excess) up to $B approx 15.029$ at $X = 32768$, with outward-rounded Arb duality gaps uniformly at most $8.57 times 10^(-9)$. Crucially, Corollary 1.1 proves that this bounded-height ($K approx 2$) regime *cannot* persist along any sequence driving $epsilon arrow.r 0$: at the first nontrivial zero $rho_1 = 1/2 + 14.1347251417dots i$ (ball-enclosed in 80-digit Arb arithmetic along with $rho_2, dots, rho_50$), we obtain
 $ |calM g(rho_1)| = 0.039832339023dots, quad 1/4 |calM g(rho_1)|^2 = 3.96653808018dots times 10^(-4) gt.eq 3.9665 times 10^(-4). $
 On the tightest $L = 120$ reconstructed LP certificate ($X = 1536$, $epsilon K approx 0.162950$), the squared spectral ratio $R_(rho_k)(c) := (4 epsilon(c) K(c)) / (|calM g(rho_k)|^2)$ attains its minimum across the first 50 zeros $rho_1, dots, rho_50$ at $rho_1$ with $min_(1 lt.eq k lt.eq 50) R_(rho_k)(c) > 410.8108$ (approximately $410.8109$, amplitude ratio $sqrt(R_(rho_1)) approx 20.2685$, while individual squared ratios across $rho_1, dots, rho_50$ extend up to $approx 4.86 times 10^8$; @fig:e3e4, panel b), confirming unconditional agreement with Theorem 1 while quantifying the gap remaining between finite-grid optimization and the single-zero spectral floor.
 
-== E4: Planted Zero Controls and Real-Zero Infeasibility
+== E4: Planted Controls
 
 @fig:e3e4 (panel a) performs high-precision arithmetic cross-checks of Theorem 5's explicit telescoping sequence $F_(b,n)$ across six odd orders $n in {1, 3, 5, 7, 9, 11}$ at the balanced scale $hat(X)_n := K_(b,n) / epsilon_(b,n) = (2 / (log 2)) 16^n$ (spanning twelve decades from $hat(X)_1 approx 46.2$ to $hat(X)_(11) approx 5.08 times 10^(13)$), evaluating $J_n := epsilon_(b,n) + K_(b,n) / hat(X)_n = 2 epsilon_(b,n)$ (whose exact power-law scaling and constant ratios hold identically by Theorem 5(2)--(3)):
 - For $b = 4$ ($beta = 1/2$), the Arb Mellin zero residual is $< 1.94 times 10^(-80)$, the log--log slope of $J_n$ vs. $hat(X)_n$ evaluates to *$-0.500000$* (matching $-1/2$), and both the product ratio $(epsilon^(beta) K^(1-beta)) / (beta |calM g(rho_4)|)$ and the plotted cost ratio $J_n / (C_4 hat(X)_n^(-1/2))$ equal *$2.5541$* across all 12 decades (at the theorem scale $X_n = 16^n$, the cost ratio is $2.9211$).
 - For $b = 8$ ($beta = 3/4$), the Arb Mellin zero residual is $< 2.74 times 10^(-80)$, the log--log slope evaluates to *$-0.250000$* (matching $-1/4$), the product ratio $(epsilon^(beta) K^(1-beta)) / (beta |calM g(rho_8)|)$ equals *$1.5497$*, and the plotted cost ratio $J_n / (C_8 hat(X)_n^(-1/4))$ equals *$1.7662$* across all 12 decades (at the theorem scale $X_n = 16^n$, the cost ratio is $2.6327$).
-- Finally, testing the 16-variable balanced $N_8 (m t / 16)$ floor subspace ($1 lt.eq m lt.eq 16$, period $256$) in HiGHS returned `Infeasible` across all nine objective scales $X in {8, 16, dots, 2048}$ (confirming solver stability on a feasible region independent of $X$), while `Z3 QF_LRA` verified exact unsatisfiability (`UNSAT`) directly---consistent with both Proposition 6(2) ($sigma_0 = 3/4$, $calM g(3/4) approx 0.818175 > 0$) and the exact two-point algebraic contradiction $f(32) = -8 S(2) lt.eq -16 < 0$ proved in Section 5.
+- Finally, testing the 16-variable balanced $N_8 (m t / 16)$ floor subspace ($1 lt.eq m lt.eq 16$, period $256$) in HiGHS returned `Infeasible` across all nine objective scales $X in {8, 16, dots, 2048}$ (confirming solver stability on a feasible region independent of $X$), while `Z3 QF_LRA` verified exact unsatisfiability (`UNSAT`) directly, consistent with both Proposition 6(2) ($sigma_0 = 3/4$, $calM g(3/4) approx 0.818175 > 0$) and the exact two-point algebraic contradiction $f(32) = -8 S(2) lt.eq -16 < 0$ proved in Section 5.
 
 #figure(
   image("figures/fig3_spectral_ratios_and_planted_control.pdf", width: 100%),
   caption: [*(a)* Planted zero controls (Theorem 5; critical-line $b = 4$ vs. off-line $b = 8$): constructed cost $J_n = epsilon_n + K_n / hat(X)_n$ at balanced scale $hat(X)_n = K_n / epsilon_n$, confirming the exact log--log slope shift from $-0.500000$ ($b=4, beta=1/2$) to $-0.250000$ ($b=8, beta=3/4$) across twelve decades and tracking Theorem 1's lower curve within constant cost ratios $2.554$ ($b=4$) and $1.766$ ($b=8$; product ratios $2.554$ and $1.550$). *(b)* Ball-enclosed spectral ratios $R_(rho_k)(c^*)$ across the first 50 Riemann zeros $rho_1, dots, rho_50$ on the tightest $L=120$ LP certificate ($X = 1536$), all strictly exceeding the barrier $R_rho = 1$ with minimum $approx 410.81$ at $rho_1$.],
 ) <fig:e3e4>
 
-== Independent Dual-Oracle Verification Summary
+== Dual-Oracle Summary
 
 To eliminate single-implementation bias, Oracle A's outputs (`python-flint` 80-digit Arb + `HiGHS 1.16.0` + exact incremental breakpoint sweeps) were audited by an independently written Oracle B built on a disjoint mathematical software stack (`PARI/GP` + `mpmath` at 80 decimal digits + `Z3 QF_LRA`) whose sole inputs were the mathematical specification and Oracle A's JSON artifact (without reading Oracle A's source code). @tab:oracleb summarizes the six specified verification categories: all six passed with *zero recorded discrepancies* (`disagreements_count = 0`). In particular, Oracle B verified all 26 archived rational certificates (including both $X = 1536$ certificates; Variant B horizons $T gt.eq 96$ are abbreviated in the JSON and rest on Oracle A's evaluation together with Theorem 2B) across 592,161 exact rational breakpoints plus 400 extra tail probes, checked independent `Z3 QF_LRA` truncated-integral dual witnesses across all 12 archived $L = 120$ LP problems and the $2times$ Chebyshev anchor, and proved 16-variable $N_8$ floor-subspace infeasibility (`UNSAT`) directly in `Z3 QF_LRA`.
 
@@ -712,21 +718,23 @@ To eliminate single-implementation bias, Oracle A's outputs (`python-flint` 80-d
 ) <tab:oracleb>
 
 // =========================================================================
-= Conclusion and Open Directions
+= Conclusion
 // =========================================================================
 
-We have isolated and proved a sharp variational bridge between Chebyshev's elementary divisibility method, integral factorial ratios, and the zero distribution of $zeta(s)$. The exact linear height identity $K(c) = -sum_i c_i$ collapses supremum-norm control into linear programming, the Mellin--bathtub argument yields an unconditional zero-by-zero spectral barrier $epsilon(c)^beta K(c)^(1-beta) gt.eq beta |calM g(rho)|$, and two constructive Möbius-convolution families---single-period signed rounding and its two-scale binary carry-cover refinement---match the spectral scaling exponent $Theta - 1$ unconditionally.
+We have isolated and proved a sharp variational bridge between Chebyshev's elementary divisibility method, integral factorial ratios, and the zero distribution of $zeta(s)$. The exact linear height identity $K(c) = -sum_i c_i$ collapses supremum-norm control into linear programming, the Mellin--bathtub argument yields an unconditional zero-by-zero spectral barrier $epsilon(c)^beta K(c)^(1-beta) gt.eq beta |calM g(rho)|$, and two constructive Möbius-convolution families (single-period signed rounding and its two-scale binary carry-cover refinement) match the spectral scaling exponent $Theta - 1$ unconditionally.
+
+== Open Directions
 
 Three concrete directions remain open:
 1. *Multi-zero spectral lower bounds.* While a single zero $rho_1$ forces $epsilon K gt.eq 3.9665 times 10^(-4)$, the $L = 120$ LP achieves $epsilon K approx 0.16295$ ($approx 410.8times$ higher). Combining finitely many zeros $rho_1, dots, rho_N$ via a positive-definite quadratic or dual-measure formulation (in the spirit of Burnol @burnol2002lower) should tighten the constant substantially.
 2. *True asymptotic constant for Variant A.* Empirically $(T epsilon(c_T^((A)))) / V(T)$ spans approximately $0.7978$--$1.5737$ through $T = 512$ (approximately $1.499$--$1.574$ for $T gt.eq 128$) instead of growing like $log T$. Determining whether $(T epsilon(c_T^((A)))) / V(T)$ remains $O(1)$ (or $o(log T)$) because most variation mass of $G$ concentrates away from $u approx 1$ is a sharp analytic question.
 3. *Extension to Dedekind zeta functions and $L$-functions.* Replacing floor dilates by ideal-norm counting functions and tracking real Siegel zeros via Proposition 6 offers a direct, elementary testbed for comparing local prime-power divisibility across number fields.
 
-== Disclosure and Acknowledgments
+== Disclosures
 
-This manuscript is a preprint and has not undergone formal academic peer review. Frontier AI models assisted with proof exploration, Lean 4 and Python implementation, manuscript drafting, and internal multi-model adversarial review; independent deterministic checkers (Lean 4 `leanchecker`, upstream FormalGen, FLINT/Arb, PARI/GP, mpmath, and Z3) decided all formal and computational verification outcomes. The author takes sole responsibility for all mathematical statements, proofs, and any remaining errors. This research is conducted independently and is archived under the Apache-2.0 license at `github.com/hamiltoneyeinc/verified-research` (tag `spectral-cost-adelic-divisibility-v1.0.2`) and Zenodo (version DOI `10.5281/zenodo.25178503`; evergreen concept DOI `10.5281/zenodo.25177524`).
+This manuscript is preprint v#VERSION and has not undergone formal academic peer review. Version #VERSION upgrades headings, prose formatting, and pure sans-serif vector figures while leaving all v1.0.2 theorems, proofs, Lean 4 library, FormalGen artifacts, and Oracle A/B computational results unchanged. Frontier AI models assisted with proof exploration, Lean 4 and Python implementation, manuscript drafting, and internal multi-model adversarial review; independent deterministic checkers (Lean 4 `leanchecker`, upstream FormalGen, FLINT/Arb, PARI/GP, mpmath, and Z3) decided all formal and computational verification outcomes. The author takes sole responsibility for all mathematical statements, proofs, and any remaining errors. This research is conducted independently and is archived under the Apache-2.0 license at `github.com/hamiltoneyeinc/verified-research` (tag #raw("spectral-cost-adelic-divisibility-v" + VERSION)) and Zenodo (v#VERSION DOI #link("https://doi.org/" + ZENODO_DOI)[#raw(ZENODO_DOI)], historical v1.0.2 DOI #raw(V1_0_2_DOI), evergreen concept DOI #raw(CONCEPT_DOI)).
 
 #[
   #set text(size: 8.8pt)
-  #bibliography("refs.bib", style: "springer-mathphys")
+  #bibliography("refs.bib", style: "plos")
 ]

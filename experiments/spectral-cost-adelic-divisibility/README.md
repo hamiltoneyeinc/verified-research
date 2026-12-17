@@ -4,10 +4,10 @@
 
 > **Preprint (not yet peer reviewed).** Author: Christopher Hamilton, Independent Researcher ([ORCID `0009-0007-5367-8615`](https://orcid.org/0009-0007-5367-8615); `christopherhamiltonresearch@gmail.com`). Apache-2.0 License (full text in [`LICENSE`](LICENSE)).
 
-- **Preprint PDF (26 pages):** [`paper/spectral_cost_adelic_divisibility.pdf`](paper/spectral_cost_adelic_divisibility.pdf) (SHA-256 `5712d5eec66c5570f83b01bf4398c15ef1ac0e1c5bd3496486efd0007aaefe18`)
-- **Zenodo DOI (`v1.0.2`):** [`10.5281/zenodo.25178503`](https://doi.org/10.5281/zenodo.25178503) (evergreen concept DOI: [`10.5281/zenodo.25177524`](https://doi.org/10.5281/zenodo.25177524))
+- **Preprint PDF (27 pages):** [`paper/spectral_cost_adelic_divisibility.pdf`](paper/spectral_cost_adelic_divisibility.pdf) (SHA-256 `e6ddfeab8c22fb9183e1f758372e508c19ebf201af10f20b04553216670890e4`)
+- **Zenodo DOI (`v1.1.0`):** [`10.5281/zenodo.25330535`](https://doi.org/10.5281/zenodo.25330535) (evergreen concept DOI: [`10.5281/zenodo.25177524`](https://doi.org/10.5281/zenodo.25177524); historical `v1.0.2`: [`10.5281/zenodo.25178503`](https://doi.org/10.5281/zenodo.25178503))
 - **Research Summary Page:** [hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility](https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/)
-- **Release Tag:** [`spectral-cost-adelic-divisibility-v1.0.2`](https://github.com/hamiltoneyeinc/verified-research/tree/spectral-cost-adelic-divisibility-v1.0.2/experiments/spectral-cost-adelic-divisibility)
+- **Release Tag:** [`spectral-cost-adelic-divisibility-v1.1.0`](https://github.com/hamiltoneyeinc/verified-research/tree/spectral-cost-adelic-divisibility-v1.1.0/experiments/spectral-cost-adelic-divisibility)
 
 ---
 
@@ -63,7 +63,7 @@ The analytic and constructive core is machine-checked in Lean 4 (`v4.33.1`); the
 
 ### 2. Compositional Contract Verification — FormalGen (`v4.12.0`, commit `84c9d2a`)
 
-- **245 kernel-audited Lean `v4.12.0` declarations** across three `StaticFamily` certificates under [`formalgen/`](formalgen/) (`parent_a_single_period`: 90 via byte-preserving `repair_proof`; `carry_repair_donor`: 40; `child_b_two_scale_carry`: 115 via typed substitution `static_parent_crossover`), all using standard axioms `{Classical.choice, Quot.sound, propext}` only and all three receipts matching the `source_sha256` of `paper/spectral_cost_adelic_divisibility.typ`.
+- **245 kernel-audited Lean `v4.12.0` declarations** across three `StaticFamily` certificates under [`formalgen/`](formalgen/) (`parent_a_single_period`: 90 via byte-preserving `repair_proof`; `carry_repair_donor`: 40; `child_b_two_scale_carry`: 115 via typed substitution `static_parent_crossover`), all using standard axioms `{Classical.choice, Quot.sound, propext}` only. All three archived receipts match the `source_sha256` (`c4aefe8c34e24e2aed7211c14d3f11725ea68797a156f2559eb6f8086880d304`) of the locked `v1.0.2` manuscript source (`paper/spectral_cost_adelic_divisibility.typ` at tag `spectral-cost-adelic-divisibility-v1.0.2`); `v1.1.0` revises manuscript presentation and figures without altering the Lean proofs, FormalGen contracts, or computational artifacts.
 - Verifies algebraic and categorical domain-preservation contracts on typed parameter records; analytic derivations from floor functions and Möbius inversion live in the Lean `v4.33.1` core above.
 - Includes auxiliary `Z3 QF_LRA` interface consistency checks, numerical enumeration confirming the $T = 20$ worst-case upper-bound crossover, and a 12-fault heterogeneous mutation benchmark achieving **12/12 detections (0 false accepts)** ([`artifacts/formalgen_suite_results.json`](artifacts/formalgen_suite_results.json)).
 
@@ -97,6 +97,13 @@ python3 verifiers/oracle_b_verify.py
 
 ---
 
+## Release History
+
+- **v1.1.0 (2026-12-17):** Rewrites manuscript presentation for tighter sectioning and typography (concise headings, no lone subsections, no em-dashes, complete clickable bibliographic metadata, all 8 exhibits cross-referenced) and redraws Figures 1–4 as pure sans-serif vector PDFs with matching 300-DPI PNGs (`Liberation Sans`, `>= 8.5 pt`, deterministic `--creation-timestamp 1797379200` PDF build). Preserves all mathematical results, Lean 4.33.1 proofs (213 public theorems/lemmas), FormalGen Lean 4.12.0 contracts (245 declarations; archived `source_sha256` explicitly qualified as bound to locked `v1.0.2` source text), and Oracle A / Oracle B computational artifacts byte-for-byte.
+- **v1.0.2 (2026-12-14):** Locked mathematical, Lean 4.33.1, FormalGen, and dual-oracle release (`10.5281/zenodo.25178503`, 26-page PDF SHA-256 `5712d5eec66c5570f83b01bf4398c15ef1ac0e1c5bd3496486efd0007aaefe18`).
+
+---
+
 ## Citation
 
 ```bibtex
@@ -106,9 +113,9 @@ python3 verifiers/oracle_b_verify.py
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
-  version      = {1.0.2},
-  doi          = {10.5281/zenodo.25178503},
-  url          = {https://doi.org/10.5281/zenodo.25178503}
+  version      = {1.1.0},
+  doi          = {10.5281/zenodo.25330535},
+  url          = {https://doi.org/10.5281/zenodo.25330535}
 }
 ```
 

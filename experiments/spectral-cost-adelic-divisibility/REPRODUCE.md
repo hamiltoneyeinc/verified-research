@@ -1,6 +1,6 @@
 # Reproducibility Guide
 
-Complete offline verification and regeneration instructions for **Christopher Hamilton**, *The Spectral Cost of Adelic Divisibility: Sharp Variational Trade-Offs Between Factorial-Ratio Complexity and Zeros of the Riemann Zeta Function* (December 2026; version `v1.0.2`, DOI [`10.5281/zenodo.25178503`](https://doi.org/10.5281/zenodo.25178503); evergreen concept DOI [`10.5281/zenodo.25177524`](https://doi.org/10.5281/zenodo.25177524)).
+Complete offline verification and regeneration instructions for **Christopher Hamilton**, *The Spectral Cost of Adelic Divisibility: Sharp Variational Trade-Offs Between Factorial-Ratio Complexity and Zeros of the Riemann Zeta Function* (December 2026; version `v1.1.0`, DOI [`10.5281/zenodo.25330535`](https://doi.org/10.5281/zenodo.25330535); evergreen concept DOI [`10.5281/zenodo.25177524`](https://doi.org/10.5281/zenodo.25177524); historical `v1.0.2` DOI [`10.5281/zenodo.25178503`](https://doi.org/10.5281/zenodo.25178503)).
 
 ---
 
@@ -9,12 +9,12 @@ Complete offline verification and regeneration instructions for **Christopher Ha
 If cloning from the `verified-research` archive repository, enter the experiment subdirectory before running any command below:
 
 ```bash
-git clone --depth 1 --branch spectral-cost-adelic-divisibility-v1.0.2 \
+git clone --depth 1 --branch spectral-cost-adelic-divisibility-v1.1.0 \
   https://github.com/hamiltoneyeinc/verified-research.git
 cd verified-research/experiments/spectral-cost-adelic-divisibility
 ```
 
-If unpacking the Zenodo release archive (`spectral-cost-adelic-divisibility-v1.0.2.zip`), enter the extracted `spectral-cost-adelic-divisibility-v1.0.2/` directory. All commands below assume this experiment directory as the working directory.
+If unpacking the Zenodo release archive (`spectral-cost-adelic-divisibility-v1.1.0.zip`), enter the extracted `spectral-cost-adelic-divisibility-v1.1.0/` directory. All commands below assume this experiment directory as the working directory.
 
 ---
 
@@ -74,7 +74,7 @@ git -C /tmp/FormalGen checkout 84c9d2a
 FORMALGEN_ROOT=/tmp/FormalGen python3 formalgen/run_formalgen_suite.py
 ```
 
-Verifies all three `StaticFamily` certificates against `paper/spectral_cost_adelic_divisibility.typ` (`90 + 40 + 115 = 245` kernel-audited Lean `v4.12.0` declarations, matching `source_sha256` across all three receipts), runs auxiliary `Z3 QF_LRA` interface checks, and runs the 12-fault heterogeneous mutation benchmark (`12/12` detections, `0` false accepts), writing `artifacts/formalgen_suite_results.json`.
+Verifies all three `StaticFamily` certificates against the current `paper/spectral_cost_adelic_divisibility.typ` (`90 + 40 + 115 = 245` kernel-audited Lean `v4.12.0` declarations), runs auxiliary `Z3 QF_LRA` interface checks, and runs the 12-fault heterogeneous mutation benchmark (`12/12` detections, `0` false accepts), writing `artifacts/formalgen_suite_results.json`. Note that the archived `v1.1.0` FormalGen receipts preserve the locked `v1.0.2` verification outputs (`source_sha256` `c4aefe8c34e24e2aed7211c14d3f11725ea68797a156f2559eb6f8086880d304`, corresponding to `paper/spectral_cost_adelic_divisibility.typ` at tag `spectral-cost-adelic-divisibility-v1.0.2`); re-running `formalgen/run_formalgen_suite.py` refreshes `source_sha256` to the `v1.1.0` source digest without changing any Lean declaration or contract verdict.
 
 ### B.2 Regenerate Oracle A Computational Suite (`FLINT/Arb` 80 dps + `HiGHS`)
 
@@ -88,7 +88,7 @@ Writes `artifacts/oracle_a_results.json`.
 
 ```bash
 python3 experiments/make_figures.py
-typst compile paper/spectral_cost_adelic_divisibility.typ paper/spectral_cost_adelic_divisibility.pdf
+typst compile --creation-timestamp 1797379200 paper/spectral_cost_adelic_divisibility.typ paper/spectral_cost_adelic_divisibility.pdf
 ```
 
-Outputs `paper/figures/fig1..fig4.{pdf,png}` and `paper/spectral_cost_adelic_divisibility.pdf` (26 pages, US Letter; note that fresh Typst compiles match extracted text while PDF metadata timestamps can differ).
+Outputs `paper/figures/fig1..fig4.{pdf,png}` and `paper/spectral_cost_adelic_divisibility.pdf` (27 pages, US Letter; passing `--creation-timestamp 1797379200` with Typst `0.15.1` reproduces the locked `v1.1.0` SHA-256 `e6ddfeab8c22fb9183e1f758372e508c19ebf201af10f20b04553216670890e4`).
