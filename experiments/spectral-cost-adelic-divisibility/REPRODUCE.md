@@ -18,7 +18,7 @@ If unpacking the Zenodo release archive (`spectral-cost-adelic-divisibility-v1.1
 
 ---
 
-## Part A — Offline Integrity & Independent Verification (A.1–A.2 Read-Only; A.3 Rewrites Oracle B Receipt)
+## Part A — Offline Integrity & Independent Verification (A.1–A.2 Preserve Archived Artifacts; A.3 Rewrites Oracle B Receipt)
 
 ### A.1 Cryptographic Manifest Check
 
