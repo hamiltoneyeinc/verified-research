@@ -1,7 +1,11 @@
 # Verification & Internal Cross-Family Audit Record
 
-- **Manuscript:** `paper/spectral_cost_adelic_divisibility.pdf` (26 pages, US Letter, 0 compiler warnings)
-- **Locked PDF SHA-256:** `5712d5eec66c5570f83b01bf4398c15ef1ac0e1c5bd3496486efd0007aaefe18`
+## Historical `v1.0.2` Release Record (2026-12-14)
+
+*(The table below records the locked `v1.0.2` verification and audit baseline. All Lean 4.33.1 proofs, FormalGen Lean 4.12.0 contracts/receipts, and Oracle A/B computational artifacts are carried forward unchanged into `v1.1.0`, which revises manuscript presentation and figures only; see `README.md` for the `v1.1.0` PDF SHA-256 and DOI `10.5281/zenodo.25330535`.)*
+
+- **Historical `v1.0.2` Manuscript:** `paper/spectral_cost_adelic_divisibility.pdf` at tag `spectral-cost-adelic-divisibility-v1.0.2` (26 pages, US Letter, 0 compiler warnings)
+- **Locked `v1.0.2` PDF SHA-256:** `5712d5eec66c5570f83b01bf4398c15ef1ac0e1c5bd3496486efd0007aaefe18`
 - **Zenodo DOI (`v1.0.2`):** `10.5281/zenodo.25178503` (evergreen concept DOI: `10.5281/zenodo.25177524`)
 - **Date:** 2026-12-14
 
@@ -10,7 +14,7 @@
 | Layer | Independent Tooling | Outcome | Evidence Artifact |
 |---|---|---|---|
 | Analytic & Number-Theoretic Core | Lean 4 `v4.33.1`, Mathlib `v4.33.1`, `lake env leanchecker` | **PASS** — 213 public theorems/lemmas (+ 11 private helpers), standard axioms `{propext, Classical.choice, Quot.sound}` only, zero `sorry` | `artifacts/lean_verification_receipt.json` |
-| Compositional Contract Crossover | Upstream FormalGen ([`lamm-mit/FormalGen`](https://github.com/lamm-mit/FormalGen), commit `84c9d2a`), Lean `v4.12.0`, `Z3` | **PASS** — 245 audited declarations across 3 `StaticFamily` certificates matching `paper/spectral_cost_adelic_divisibility.typ` (`source_sha256` 3/3 matched), standard axioms only; 12/12 mutation detections (0 false accepts) | `artifacts/formalgen_suite_results.json` |
+| Compositional Contract Crossover | Upstream FormalGen ([`lamm-mit/FormalGen`](https://github.com/lamm-mit/FormalGen), commit `84c9d2a`), Lean `v4.12.0`, `Z3` | **PASS** — 245 audited declarations across 3 `StaticFamily` certificates matching the serialized source bundle of locked `v1.0.2` `paper/spectral_cost_adelic_divisibility.typ` (`source_sha256` `f206dcb1...` 3/3 matched), standard axioms only; 12/12 mutation detections (0 false accepts) | `artifacts/formalgen_suite_results.json` |
 | Primary Numerical & Exact Sweep Suite | Oracle A (`python-flint` 80-digit Arb, `HiGHS 1.16.0`, exact `Fraction`) | **PASS** — full-period sweeps on all Variant A ($T \le 512$), Variant B ($T \le 24$), and 92 reconstructed LP primals ($L \in \{60, 120\}$); outward-rounded pure-Arb dual gaps $\le 8.57\times 10^{-9}$ ($\mathcal{E}_B$) and $\le 3.46\times 10^{-8}$ ($\mathcal{E}_K$, $\Sigma(60)=261, \Sigma(120)=602$) | `artifacts/oracle_a_results.json` |
 | Independent Cross-Verification | Oracle B (`PARI/GP`, `mpmath` 80 dps, `Z3 QF_LRA`) | **PASS (6/6 categories, 0 discrepancies)** — 26 archived certs (592,161 exact breakpoints + 400 tail probes), 462 SMT intervals + 13 truncated-integral LP duals, 50 zeros, Cor. 4 valuations, 16-variable $N_8$ `UNSAT` | `artifacts/oracle_b_verification.json` |
 

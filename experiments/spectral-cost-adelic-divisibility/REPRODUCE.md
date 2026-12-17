@@ -18,7 +18,7 @@ If unpacking the Zenodo release archive (`spectral-cost-adelic-divisibility-v1.1
 
 ---
 
-## Part A — Offline Integrity & Independent Verification (Does Not Overwrite Artifacts)
+## Part A — Offline Integrity & Independent Verification (A.1–A.2 Read-Only; A.3 Rewrites Oracle B Receipt)
 
 ### A.1 Cryptographic Manifest Check
 
@@ -55,7 +55,7 @@ Requires Python 3.12+ with `mpmath`, `z3-solver`, and `PARI/GP` (`gp` on `PATH`)
 python3 verifiers/oracle_b_verify.py
 ```
 
-Audits the archived `artifacts/oracle_a_results.json` across six independent categories (Möbius variation $V(T)$, 26 archived rational certificates across 592,161 exact breakpoints + 400 tail probes, 462 `Z3 QF_LRA` majorization intervals + 13 truncated-integral LP dual relaxations, 50 Riemann zeros + `PARI/GP` cross-check on the first 10, Corollary 4 exact $p$-adic valuations, and planted-zero slopes + 16-variable $N_8$ `UNSAT`). Expected output: exit code `0`, `all_checks_passed=true`, `disagreements_count=0` in `artifacts/oracle_b_verification.json`.
+Audits the archived `artifacts/oracle_a_results.json` across six independent categories (Möbius variation $V(T)$, 26 archived rational certificates across 592,161 exact breakpoints + 400 tail probes, 462 `Z3 QF_LRA` majorization intervals + 13 truncated-integral LP dual relaxations, 50 Riemann zeros + `PARI/GP` cross-check on the first 10, Corollary 4 exact $p$-adic valuations, and planted-zero slopes + 16-variable $N_8$ `UNSAT`). Expected output: exit code `0`, `all_checks_passed=true`, `disagreements_count=0`. **Note:** `verifiers/oracle_b_verify.py` atomically overwrites `artifacts/oracle_b_verification.json` on every run (even if a check fails); if you want to keep the locked archive directory untouched, run this step in a disposable copy.
 
 ---
 
@@ -74,7 +74,7 @@ git -C /tmp/FormalGen checkout 84c9d2a
 FORMALGEN_ROOT=/tmp/FormalGen python3 formalgen/run_formalgen_suite.py
 ```
 
-Verifies all three `StaticFamily` certificates against the current `paper/spectral_cost_adelic_divisibility.typ` (`90 + 40 + 115 = 245` kernel-audited Lean `v4.12.0` declarations), runs auxiliary `Z3 QF_LRA` interface checks, and runs the 12-fault heterogeneous mutation benchmark (`12/12` detections, `0` false accepts), writing `artifacts/formalgen_suite_results.json`. Note that the archived `v1.1.0` FormalGen receipts preserve the locked `v1.0.2` verification outputs (`source_sha256` `c4aefe8c34e24e2aed7211c14d3f11725ea68797a156f2559eb6f8086880d304`, corresponding to `paper/spectral_cost_adelic_divisibility.typ` at tag `spectral-cost-adelic-divisibility-v1.0.2`); re-running `formalgen/run_formalgen_suite.py` refreshes `source_sha256` to the `v1.1.0` source digest without changing any Lean declaration or contract verdict.
+Verifies all three `StaticFamily` certificates against the current `paper/spectral_cost_adelic_divisibility.typ` (`90 + 40 + 115 = 245` kernel-audited Lean `v4.12.0` declarations), runs auxiliary `Z3 QF_LRA` interface checks, and runs the 12-fault heterogeneous mutation benchmark (`12/12` detections, `0` false accepts). **Note:** Running `formalgen/run_formalgen_suite.py` overwrites `artifacts/formalgen_suite_results.json` (which `experiments/make_figures.py` reads) and the `verification.json` receipts under `formalgen/`; run it in a disposable copy if you wish to preserve the archived `v1.1.0` deliverables byte-for-byte. The archived `v1.1.0` FormalGen receipts preserve the locked `v1.0.2` verification outputs, whose top-level `source_sha256` (`f206dcb1837024e258f65faaac5a313268b8c8644e7953d3658b4bfa0f10eb4e`) is the SHA-256 of the serialized FormalGen source bundle built from the locked `v1.0.2` manuscript `paper/spectral_cost_adelic_divisibility.typ` (file SHA-256 `c4aefe8c34e24e2aed7211c14d3f11725ea68797a156f2559eb6f8086880d304` at tag `spectral-cost-adelic-divisibility-v1.0.2`); re-running the suite against `v1.1.0` refreshes that serialized source-bundle hash against the `v1.1.0` manuscript and is expected to leave all Lean contract verdicts unchanged.
 
 ### B.2 Regenerate Oracle A Computational Suite (`FLINT/Arb` 80 dps + `HiGHS`)
 
@@ -88,7 +88,7 @@ Writes `artifacts/oracle_a_results.json`.
 
 ```bash
 python3 experiments/make_figures.py
-typst compile --creation-timestamp 1797379200 paper/spectral_cost_adelic_divisibility.typ paper/spectral_cost_adelic_divisibility.pdf
+typst compile --creation-timestamp 1797465600 paper/spectral_cost_adelic_divisibility.typ paper/spectral_cost_adelic_divisibility.pdf
 ```
 
-Outputs `paper/figures/fig1..fig4.{pdf,png}` and `paper/spectral_cost_adelic_divisibility.pdf` (27 pages, US Letter; passing `--creation-timestamp 1797379200` with Typst `0.15.1` reproduces the locked `v1.1.0` SHA-256 `e6ddfeab8c22fb9183e1f758372e508c19ebf201af10f20b04553216670890e4`).
+Outputs `paper/figures/fig1..fig4.{pdf,png}` and `paper/spectral_cost_adelic_divisibility.pdf` (27 pages, US Letter; passing `--creation-timestamp 1797465600` with Typst `0.15.1` reproduces the locked `v1.1.0` SHA-256 recorded in `README.md` and `MANIFEST.sha256`).

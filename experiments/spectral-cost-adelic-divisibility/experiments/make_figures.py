@@ -8,7 +8,8 @@ Every plotted series is derived deterministically from:
 
 Figures are rendered at the exact manuscript text width (6.50 in on US Letter
 with 1.0 in margins) in pure sans-serif (Liberation Sans / DejaVu Sans) with
-all labels >= 8.5 pt and zero Type 3 or serif embedded fonts.
+8.5 pt base label/tick/legend typography (standard Matplotlib mathtext script
+scaling) and zero Type 3, STIX, or serif embedded fonts.
 """
 from __future__ import annotations
 
@@ -33,7 +34,13 @@ WIDTH = 6.50  # exact manuscript text width (US Letter 8.5 in - 2 * 1.0 in margi
 plt.rcParams.update({
     "font.family": "sans-serif",
     "font.sans-serif": ["Liberation Sans", "DejaVu Sans"],
-    "mathtext.fontset": "dejavusans",
+    "mathtext.fontset": "custom",
+    "mathtext.rm": "DejaVu Sans",
+    "mathtext.it": "DejaVu Sans:italic",
+    "mathtext.bf": "DejaVu Sans:bold",
+    "mathtext.sf": "DejaVu Sans",
+    "mathtext.cal": "DejaVu Sans:italic",
+    "mathtext.fallback": None,
     "font.size": 8.5,
     "axes.titlesize": 9.0,
     "axes.titlepad": 5.0,
@@ -134,7 +141,7 @@ def make_fig1(oa: dict) -> None:
     mant_g = math.ceil((max_gap / (10 ** exp_g)) * 10.0) / 10.0
     ax2.text(
         0.97, 0.96,
-        f"Max Arb gap (L = 120):\n" + rf"$\leq {mant_g:.1f}\times 10^{{{exp_g}}}$",
+        f"Max Arb duality gap\n(L = 120): " + rf"$\leq {mant_g:.1f}\times 10^{{{exp_g}}}$",
         transform=ax2.transAxes, fontsize=8.5, va="top", ha="right",
         bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#cccccc", alpha=0.95),
     )
@@ -293,7 +300,7 @@ def make_fig4(fg: dict) -> None:
              "Carry-repair donor (Thm 2B)\n" + r"$f_{\mathrm{carry\_repair}}$ (q = 2T, L = 2T²)" + "\nK ≤ 5V, B ≤ 10V · 40 decls (PASS)",
              "#FFF4E5", C_ORANGE)
     draw_box(5.45, 2.75, 4.45, 1.65,
-             "Child B: typed crossover graft\nReplace " + r"$f_{\mathrm{periodicity}}$" + " with\n" + r"$[f_{\mathrm{enter}}, f_{\mathrm{carry}}, f_{\mathrm{exit}}]$ · 115 decls (PASS)",
+             "Child B: typed crossover graft\nReplace " + r"$f_{\mathrm{periodicity}}$" + " with\n" + r"$[f_{\mathrm{enter}}, f_{\mathrm{carry\_repair}}, f_{\mathrm{exit}}]$ · 115 decls (PASS)",
              "#FDEEE7", C_VERM)
     draw_box(0.65, 0.25, 8.70, 1.65,
              "Shared suffix (O5–O6): contract upper-bound envelope\n" +
