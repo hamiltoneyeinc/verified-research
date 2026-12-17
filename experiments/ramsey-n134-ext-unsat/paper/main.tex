@@ -1,83 +1,371 @@
-\documentclass[11pt]{article}
+\documentclass[11pt,letterpaper]{article}
+
+% Build from paper/ with SOURCE_DATE_EPOCH=1797465600 (2026-12-17 00:00 UTC):
+%   pdflatex main && bibtex main && pdflatex main && pdflatex main
+
 \usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
 \usepackage{lmodern}
-\usepackage[margin=1in]{geometry}
+\usepackage[letterpaper,margin=1in,headheight=14pt]{geometry}
+\usepackage{microtype}
 \usepackage{amsmath,amssymb,amsthm}
+\usepackage{array}
 \usepackage{booktabs}
 \usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[font=footnotesize,labelfont=bf,skip=6pt]{caption}
+\usepackage{fancyhdr}
+\usepackage[round,authoryear]{natbib}
+\PassOptionsToPackage{hyphens}{url}
 \usepackage{hyperref}
+
+\definecolor{linkblue}{HTML}{0071BC}
 \hypersetup{
+  colorlinks=true,
+  linkcolor=linkblue,
+  citecolor=linkblue,
+  urlcolor=linkblue,
   pdftitle={A Machine-Checked One-Vertex Non-Extendability Certificate for Cremer's 134-Vertex R(6,8) Graph},
-  pdfauthor={Christopher Hamilton}
+  pdfauthor={Christopher Hamilton},
+  pdfsubject={Version 1.2.0, DOI 10.5281/zenodo.25334746},
+  pdfkeywords={Ramsey numbers, graph coloring, propositional satisfiability, LRAT, Lean 4}
 }
-\usepackage{microtype}
-\emergencystretch=2em
-\sloppy
+\ifdefined\pdftrailerid\pdftrailerid{ramsey-n134-ext-unsat-v1.2.0}\fi
+
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\Gc}{G_{134}}
+\newcommand{\vnew}{v^{\star}}
 
 \newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small One-Vertex Non-Extendability for $R(6,8)$}
+\fancyhead[R]{\small Hamilton (2026), v1.2.0}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\emergencystretch=2em
+\widowpenalty=10000
+\clubpenalty=10000
 
 \title{A Machine-Checked One-Vertex Non-Extendability Certificate for Cremer's 134-Vertex $R(6,8)$ Graph}
-\author{Christopher Hamilton, O.D.\\
+
+\author{Christopher Hamilton\\
 \small Independent Researcher\\
-\small \texttt{christopherhamiltonresearch@gmail.com}}
-\date{November 28, 2026}
+\small ORCID: \href{https://orcid.org/0009-0007-5367-8615}{0009-0007-5367-8615}\\
+\small \href{mailto:christopherhamiltonresearch@gmail.com}{christopherhamiltonresearch@gmail.com}}
+
+\date{December 17, 2026 (v1.2.0; first released November 28, 2026)\\[3pt]
+\small DOI: \href{https://doi.org/10.5281/zenodo.25334746}{10.5281/zenodo.25334746}}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Cremer (\texttt{arXiv:2610.12122}, 2026) established the Ramsey lower bound $R(6,8) \ge 135$ via an explicit 134-vertex red/blue edge coloring (\texttt{n134-gpt-6.1-sol.txt}, 3,913 red edges). A natural first attempt to prove $R(6,8) \ge 136$ is to append a 135th vertex to Cremer's graph while keeping all $\binom{134}{2}$ existing edges fixed. We encode exact one-vertex extendability as a 134-variable, 312,826-clause Boolean satisfiability formula (57,919 red-$K_5$ clauses and 254,907 blue-$K_7$ clauses), cross-check canonical clause-multiset equality on both the 133-vertex positive control (291,611 clauses) and the 134-vertex target using independent C++ and Python encoders, generate a 59.30\,MB canonical LRAT refutation with \texttt{CaDiCaL 3.1.0} formally verified as \texttt{s VERIFIED UNSAT} by HOL4/CakeML \texttt{cake\_lpr} (which rejects both the satisfiable 133-vertex control CNF and a 1-byte corrupted proof), and independently cross-solve both formulas with \texttt{kissat 4.0.4} (\texttt{UNSAT} on $n=134$; \texttt{SAT} on $n=133$, decoding the SAT model back into a 134-vertex witness verified valid under both \texttt{ramsey\_v1} and blind \texttt{ramsey\_v2} for end-to-end polarity confirmation). Thus, Cremer's fixed 134-vertex coloring admits no one-vertex extension avoiding red $K_6$ and blue $K_8$. This is strictly a fixed-edge non-extendability result, not an upper bound on $R(6,8)$.
+Cremer's 134-vertex coloring proves the Ramsey lower bound $R(6,8) \ge 135$. Appending one vertex while keeping every existing edge is the most direct way to look for a coloring that would prove $R(6,8) \ge 136$. This paper shows that the attempt fails for Cremer's graph. The possible colors of the 134 new edges are encoded as a Boolean formula with 134 variables and 312,826 clauses, one for each of the 57,919 red $K_5$ and 254,907 blue $K_7$ in the graph. CaDiCaL 3.1.0 refutes the formula with a 59.3 MB LRAT proof, and the formally verified checker \texttt{cake\_lpr} accepts that proof. Two encoders produce the same clauses, and kissat 4.0.4 also reports the formula unsatisfiable. As a positive control, the same encoding applied to the first 133 vertices is satisfiable, and its solution decodes to a valid 134-vertex coloring. A Lean 4 package without external dependencies proves that the graph has no red $K_6$ and no blue $K_8$, and that unsatisfiability of a formula built from red $K_5$ and blue $K_7$ clauses excludes every one-vertex extension. Programs outside Lean check the link between the formula file and the Lean statement. The result concerns one fixed graph. It is not an upper bound on $R(6,8)$, and colorings that change internal edges or use another construction remain open.
 \end{abstract}
 
-\noindent\textbf{Distribution license.} Code and verifiers: MIT License. Proof certificate and note: CC-BY-4.0. Cremer's input graph \texttt{n134-gpt-6.1-sol.txt} is redistributed under its upstream CC-BY-4.0 license \cite{cremer2026}.
+\section{Introduction}
+\label{sec:intro}
 
-\section{Exact One-Vertex Extension Encoding}
-Let $G = (V, E_R)$ be a 2-coloring of $K_n$ with vertex set $V = \{0,\dots,n-1\}$, red edge set $E_R$, and blue edge set $E_B = \binom{V}{2} \setminus E_R$, having neither a red $K_s$ nor a blue $K_t$. Appending a new vertex $v^\star$ with fixed $G$ is represented by Boolean variables $x_0, \dots, x_{n-1}$, where $x_i = \mathrm{true}$ denotes a red edge $\{v^\star, i\}$ and $x_i = \mathrm{false}$ denotes a blue edge $\{v^\star, i\}$. The extended graph $G + \{v^\star\}$ is $(K_s, K_t)$-free if and only if every $(s-1)$-clique in $E_R$ has at least one blue edge to $v^\star$ and every $(t-1)$-clique in $E_B$ has at least one red edge to $v^\star$:
+The Ramsey number $R(s,t)$ is the smallest $n$ such that every red/blue coloring of the edges of $K_n$ contains a red $K_s$ or a blue $K_t$. Revision 18 of the dynamic survey of \citet{radziszowski2026} lists $134 \le R(6,8) \le 423$. \citet{cremer2026} then raised the lower bound to 135 with an explicit coloring of $K_{134}$ that has no red $K_6$ and no blue $K_8$. The present paper calls this coloring $\Gc$. It has 3,913 red and 4,998 blue edges, and its red degrees range from 36 to 65 (Figure~\ref{fig:graph}a).
+
+The natural next question is whether one more vertex fits. If the 134 edges from a new vertex to $\Gc$ could be colored without creating a red $K_6$ or a blue $K_8$, then $R(6,8) \ge 136$ would follow at once. There are $2^{134}$ ways to color these edges. This paper proves that none of them works.
+
+The proof is computational, so most of the paper concerns what has been checked and by which program. A SAT solver refutes an exact encoding of the question, a formally verified checker validates the refutation, and a Lean~4 package \citep{demoura2021lean4} proves both the validity of $\Gc$ and the step from the formula to the graph statement. Section~\ref{sec:trust} lists the links that remain outside Lean.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_graph_and_clause_loads.pdf}
+\caption{Vertex 133 lies in fewer red $K_5$ and more blue $K_7$ than the average vertex. (a)~Adjacency matrix of Cremer's coloring. Diagonal bands appear where consecutive rows are shifts of one another. (b,~c)~Number of clauses that contain each vertex, against its red degree. The mean over vertices is about 2,161 red and 13,316 blue clauses. The ringed vertex 133 lies in 410 red and 20,805 blue clauses, and the positive control withholds it.}
+\label{fig:graph}
+\end{figure}
+
+\section{Extension Encoding}
+\label{sec:encoding}
+
+Let $G$ be a red/blue coloring of $K_n$ on $V = \{0, \dots, n-1\}$ with no red $K_s$ and no blue $K_t$. A \emph{one-vertex extension} of $G$ adds a vertex $\vnew$, keeps every edge color of $G$, and colors the $n$ edges at $\vnew$ so that the result still has no red $K_s$ and no blue $K_t$. The Boolean variable $x_i$ is true if the edge $\{\vnew, i\}$ is red and false if it is blue. Define
 \begin{equation}
   \Phi(G; s, t) =
-  \left(\bigwedge_{\substack{C \subseteq V,\ |C|=s-1 \\ C \text{ red clique in } G}} \bigvee_{i \in C} \neg x_i\right)
+  \Biggl(\,\bigwedge_{\substack{C \subseteq V,\ |C| = s-1 \\ C \text{ red clique in } G}} \ \bigvee_{i \in C} \neg x_i\Biggr)
   \;\wedge\;
-  \left(\bigwedge_{\substack{C \subseteq V,\ |C|=t-1 \\ C \text{ blue clique in } G}} \bigvee_{i \in C} x_i\right).
+  \Biggl(\,\bigwedge_{\substack{C \subseteq V,\ |C| = t-1 \\ C \text{ blue clique in } G}} \ \bigvee_{i \in C} x_i\Biggr).
+  \label{eq:phi}
 \end{equation}
 
-\section{Theorem, Controls, and Machine-Checked Verification}
-\begin{theorem}
-Let $G_{134}$ denote Cremer's 134-vertex $(K_6, K_8)$-free graph \texttt{R6\_8/n134-gpt-6.1-sol.txt} \cite{cremer2026} (3,913 red edges; SHA-256 \texttt{8ef378ad4d66478c33939e438d3a6457}\allowbreak\texttt{2ec2cf7d1647ae29d3568817fedfc982}). There is no 2-coloring of the 134 edges incident to a 135th vertex $v^\star$ such that $G_{134} + \{v^\star\}$ (with all edges of $G_{134}$ fixed) contains neither a red $K_6$ nor a blue $K_8$.
-\end{theorem}
+\begin{proposition}
+\label{prop:exact}
+The formula $\Phi(G; s, t)$ is satisfiable if and only if $G$ has a one-vertex extension.
+\end{proposition}
 
-\begin{table}[htbp]
+\begin{proof}
+An assignment $x$ is the same as a coloring of the edges at $\vnew$. Suppose that this coloring creates a red $K_s$. Since $G$ has none, the red $K_s$ contains $\vnew$, and its other $s-1$ vertices form a red clique $C$ in $G$ with $x_i$ true for all $i \in C$. The clause of $C$ is therefore false. Conversely, a false red clause gives a red clique $C$ of size $s-1$ whose edges to $\vnew$ are all red, and $C \cup \{\vnew\}$ is a red $K_s$. The same argument with the colors exchanged covers blue $K_t$.
+\end{proof}
+
+For $R(6,8)$ the clauses come from the red $K_5$ and the blue $K_7$. Table~\ref{tab:cnf} gives the two formulas used here. The target formula asks for a 135th vertex. The control formula withholds vertex 133 and asks for a 134th vertex to extend the remaining 133. It must be satisfiable, because vertex 133 itself is a solution.
+
+\begin{table}[!htbp]
 \centering
-\caption{Exact CNF statistics, positive/negative controls, and \texttt{cake\_lpr} proof verification.}
-\label{tab:ramsey}
 \footnotesize
-\resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}lrrrrl@{}}
 \toprule
-Instance / Control & Vars & Red $K_5$ Cl. & Blue $K_7$ Cl. & Total Cl. & Verified Outcome \\
+Formula & Variables & Red $K_5$ clauses & Blue $K_7$ clauses & All clauses & Verdict \\
 \midrule
-Positive control ($G_{134} \setminus \{133\} \to 134$) & 133 & 57,509 & 234,102 & 291,611 & \texttt{SAT} (\texttt{CaDiCaL} + \texttt{kissat}); decoded $V_1 = V_2$ valid \\
-Negative control ($G_{134}$ + planted $K_6$) & --- & --- & --- & --- & Rejected by $V_1$ and blind $V_2$ \\
-\textbf{Live theorem ($G_{134} \to 135$)} & \textbf{134} & \textbf{57,919} & \textbf{254,907} & \textbf{312,826} & \textbf{\texttt{cake\_lpr}: \texttt{s VERIFIED UNSAT}; \texttt{kissat} \texttt{UNSAT}} \\
-Wrong-CNF \& corrupted-LRAT controls & 133/134 & --- & --- & --- & Both rejected by \texttt{cake\_lpr} \\
+Control, 133 vertices & 133 & 57,509 & 234,102 & 291,611 & Satisfiable \\
+Target, 134 vertices & 134 & 57,919 & 254,907 & 312,826 & Unsatisfiable \\
+\addlinespace
+Difference, vertex 133 & 1 & 410 & 20,805 & 21,215 & n/a \\
 \bottomrule
-\end{tabular}%
-}
+\end{tabular}
+\caption{Restoring vertex 133 adds one variable and 21,215 clauses, and the verdict changes from satisfiable to unsatisfiable. The last row counts the target clauses that contain vertex 133. The control consists of exactly the other target clauses.}
+\label{tab:cnf}
 \end{table}
 
-\paragraph{Verification chain.}
-\begin{enumerate}
-  \item \textbf{Graph validity:} Both independent clique verifiers (\texttt{ramsey\_v1.py} and blind \texttt{ramsey\_v2.py}) confirm $G_{134}$ has 0 red $K_6$ and 0 blue $K_8$, accept the recovered 134-vertex control witness, and reject a planted-$K_6$ tamper control.
-  \item \textbf{Encoder independence:} Both \texttt{encode\_n134\_ext.cpp} and an independent Python bitmask clique enumerator generate identical canonical clause multisets on both $n=133$ (291,611 clauses, CNF SHA-256 \texttt{5b27b00983d68f671e49803fd4919fcb}\allowbreak\texttt{538bace6ecb522a909fac8b879ea201e}) and $n=134$ (57,919 red-$K_5$ + 254,907 blue-$K_7$ = 312,826 clauses, CNF SHA-256 \texttt{3bfc4b7ceacf06a58b3a86789abf7bc0}\allowbreak\texttt{fc019524f43a286de8d6c3febb9c4fe7}).
-  \item \textbf{Formally verified proof checking and independent cross-solve:} \texttt{CaDiCaL 3.1.0} (\texttt{--lrat --binary=false}) emits a 59,300,872-byte canonical LRAT certificate (SHA-256 \texttt{65d614252a72401518a60f5210c4780b}\allowbreak\texttt{45d04bf6e94fc50c10335cfd4b961636}), which HOL4/CakeML \texttt{cake\_lpr} \cite{tan2023} verifies as \texttt{s VERIFIED UNSAT} while rejecting both the satisfiable $n=133$ control CNF and a 1-byte corrupted proof. Independently, \texttt{kissat 4.0.4} returns \texttt{UNSAT} (\texttt{rc=20}) on $n=134$ and \texttt{SAT} (\texttt{rc=10}) on $n=133$; decoding \texttt{kissat}'s SAT model and appending vertex 134 yields a valid 134-vertex $(K_6, K_8)$-free graph confirmed by both $V_1$ and blind $V_2$ (end-to-end clause-polarity check).
-\end{enumerate}
+\section{Main Result}
+\label{sec:result}
 
-\noindent\textbf{Trusted computing base.} \texttt{cake\_lpr} formally proves that the DIMACS CNF formula is unsatisfiable; the correspondence between that CNF and the graph-theoretic non-extendability statement rests on the two independently implemented encoders (\texttt{encode\_n134\_ext.cpp} and \texttt{encode\_n134\_ext\_ref.py}) plus the positive SAT and negative planted-$K_6$ controls.
+\begin{theorem}
+\label{thm:main}
+Let $\Gc$ be Cremer's 134-vertex coloring with no red $K_6$ and no blue $K_8$, given by the file \path{R6_8/n134-gpt-6.1-sol.txt} with 3,913 red edges and the SHA-256 digest in Table~\ref{tab:digests}. There is no 2-coloring of the 134 edges incident to a 135th vertex $\vnew$ such that $\Gc + \{\vnew\}$, with all edges of $\Gc$ fixed, contains neither a red $K_6$ nor a blue $K_8$.
+\end{theorem}
 
-\noindent\textbf{Implication for search.} Any effort to improve $R(6,8) \ge 135$ \cite{radziszowski2026} using Cremer's witness must modify internal edges of $G_{134}$ (multi-edge surgery) or search an independent 135-vertex construction.
+\begin{proof}
+The coloring $\Gc$ has no red $K_6$ and no blue $K_8$, which the Lean kernel and two clique-search programs confirm (Sections~\ref{sec:solver} and~\ref{sec:lean}). Proposition~\ref{prop:exact} with $s = 6$ and $t = 8$ reduces the claim to the unsatisfiability of $\Phi(\Gc; 6, 8)$. The LRAT proof described in Section~\ref{sec:solver} establishes it.
+\end{proof}
+
+Adding several vertices at once does not avoid the obstruction. If a larger coloring without a red $K_6$ or a blue $K_8$ contained $\Gc$ unchanged, then any one of its additional vertices would give a one-vertex extension. Hence no such coloring on 135 or more vertices contains $\Gc$.
+
+\textbf{Scope.} Theorem~\ref{thm:main} is strictly a fixed-edge statement about one graph. It is not an upper bound on $R(6,8)$. Multi-edge surgery on $\Gc$ and independent constructions on 135 vertices remain open, and the theorem says nothing about other colorings of $K_{134}$.
+
+\section{Solver Verification}
+\label{sec:solver}
+
+\textbf{Refutation.} CaDiCaL 3.1.0 \citep{biere2024cadical} solves the target formula with the options \path{--lrat} and \path{--binary=false}. It exits with code 20 and writes an LRAT proof \citep{cruz2017efficient} of 59,300,872 bytes. The checker \texttt{cake\_lpr} is verified in HOL4 and CakeML down to its machine code \citep{tan2021cakelpr, tan2023}. It accepts the proof with exit code 0 and the output \texttt{s VERIFIED UNSAT}. CaDiCaL therefore does not need to be trusted.
+
+\textbf{Encoders.} The C++ program \path{src/encode_n134_ext.cpp} writes both formulas. The script \path{verify_all.py} contains a separate Python enumerator and compares the sorted clause multisets. They agree on all 291,611 control clauses and all 312,826 target clauses. Both programs extend cliques in increasing vertex order, so the comparison tests the implementation and not the method.
+
+\textbf{Controls.} Table~\ref{tab:controls} lists every check with its recorded outcome. The positive control tests the polarity of the clauses from end to end: the kissat solution of the control formula becomes the last row of a 134-vertex coloring, which two clique-search programs then accept. One program, \path{ramsey_v1.py}, was written by Codex. The other, \path{ramsey_v2.py}, was written by Claude Opus 5.5 without sight of the first. The archived solution \path{n133_control_recovered.txt} differs from $\Gc$ in four edges, which join vertex 133 to vertices 20, 61, 86, and 107 and change from red to blue. The negative control \path{n134_planted_k6.txt} recolors eight blue edges on vertices 0 to 5 to form a red $K_6$.
+
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\begin{tabular}{@{}P{112pt}P{136pt}P{134pt}l@{}}
+\toprule
+Check & Input & Recorded outcome & Replayed \\
+\midrule
+Graph validity & $\Gc$ & Both clique programs accept & Yes \\
+Positive graph control & Recovered 134-vertex coloring & Both clique programs accept & Yes \\
+Negative graph control & $\Gc$ with a planted red $K_6$ & Both clique programs reject & Yes \\
+\addlinespace
+Encoder comparison & Control and target formulas & Clause multisets are equal & Yes \\
+\addlinespace
+Proof check & Target formula, LRAT proof & \texttt{s VERIFIED UNSAT} & Yes \\
+Wrong-formula control & Control formula, LRAT proof & \texttt{cake\_lpr} rejects & Yes \\
+Corrupted-proof control & Target formula, one byte changed & \texttt{cake\_lpr} rejects & Yes \\
+\addlinespace
+Second solver, target & Target formula & kissat: unsatisfiable (code 20) & Yes \\
+Second solver, control & Control formula & kissat: satisfiable (code 10); decoded coloring accepted & Yes \\
+\addlinespace
+Binary LRAT proof & Target formula, separate run & \texttt{cake\_lpr} accepts in 1.55 s & No \\
+DRAT proof & Target formula, separate run & \texttt{drat-trim} accepts & No \\
+\bottomrule
+\end{tabular}
+\caption{All positive checks pass and all three negative controls are rejected. The outcomes are those recorded in the archived audit file and in the proof transcript of November 28, 2026. The last column states whether \texttt{verify\_all.py} repeats the check when it receives the LRAT proof, \texttt{cake\_lpr}, and kissat.}
+\label{tab:controls}
+\end{table}
+
+Two limits apply to these controls. The corrupted proof has all eight bits of its middle byte flipped, which turns an ASCII character into a non-ASCII byte. Its rejection can occur during parsing and does not by itself show that a false inference is caught. The kissat verdict \citep{biere2024kissat} is a second opinion without a checked proof. The separate DRAT proof is accepted by \texttt{drat-trim} \citep{wetzler2014}.
+
+\section{Lean Verification}
+\label{sec:lean}
+
+The directory \path{lean/} holds a Lean~4.33.1 package that imports only \texttt{Init} and \texttt{Std}. It contains no \texttt{sorry}, no \texttt{native\_decide}, and no added axiom. Table~\ref{tab:lean} lists its 11 audited theorems. Three use only \texttt{propext}, three also use \texttt{Quot.sound}, and five use \texttt{Classical.choice} as well.
+
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\begin{tabular}{@{}lP{66pt}P{148pt}l@{}}
+\toprule
+Theorem & Source & Content & Axioms \\
+\midrule
+\texttt{noUnorderedClique\_of\_noOrderedClique} & Defs:142 & No ordered $k$-clique implies no $k$-clique & P, Q \\
+\texttt{no\_oneVertexExt\_of\_cnf\_unsat} & Defs:279 & Formula-to-graph step for all $n$, $s$, $t$ & P, Q \\
+\addlinespace
+\texttt{checkCert\_sound} & CliqueCert:354 & A valid cover certificate excludes a $k$-clique & P, C, Q \\
+\texttt{checkBranchChunk\_sound} & CliqueCert:401 & The same for one module of root branches & P, C, Q \\
+\addlinespace
+\texttt{cremer\_masks\_valid} & CremerGraph:17 & Red masks are symmetric and loopless & P \\
+\texttt{cremer\_blue\_complement} & CremerGraph:18 & Blue masks are the complement & P \\
+\texttt{cremer\_red\_edges\_eq\_3913} & CremerGraph:24 & $\Gc$ has 3,913 red edges & P \\
+\addlinespace
+\texttt{cremer\_no\_red\_k6} & Root:78 & $\Gc$ has no red $K_6$ & P, C, Q \\
+\texttt{cremer\_no\_blue\_k8} & Root:90 & $\Gc$ has no blue $K_8$ & P, C, Q \\
+\texttt{ramsey\_6\_8\_gt\_134} & Root:121 & $\Gc$ witnesses $R(6,8) > 134$ & P, C, Q \\
+\texttt{cremer\_no\_oneVertexExt\_of\_cnf\_unsat} & Root:127 & Formula-to-graph step for $\Gc$ & P, Q \\
+\bottomrule
+\end{tabular}
+\caption{The Lean package proves the validity of Cremer's coloring and the step from the formula to the graph statement. Axioms are P (\texttt{propext}), Q (\texttt{Quot.sound}), and C (\texttt{Classical.choice}), as recorded in \texttt{AXIOM\_AUDIT.txt}. Sources give file and line. Root is \texttt{RamseyN134Certs.lean}, and the other files are in the folder \texttt{RamseyN134Certs}.}
+\label{tab:lean}
+\end{table}
+
+\textbf{Cover certificates.} To show that a vertex set $S$ contains no $k$-clique, a certificate lists at most $k-1$ independent sets and a sequence of branch vertices that together cover $S$. A clique meets each independent set at most once, so a $k$-clique in $S$ must contain a branch vertex. For each branch vertex $u$ in turn, the checker removes $u$ and requires a certificate that the remaining neighbors of $u$ contain no $(k-1)$-clique. This is the pruning rule of coloring-based clique search \citep{tomita2003, sansegundo2011} in the form of a proof object. At the root, five sets cover 35 vertices in the red case and leave 99 branches. Seven sets cover 34 vertices in the blue case and leave 100 branches. The certificates have 23,981 cover nodes in 23 modules (Figure~\ref{fig:cover}), and the kernel evaluates every module by \texttt{rfl}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_cover_modules.pdf}
+\caption{The cover certificates split into 23 modules of at most 1,533 nodes each. Numbers above the bars give the root branches per module, 99 in total for the red case~(a) and 100 for the blue case~(b). The last module of each color holds the most root branches but not the most nodes.}
+\label{fig:cover}
+\end{figure}
+
+\textbf{Formula-to-graph step.} The theorem \path{cremer_no_oneVertexExt_of_cnf_unsat} takes a formula $F$ and two hypotheses. The first, \texttt{hclauses}, states that every clause of $F$ is the negative clause of a red $K_5$ or the positive clause of a blue $K_7$ of $\Gc$. The second, \texttt{hunsat}, states that $F$ is unsatisfiable. The conclusion is that $\Gc$ has no one-vertex extension. The proof needs only one direction of Proposition~\ref{prop:exact}: an extension satisfies every such clause.
+
+\section{Trust Boundary}
+\label{sec:trust}
+
+The Lean theorem does not require $F$ to contain all clauses of $\Phi(\Gc; 6, 8)$. A missing clause only makes the formula easier to satisfy, so an unsatisfiable subset would still prove Theorem~\ref{thm:main}. The encoding error that could invalidate the theorem is a clause that does not come from a clique. Table~\ref{tab:trust} separates the links that the Lean kernel checks from those that rest on other programs.
+
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\begin{tabular}{@{}P{182pt}P{212pt}l@{}}
+\toprule
+Link & Evidence & In Lean \\
+\midrule
+$\Gc$ has 3,913 red edges, no red $K_6$, and no blue $K_8$ & Kernel proof; two clique-search programs & Yes \\
+\addlinespace
+If the clique clauses are unsatisfiable, no extension exists & Kernel proof; Proposition~\ref{prop:exact} & Yes \\
+\addlinespace
+The Lean masks equal the distributed graph file & \texttt{make\_figures.py} compares all 134 rows in both colors & No \\
+\addlinespace
+Each clause comes from a red $K_5$ or a blue $K_7$ & Two encoders; \texttt{make\_figures.py} tests each clause against the matrix & No \\
+\addlinespace
+The target formula is unsatisfiable & \texttt{cake\_lpr} on the LRAT proof & No \\
+\bottomrule
+\end{tabular}
+\caption{Lean checks the graph and the logic, and external programs check the files and the refutation. The two hypotheses of the Lean theorem correspond to the last two rows.}
+\label{tab:trust}
+\end{table}
+
+The formula file is not loaded in Lean, and the \texttt{cake\_lpr} verdict is not imported into Lean. The final combination of these facts is the argument in Section~\ref{sec:result}. The archive also does not pin a version or binary digest of \texttt{cake\_lpr}, so a reader who repeats the check should build the checker from its published source.
+
+\section{Reproducibility}
+\label{sec:repro}
+
+The commands below run from the experiment directory. They need Python 3.10 or later and \texttt{g++}. The figure script also needs matplotlib and the Liberation Sans and DejaVu Sans fonts. The LRAT proof is in the Zenodo deposit and not in the repository. The option \path{--graph-only} runs the graph and encoder checks without the proof.
+
+\noindent\begin{minipage}{\linewidth}
+{\footnotesize
+\begin{verbatim}
+sha256sum -c --strict SHA256SUMS
+python3 verify_all.py --graph-only
+python3 verify_all.py --lrat /path/to/n134_ext.lrat \
+    --cake-lpr /path/to/cake_lpr --kissat /path/to/kissat
+(cd lean && lake build && lake env lean AxiomAudit.lean)
+python3 paper/make_figures.py
+export SOURCE_DATE_EPOCH=1797465600
+(cd paper && pdflatex main && bibtex main && pdflatex main && pdflatex main)
+\end{verbatim}
+}
+\end{minipage}
+
+The script \path{verify_all.py} does not build the Lean package and does not replay the binary LRAT or DRAT proofs. The figure script rebuilds both formulas with the reference encoder \path{src/encode_n134_ext_ref.py} and stops if a count or digest differs from this paper. Table~\ref{tab:digests} gives the digests of all inputs and proofs.
+
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\begin{tabular}{@{}ll@{}}
+\toprule
+File & SHA-256 \\
+\midrule
+\texttt{n134-gpt-6.1-sol.txt} & \texttt{8ef378ad4d66478c33939e438d3a64572ec2cf7d1647ae29d3568817fedfc982} \\
+\texttt{n133\_control\_recovered.txt} & \texttt{2f9a895126851426075b205018171d2aef503e5da665eaf9b317c13e3126247e} \\
+\texttt{n134\_planted\_k6.txt} & \texttt{a0bd0b0e43d6fbe4ea4c77961bed57371f6798eae2a5ded2fe254b029419ecf5} \\
+\addlinespace
+\texttt{n133\_control.cnf} & \texttt{5b27b00983d68f671e49803fd4919fcb538bace6ecb522a909fac8b879ea201e} \\
+\texttt{n134\_ext.cnf} & \texttt{3bfc4b7ceacf06a58b3a86789abf7bc0fc019524f43a286de8d6c3febb9c4fe7} \\
+\addlinespace
+\texttt{n134\_ext.lrat} & \texttt{65d614252a72401518a60f5210c4780b45d04bf6e94fc50c10335cfd4b961636} \\
+\texttt{n134\_ext.blrat} & \texttt{07d60bc33af918d3f03692c46a11ea03086b0da43cec857fcc64892a3c624e6c} \\
+\texttt{n134\_ext.drat} & \texttt{09653e4bb3a435e146d9ba65aac4810c6c47a4367f0039ff1f6bcabbae8934cb} \\
+\bottomrule
+\end{tabular}
+\caption{One digest fixes each graph, formula, and proof. The three graphs are in \texttt{controls/}. The check script regenerates both formulas, and the target formula has 7,631,608 bytes. The LRAT proof (59,300,872 bytes) is archived on Zenodo. The binary LRAT proof (26,452,776 bytes) and the DRAT proof are recorded by digest only.}
+\label{tab:digests}
+\end{table}
+
+\section{Related Work}
+\label{sec:related}
+
+\textbf{Small Ramsey numbers.} The survey of \citet{radziszowski2026} collects the known values and bounds. The earlier bound $R(6,8) \ge 134$ is due to \citet{exoo2015}. Cremer starts from their coloring of $K_{133}$, adds a copy of one vertex, and repairs the resulting monochromatic cliques by local search that may recolor any edge \citep{cremer2026}. Theorem~\ref{thm:main} shows that a step from $\Gc$ to 135 vertices also needs at least one change to an existing edge.
+
+\textbf{Extending small colorings.} Computer proofs of Ramsey bounds often extend or glue families of smaller colorings. \citet{mckay1995} proved $R(4,5) = 25$ in this way, and \citet{gauthier2024} later gave a formal proof in HOL4. For $R(5,5)$, \citet{mckay1997} gave evidence that exactly 656 colorings of $K_{42}$ avoid a monochromatic $K_5$ and that none exists on 43 vertices. The present result is much narrower. It treats one coloring and makes no claim about the set of all valid colorings of $K_{134}$.
+
+\textbf{Checked SAT proofs.} Clausal proof formats let an independent program check a solver's unsatisfiability verdict \citep{wetzler2014, cruz2017efficient}. The checker \texttt{cake\_lpr} adds a formal proof of the checking program itself \citep{tan2021cakelpr, tan2023}. These tools establish a fact about a formula. The Lean theorem in Section~\ref{sec:lean} covers the remaining logical step from the formula to the graph.
+
+\section{Conclusion and Discussion}
+\label{sec:conclusion}
+
+Cremer's 134-vertex coloring admits no one-vertex extension that avoids a red $K_6$ and a blue $K_8$. The refutation is accepted by a formally verified checker, and the validity of the graph and the logic of the reduction are proved in Lean.
+
+For search, the consequence is concrete. Any improvement of $R(6,8) \ge 135$ that starts from Cremer's witness must change internal edges of $\Gc$ or move to an independent 135-vertex construction. A search that colors only the new edges cannot succeed for this graph. The theorem does not indicate how many internal edges must change or which ones.
+
+Two extensions would strengthen the result. Loading the formula and a checked refutation inside Lean would remove the external links in Table~\ref{tab:trust}. Allowing a bounded number of internal edges to change would turn the fixed-edge question into a statement about a neighborhood of $\Gc$. Neither is attempted here.
+
+\section*{Availability and Licenses}
+
+Version 1.2.0 is assigned Zenodo DOI \doi{10.5281/zenodo.25334746}. The concept DOI for all versions is \doi{10.5281/zenodo.24636965}. Source files are in the directory \path{experiments/ramsey-n134-ext-unsat} of \url{https://github.com/hamiltoneyeinc/verified-research}. Code, encoders, and verifiers use the MIT License (\path{LICENSE}). The SAT proofs, the Lean~4 proofs, the data, and this paper use the Creative Commons Attribution 4.0 International License, CC-BY-4.0 (\path{LICENSE-DATA}). The file \path{controls/n134-gpt-6.1-sol.txt} is redistributed unmodified from Cremer's repository \citep{cremer2026repo} under its CC-BY-4.0 license (\path{NOTICE}).
 
 \section*{Acknowledgments}
-We thank Fritz Cremer for releasing \texttt{ramsey-lower-bounds} under CC-BY-4.0. Cloud-hosted AI systems (Gemini 4 Neon, OpenAI Codex/GPT-6.2, and Claude Opus 5.5) assisted with encoding, clean-room verification, and drafting; the author takes full responsibility for all claims.
 
-\bibliographystyle{plain}
+The author thanks Fritz Cremer for releasing \path{ramsey-lower-bounds} under CC-BY-4.0. Cloud-hosted AI systems (Gemini 4 Neon, OpenAI Codex/GPT-6.2, and Claude Opus 5.5) assisted with encoding, clean-room verification, and drafting. The author takes full responsibility for all claims.
+
+\section*{Version History}
+
+\noindent\textbf{v1.2.0 (December 17, 2026).} This version revises the text, documents the Lean package, adds two figures and five tables, and corrects the statements in Table~\ref{tab:history}. The theorem, formulas, proofs, clause counts, and digests do not change.
+
+\noindent\textbf{v1.1.0 (November 30, 2026).} Adds the Lean~4 package \citep{hamilton2026v110}.
+
+\noindent\textbf{v1.0.0 (November 28, 2026).} First release \citep{hamilton2026v100}.
+
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\begin{tabular}{@{}P{172pt}P{276pt}@{}}
+\toprule
+Statement in v1.1.0 & Correction in v1.2.0 \\
+\midrule
+The paper and \path{AUDIT.md} do not mention the Lean package. & Section~\ref{sec:lean} documents its theorems, axioms, and certificates. \\
+\addlinespace
+The second encoder is \path{encode_n134_ext_ref.py}, and \path{AUDIT.md} says that it covers both formulas. & The comparison in \path{verify_all.py} uses its own Python enumerator and never calls that script. Run as a program, the script writes only the target formula. All encoders share one enumeration order. \\
+\addlinespace
+The header of \path{CliqueCert.lean} says that the file does not use \texttt{Classical.choice}. & The axiom audit lists \texttt{Classical.choice} for both soundness theorems in the file and for the three graph theorems that use them. \\
+\addlinespace
+\path{Theorem.lean} is distributed with the package. & It is a leftover file that imports 63 modules absent from the archive. The root module does not import it, and no result here depends on it. \\
+\addlinespace
+The Zenodo description places the Lean proofs under the MIT License. & \path{LICENSE-DATA} places them under CC-BY-4.0, and this paper follows it. \\
+\addlinespace
+CaDiCaL and kissat both solve the control formula. & The archived transcript records only the kissat result. The CaDiCaL result appears only in \path{README.md}, so Table~\ref{tab:controls} omits it. \\
+\addlinespace
+A corrupted proof is rejected. & The changed byte is not ASCII, so the rejection can occur during parsing. \\
+\addlinespace
+Not stated. & The archive does not pin \texttt{cake\_lpr}. The binary LRAT and DRAT proofs are recorded by digest only. \\
+\bottomrule
+\end{tabular}
+\caption{Corrections and added disclosures relative to v1.1.0. No recorded clause count, edge count, or digest conflicts with another archived record.}
+\label{tab:history}
+\end{table}
+
+{\small
+\setlength{\bibsep}{2pt}
+\bibliographystyle{plainnat}
 \bibliography{references}
+}
+
 \end{document}

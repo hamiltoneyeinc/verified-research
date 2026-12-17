@@ -1,28 +1,30 @@
 {
-  "title": "Machine-Checked One-Vertex Non-Extendability Certificate for Cremer's 134-Vertex R(6,8) Graph",
+  "title": "A Machine-Checked One-Vertex Non-Extendability Certificate for Cremer's 134-Vertex R(6,8) Graph",
   "upload_type": "software",
-  "version": "1.1.0",
-  "publication_date": "2026-11-30",
-  "description": "Standalone Lean 4 (v4.33.1, zero Mathlib, zero sorry, zero native_decide, standard axioms only; 11 audited theorems) kernel proof of R(6,8) >= 135 on Fritz Cremer's 134-vertex graph (ramsey_6_8_gt_134 via verified independent-set color-cover certificates, cremer_red_edges_eq_3913) plus formal 1-vertex extension CNF soundness (cremer_no_oneVertexExt_of_cnf_unsat), paired with HOL4/CakeML cake_lpr-verified (s VERIFIED UNSAT) canonical LRAT refutation (59.30 MB raw / 15.6 MB zipped, SHA-256 65d61425...) and independent kissat 4.0.4 cross-solve proving Cremer's fixed 134-vertex R(6,8) graph (arXiv:2610.12122, CC-BY-4.0) admits no one-vertex extension preserving its existing edges without creating a red K6 or blue K8. Code/verifiers/Lean proofs: MIT License; proof, controls, and note: CC-BY-4.0. Archive index: https://github.com/hamiltoneyeinc/verified-research",
+  "version": "1.2.0",
+  "publication_date": "2026-12-17",
+  "description": "Cremer's 134-vertex coloring proves the Ramsey lower bound R(6,8) >= 135. Appending one vertex while keeping every existing edge is the most direct way to look for a coloring that would prove R(6,8) >= 136. This paper shows that the attempt fails for Cremer's graph. The possible colors of the 134 new edges are encoded as a Boolean formula with 134 variables and 312,826 clauses, one for each of the 57,919 red K_5 and 254,907 blue K_7 in the graph. CaDiCaL 3.1.0 refutes the formula with a 59.3 MB LRAT proof, and the formally verified checker cake_lpr accepts that proof. Two encoders produce the same clauses, and kissat 4.0.4 also reports the formula unsatisfiable. As a positive control, the same encoding applied to the first 133 vertices is satisfiable, and its solution decodes to a valid 134-vertex coloring. A Lean 4 package without external dependencies proves that the graph has no red K_6 and no blue K_8, and that unsatisfiability of a formula built from red K_5 and blue K_7 clauses excludes every one-vertex extension. Programs outside Lean check the link between the formula file and the Lean statement. The result concerns one fixed graph. It is not an upper bound on R(6,8), and colorings that change internal edges or use another construction remain open.\n\nRelease v1.2.0 notes: Upgrades the manuscript to Rule 18 house style (9 pages, PDF SHA-256 1c380e5a59699f26857004e7f07f96072a75dcff99777732ce39c6f7994128d3), adds two pure Liberation Sans vector figures (paper/make_figures.py), documents the standalone zero-Mathlib Lean 4 package (11 audited theorems, 23 cover modules), and records all forensic corrections in Version History Table 6 while preserving all v1.1.0 proofs, Lean files, controls, and scripts byte-for-byte. Mixed-license release: code, encoders, and verifiers under MIT (LICENSE); SAT proofs, Lean 4 proofs, controls, and manuscript under CC-BY-4.0 (LICENSE-DATA, NOTICE).",
   "creators": [
     {
       "name": "Hamilton, Christopher",
-      "affiliation": "Independent Researcher"
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0007-5367-8615"
     }
   ],
   "license": "other-open",
-  "notes": "Mixed-license archive: encoders and verifiers under MIT (LICENSE); proof certificates, proof metadata, transcripts, Cremer input graph, controls, and technical note under CC-BY-4.0 (LICENSE-DATA, NOTICE).",
+  "notes": "Mixed-license archive: code, encoders, and verifiers under MIT (LICENSE); SAT proofs, Lean 4 proofs, proof metadata, transcripts, Cremer input graph, controls, and manuscript under CC-BY-4.0 (LICENSE-DATA, NOTICE). Concept DOI: 10.5281/zenodo.24636965.",
   "keywords": [
     "Ramsey numbers",
     "R(6,8)",
     "SAT solving",
     "LRAT",
     "cake_lpr",
+    "Lean 4",
     "formal verification"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.1.0",
+      "identifier": "https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.2.0",
       "relation": "isSupplementTo",
       "scheme": "url"
     },
