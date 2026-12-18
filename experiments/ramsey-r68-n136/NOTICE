@@ -1,0 +1,27 @@
+Attribution, Acknowledgements, and Dual-License Notice
+======================================================
+
+1. Acknowledgement and Partial Credit — Prof. Brendan D. McKay (ANU)
+   The search pipeline that led to the 34,270-graph n = 134 catalog, the
+   clean-room n = 135 witness, and both n = 136 (6,8)-Ramsey witnesses
+   (proving R(6,8) >= 137) directly implemented search-strategy advice
+   generously provided by Prof. Brendan D. McKay (Australian National
+   University) in personal correspondence on December 18, 2026 —
+   specifically omitting formal UNSAT proof logging during exploration,
+   enumerating all-SAT one-vertex extensions with blocking clauses and
+   nauty canonical deduplication, and focusing verification on positive
+   outcomes. Prof. McKay is credited here and in the manuscript's
+   Acknowledgements and Attribution section (he is not listed as a
+   co-author without consent).
+
+2. Upstream Starting Seed — Fritz Cremer (CC-BY-4.0)
+   All clean-room searches started from Fritz Cremer's public 134-vertex
+   (6,8)-Ramsey coloring (`fritzcremer/ramsey-lower-bounds`,
+   arXiv:2610.12122, CC-BY-4.0). No external 135-vertex witness was
+   downloaded or inspected during this work.
+
+3. Mixed License
+   - Code (`src/`, `verifiers/`, `paper/make_figures.py`): MIT License (`LICENSE`).
+   - Witness graphs (`witnesses/`), companion datasets, and manuscript
+     (`paper/main.tex`, `paper/main.pdf`, `AUDIT.md`): Creative Commons
+     Attribution 4.0 International (`LICENSE-DATA`).

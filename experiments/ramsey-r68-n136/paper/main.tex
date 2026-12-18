@@ -1,0 +1,279 @@
+\documentclass[11pt,letterpaper]{article}
+
+% Reproducible build from paper/:
+%   pdflatex main && bibtex main && pdflatex main && pdflatex main
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,margin=1in,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[font=footnotesize,labelfont=bf,skip=6pt]{caption}
+\usepackage{fancyhdr}
+\usepackage[round,authoryear]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{hyperref}
+
+\definecolor{linkblue}{HTML}{0071BC}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=linkblue,
+  citecolor=linkblue,
+  urlcolor=linkblue,
+  pdftitle={Two Explicit 136-Vertex (6,8)-Ramsey Graphs Proving R(6,8) >= 137 via Blue-Triangle Obstruction Surgery},
+  pdfauthor={Christopher Hamilton},
+  pdfsubject={Version 1.0.0, DOI 10.5281/zenodo.25392679; R(6,8) >= 137},
+  pdfkeywords={Ramsey numbers, R(6,8), graph coloring, SAT solving, nauty, computational verification}
+}
+\ifdefined\pdftrailerid\pdftrailerid{ramsey-r68-n136-v1.0.0}\fi
+
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\Gc}{G_{134}}
+\newcommand{\Gpri}{G_{136}^{(1)}}
+\newcommand{\Galt}{G_{136}^{(2)}}
+\newcommand{\Gmid}{G_{135}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Explicit 136-Vertex $(6,8)$-Ramsey Graphs}
+\fancyhead[R]{\small Hamilton (2026), v1.0.0}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\emergencystretch=2em
+\widowpenalty=10000
+\clubpenalty=10000
+
+\title{Two Explicit 136-Vertex $(6,8)$-Ramsey Graphs Proving $R(6,8) \ge 137$ via Blue-Triangle Obstruction Surgery}
+
+\author{Christopher Hamilton\\
+\small Independent Researcher\\
+\small ORCID: \href{https://orcid.org/0009-0007-5367-8615}{0009-0007-5367-8615}\\
+\small \href{mailto:christopherhamiltonresearch@gmail.com}{christopherhamiltonresearch@gmail.com}}
+
+\date{December 18, 2026 (v1.0.0)\\[3pt]
+\small DOI: \href{https://doi.org/10.5281/zenodo.25392679}{10.5281/zenodo.25392679} \quad|\quad Repository: \url{https://github.com/hamiltoneyeinc/verified-research}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We construct and independently verify two non-isomorphic red/blue edge colorings of $K_{136}$ containing no red $K_6$ and no blue $K_8$, establishing the improved classical Ramsey lower bound $R(6,8) \ge 137$. This improves by two vertices upon Fritz Cremer's 134-vertex coloring ($R(6,8) \ge 135$) and by one vertex upon W.~Mitchell's independently submitted 135-vertex coloring ($R(6,8) \ge 136$). All searches were performed clean-room starting from Cremer's public 134-vertex coloring without downloading or inspecting Mitchell's 135-vertex witness.
+
+The discovery pipeline directly reflects search-strategy advice generously provided by Prof.\ Brendan D.\ McKay (Australian National University), whom we gratefully acknowledge for partial credit on this result. Following his recommendations, we omitted formal unsatisfiability proof logging during exploration, enumerated $34{,}270$ pairwise non-isomorphic 134-vertex $(6,8)$-Ramsey graphs via iterated $134 \to 133 \to 134$ all-SAT search with \texttt{nauty} canonical deduplication, and reduced one-vertex extension clause loads by $27.5\%$ (from $312{,}826$ to $226{,}678$). Moving beyond fixed-core extensions to full-graph breakout tabu with locked barrier-dissolving local surgery yielded a clean-room 135-vertex witness ($3{,}970$ red edges, modifying $1$ edge of the 101-vertex Paley core). Direct extension to $n = 136$ stalled at $17$--$18$ conflicts due to an exact $R(3,6) = 18$ obstruction across $256$ overlapping 18-vertex tail subsets. Targeted blue-triangle obstruction surgery dissolved all $1{,}170$ shared core blue $K_5$ completions on $(110,115,126)$ and maintained the blue triangle permanently under $R_6$-weighted locked surgery, reaching zero conflicts in two distinct basins: $\Gpri$ ($3{,}999$ red edges, $59{,}277$ red $K_5$, $322{,}251$ blue $K_7$) and $\Galt$ ($4{,}006$ red edges, $59{,}352$ red $K_5$, $314{,}543$ blue $K_7$), differing on $265$ edges. Both witnesses (in adjacency-matrix and \texttt{graph6} formats) pass four independent verifiers, Goodman's triangle identity, and twenty-two negative-control mutant rejections.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+The classical two-color Ramsey number $R(s,t)$ is the least positive integer $n$ such that every red/blue coloring of the edges of the complete graph $K_n$ contains either a red $K_s$ or a blue $K_t$. A graph $G$ on $n$ vertices (identifying red edges with $E(G)$ and blue edges with $E(\overline{G})$) is called an \emph{$(s,t)$-Ramsey graph} if its clique number satisfies $\omega(G) < s$ and its independence number satisfies $\alpha(G) < t$; the existence of such a graph proves $R(s,t) \ge n + 1$ \citep{greenwood1955}.
+
+Revision~18 of the dynamic survey by \citet{radziszowski2026} recorded $134 \le R(6,8) \le 423$, with the lower bound $134$ established by \citet{exoo2015}. \citet{cremer2026} raised the lower bound to $R(6,8) \ge 135$ via an explicit 134-vertex coloring $\Gc$ \citep{cremer2026repo} constructed from a 101-vertex Paley core plus 33 tail vertices. In earlier work \citep{hamilton2026n134}, we proved via SAT refutation (\texttt{CaDiCaL} 3.1.0 + \texttt{cake\_lpr}) and Lean~4 that $\Gc$ admits no one-vertex extension when all existing edges are held fixed. On December~18, 2026 (03:22~UTC), \citet{mitchell2026} independently submitted a 135-vertex $(6,8)$-Ramsey graph (\texttt{6-8-135-1}, $3{,}959$ red edges) proving $R(6,8) \ge 136$.
+
+This paper advances the lower bound one step further with two explicit, non-isomorphic, independently verified 136-vertex colorings.
+
+\begin{theorem}
+\label{thm:main}
+$R(6,8) \ge 137$. Specifically, the two 136-vertex graphs $\Gpri$ (\texttt{\small witness\_n136\_primary.txt}, $3{,}999$ red edges) and $\Galt$ (\texttt{\small witness\_n136\_alt.txt}, $4{,}006$ red edges) are pairwise non-isomorphic $(6,8)$-Ramsey graphs with $\omega = 5$, $\alpha = 7$, and trivial automorphism group $|\mathrm{Aut}(G)| = 1$.
+\end{theorem}
+
+\begin{table}[!t]
+\centering
+\caption{Progression of explicit lower-bound witnesses for $R(6,8)$, including the intermediate clean-room $n = 135$ witness and clause-minimized $n = 134$ coloring produced during this work. Core flips count edge differences inside vertices $\{0,\dots,100\}$ relative to Cremer's coloring $\Gc$.}
+\label{tab:progression}
+\footnotesize
+\begin{tabular}{@{}P{3.8cm}rrrrrrr@{}}
+\toprule
+Witness / Source & $n$ & Bound & Red edges & Red deg & Core flips & Red $K_5$ & Blue $K_7$ \\
+\midrule
+\citet{exoo2015} & 133 & $\ge 134$ & --- & --- & --- & --- & --- \\
+Cremer $\Gc$ \citep{cremer2026} & 134 & $\ge 135$ & $3{,}913$ & 36--65 & 0 & $57{,}919$ & $254{,}907$ \\
+Min-clause $n=134$ (this work) & 134 & $\ge 135$ & $3{,}991$ & 48--65 & 0 & $59{,}681$ & $166{,}997$ \\
+\citet{mitchell2026} \texttt{6-8-135-1} & 135 & $\ge 136$ & $3{,}959$ & 37--66 & --- & $60{,}213$ & $296{,}145$ \\
+Clean-room $\Gmid$ (this work) & 135 & $\ge 136$ & $3{,}970$ & 39--65 & 1 & $60{,}369$ & $275{,}130$ \\
+\textbf{Primary $\Gpri$ (this work)} & \textbf{136} & \textbf{$\ge 137$} & \textbf{$3{,}999$} & \textbf{33--66} & \textbf{25} & \textbf{$59{,}277$} & \textbf{$322{,}251$} \\
+\textbf{Alternate $\Galt$ (this work)} & \textbf{136} & \textbf{$\ge 137$} & \textbf{$4{,}006$} & \textbf{32--66} & \textbf{27} & \textbf{$59{,}352$} & \textbf{$314{,}543$} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Clean-room provenance and credit to Prof.\ Brendan D.\ McKay.}
+All computational work reported here proceeded strictly clean-room starting from Cremer's public coloring $\Gc$, without downloading or inspecting Mitchell's \texttt{6-8-135-1} witness. The methodological turning point was personal correspondence on December~18, 2026 with Prof.\ Brendan D.\ McKay (Australian National University), who advised abandoning formal unsatisfiability proof generation during exploration, focusing verification strictly on positive witnesses, and enumerating non-isomorphic neighborhoods with blocking clauses and \texttt{nauty} \citep{mckay2014nauty}. Executing his guidance revealed why fixed-core one-vertex searches fail, unlocked the core-breaking transition to $n = 135$, and exposed the $R(3,6) = 18$ obstruction whose surgical removal produced $\Gpri$ and $\Galt$. We gratefully acknowledge Prof.\ McKay and record partial credit for his search-strategy guidance throughout this paper and its accompanying archive (Section~\ref{sec:ack}).
+
+\section{McKay-Guided Exploration at \texorpdfstring{$n = 134$}{n = 134} and Clean-Room \texorpdfstring{$n = 135$}{n = 135}}
+\label{sec:n134_135}
+
+\subsection{Iterated All-SAT Enumeration and Clause Minimization at \texorpdfstring{$n = 134$}{n = 134}}
+Following our non-extendability certificate for $\Gc$ \citep{hamilton2026n134}, Prof.\ McKay observed that logging formal refutations during unsuccessful extension searches wastes computational budget that should instead cover larger graph neighborhoods. He recommended an iterated $134 \to 133 \to 134$ loop: for each vertex $v$ of a known 134-vertex coloring $G$, form $G - v$, encode all valid one-vertex extensions into SAT using \texttt{CaDiCaL} \citep{biere2024cadical} or \texttt{Kissat} \citep{biere2024kissat} without proof logging, add a blocking clause excluding the known coloring $G$, enumerate all distinct solutions, and deduplicate up to isomorphism using \texttt{nauty-labelg} \citep{mckay2014nauty}.
+
+Executing this loop starting from $\Gc$ produced $34{,}270$ pairwise non-isomorphic valid 134-vertex $(6,8)$-Ramsey graphs (archived as \texttt{n134\_catalog\_34270.g6.gz} in the Zenodo release). Because one-vertex extendability to $n = 135$ is constrained by the total number of red $K_5$ and blue $K_7$ clauses, we also ran targeted clause-load minimization over 134-vertex colorings, producing \texttt{n134\_min\_clauses\_226678.txt}: $3{,}991$ red edges ($44.79\%$), $4{,}920$ blue edges, red degrees $48$--$65$, $59{,}681$ red $K_5$s, $166{,}997$ blue $K_7$s, and $100{,}212$ monochromatic triangles---reducing total extension clauses by $27.5\%$ from Cremer's $312{,}826$ down to $226{,}678$.
+
+Despite this substantial clause reduction and breadth of $34{,}270$ non-isomorphic graphs, direct one-vertex SAT extensions and bounded fixed-core two-vertex rebuilds failed to reach $n = 135$. Structural inspection revealed the reason: every graph produced by tail-only $134 \to 133 \to 134$ moves preserved the rigid 101-vertex Paley core on $\{0,\dots,100\}$ intact.
+
+\subsection{Breaking the Paley(101) Core: Clean-Room Witness \texorpdfstring{$\Gmid$}{G135}}
+To relax the Paley(101) core without losing the dense clique balance of $\Gc$, we implemented an AI-assisted C++20 full-graph search engine (\texttt{src/r68\_diffusive\_pt.cpp}) combining incremental bitset clique caching, PAWS-style dynamic conflict weighting, breakout tabu descent, and \emph{locked barrier-dissolving local surgery}: when local descent stalls, a high-hit conflict edge is flipped and locked for $600$--$2{,}000$ steps while the remainder of the graph relaxes around the perturbation, keeping the trajectory only if it improves or escapes cleanly at equal energy.
+
+Allowing full-graph edge moves across all $\binom{135}{2} = 9{,}045$ edges broke out of the Paley(101) core cleanly, modifying $1$ of the $5{,}050$ core edges and $711$ of $8{,}911$ edges ($7.98\%$) relative to $\Gc$, and hitting zero conflicts ($E = |R_6| + |B_8| = 0$) in $139.7$~seconds. The resulting clean-room 135-vertex witness $\Gmid$ (\texttt{witness\_n135\_cleanroom.txt}) has $3{,}970$ red edges ($43.89\%$), $5{,}075$ blue edges, red degrees $39$--$65$, $|\mathrm{Aut}(\Gmid)| = 1$, $60{,}369$ red $K_5$s, $275{,}130$ blue $K_7$s, and $104{,}744$ monochromatic triangles. Its edge count ($3{,}970$) differs from Mitchell's \texttt{6-8-135-1} ($3{,}959$), immediately proving non-isomorphism.
+
+\section{The \texorpdfstring{$R(3,6) = 18$}{R(3,6) = 18} Obstruction and Blue-Triangle Surgery for \texorpdfstring{$n = 136$}{n = 136}}
+\label{sec:surgery}
+
+\subsection{Diagnosing the \texorpdfstring{$E = 17$--$18$}{E = 17-18} Wall}
+Extending $\Gmid$ to $n = 136$ via full-graph breakout tabu and locked surgery descended rapidly from $E = 145$ to $E = 17$--$18$, where both unweighted and $R_6$-weighted searches stalled across multiple restarts. Inspecting the conflict anatomy of the best $E = 18$ state exposed a sharp combinatorial barrier governed by \citeauthor{kery1964}'s classical Ramsey number $R(3,6) = 18$ \citep{kery1964}.
+
+\begin{proposition}[Core-induced $R(3,6)$ tail obstruction]
+\label{prop:obstruction}
+Let $G$ be a red/blue edge coloring of $K_n$ with vertex partition $V = C \cup T$. Suppose $S \subseteq T$ has $|S| = 18$ and every triple $\{u,v,w\} \subseteq S$ has at least $m \ge 1$ common blue $K_5$ subgraphs inside $C$ (that is, $5$-cliques in $\overline{G}[C \cap N_{\mathrm{blue}}(u) \cap N_{\mathrm{blue}}(v) \cap N_{\mathrm{blue}}(w)]$). Then either $G[S]$ contains a red $K_6$, or $G$ contains at least $m$ blue $K_8$ subgraphs extending a blue triangle in $S$.
+\end{proposition}
+\begin{proof}
+Since $R(3,6) = 18$ \citep{kery1964}, any red/blue coloring of $K_{18}$ on $S$ contains either a red $K_6$ or a blue $K_3$. If $S$ contains a blue triangle $\{u,v,w\}$, then each common blue $K_5$ in $C \cap N_{\mathrm{blue}}(u) \cap N_{\mathrm{blue}}(v) \cap N_{\mathrm{blue}}(w)$ combines with $\{u,v,w\}$ to form a blue $K_8$ in $G$, yielding at least $m$ blue $K_8$ conflicts.
+\end{proof}
+
+Inside our stalled $E = 18$ coloring on $n = 136$, exact enumeration found $256$ overlapping 18-vertex subsets $S$ of the 35-vertex tail $T = \{101,\dots,135\}$ satisfying Proposition~\ref{prop:obstruction} with $m \ge 141$. Single-edge flips attempting to break tail red $K_6$ cliques immediately triggered $304$ to $3{,}290$ blue $K_8$ conflicts, trapping ordinary local search behind a steep energy wall. Crucially, three specific tail triples---$(103,115,126)$, $(110,126,132)$, and $(110,115,126)$---belonged to all $256$ obstructed 18-subsets simultaneously.
+
+\subsection{Permanent-Lock Blue-Triangle Obstruction Surgery}
+Proposition~\ref{prop:obstruction} points directly to the remedy: rather than flipping a tail edge and suffering an immediate $B_8$ cliff, one must proactively \emph{dissolve} the shared core blue $K_5$ count $B_5^{\mathrm{core}}(u,v,w)$ of a strategic triple $\{u,v,w\}$ down to zero while holding $\{u,v,w\}$ blue, thereby creating a legally admissible blue triangle in the tail that destroys all $256$ $R(3,6) = 18$ obstructions at once.
+
+We implemented this two-stage mechanism in \texttt{src/r68\_triangle\_surgery.cpp}:
+\begin{enumerate}
+\item \textbf{Core-obstruction dissolution:} Paint the three edges of a target triple $\{u,v,w\}$ blue and lock them blue. Minimize a heavily weighted composite objective $E + W_5 \cdot B_5^{\mathrm{core}}(u,v,w)$ (with exponentially escalating $W_5$ and incremental exact $B_5^{\mathrm{core}}$ deltas) by flipping core-to-tail spokes and neighboring edges until $B_5^{\mathrm{core}}(u,v,w) = 0$.
+\item \textbf{Permanent-lock $R_6$-weighted locked surgery:} Once $B_5^{\mathrm{core}}(u,v,w) = 0$, keep the three edges of $\{u,v,w\}$ permanently locked blue and reject any move with $\Delta B_5^{\mathrm{core}} > 0$. Run full-graph PAWS-weighted tabu search with red-$K_6$ penalty weight $w_{R_6} = 2$ (prioritizing the sparser red-$K_6$ conflicts over transient blue-$K_8$ noise) combined with locked barrier-dissolving surgeries ($400$--$1{,}400$-step random locks on valid non-triangle edges with $\Delta B_5^{\mathrm{core}} \le 0$ whenever descent stagnates for $120$ steps).
+\end{enumerate}
+
+Applied to the triple $(110,115,126)$ from an $E = 16$ state (where $(110,115,126)$ initially shared $50$ common blue core neighbors and $B_5^{\mathrm{core}} = 1{,}170$), Stage~1 drove $B_5^{\mathrm{core}}$ from $1{,}170$ to $0$ in under a second. Under permanent locking with $w_{R_6} = 2$ and grace-window locked surgery, the search broke straight through the $E = 16$ barrier, reaching $E = 7, 6, 5, 4, 3, 2,$ and $1$ (a single remaining mixed red $K_6$ on $\{48,59,104,109,133,134\}$). Continuing directly from that $E = 1$ state on two independent multi-threaded lanes---one keeping $(110,115,126)$ permanently locked blue and one unlocking all edges---resolved the final conflict in $1.59$~seconds ($\Gpri$) and $1.18$~seconds ($\Galt$), respectively.
+
+\section{Structural Invariants of the Two 136-Vertex Witnesses}
+\label{sec:invariants}
+
+Both $\Gpri$ and $\Galt$ depart significantly from the rigid Paley(101) core of $\Gc$. In $\Gpri$, $917$ of $8{,}911$ edges ($10.29\%$) differ from $\Gc$ on $\{0,\dots,133\}$, touching all $134$ vertices and flipping $25$ of $5{,}050$ edges inside the core $\{0,\dots,100\}$; relative to $\Gmid$, $908$ of $9{,}045$ edges ($10.04\%$) differ ($26$ inside the core). Once the $R(3,6) = 18$ barrier collapsed, the 35-vertex tail $\{101,\dots,135\}$ relaxed to contain $495$ blue triangles in $\Gpri$ and $511$ blue triangles in $\Galt$, with the surgical triple $(110,115,126)$ remaining all blue in both colorings.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_witness_structure.pdf}
+\caption{Structure of the primary 136-vertex $(6,8)$-Ramsey witness $\Gpri$. (a)~Adjacency matrix ($3{,}999$ red edges in blue) with the $\{0,\dots,100\}$ core and $\{101,\dots,135\}$ tail boundary marked by dashed lines and the $25$ core edges modified relative to $\Gc$ ringed in orange. (b)~Red-degree histograms across Cremer's $\Gc$ ($36$--$65$), clean-room $\Gmid$ ($39$--$65$), Primary $\Gpri$ ($33$--$66$), and Alternate $\Galt$ ($32$--$66$). (c)~Per-vertex red $K_5$ vs.\ blue $K_7$ counts in $\Gpri$ separating core vertices (circles) from tail vertices (triangles), with the surgical triple $(110,115,126)$ ringed.}
+\label{fig:structure}
+\end{figure}
+
+Table~\ref{tab:census} records the complete clique and independent-set census of both 136-vertex witnesses. As an algebraic cross-check independent of clique enumeration, \citeauthor{goodman1959}'s monochromatic triangle formula \citep{goodman1959},
+\[
+  T_{\mathrm{mono}}(G) = \binom{n}{3} - \frac{1}{2}\sum_{v=0}^{n-1} d_R(v)\bigl(n - 1 - d_R(v)\bigr),
+\]
+depends solely on the red degree sequence $d_R(v)$ and agrees identically with the enumerated sum $|K_3| + |I_3|$ for both $\Gpri$ ($33{,}969 + 73{,}701 = 107{,}670$) and $\Galt$ ($34{,}055 + 73{,}395 = 107{,}450$).
+
+\begin{table}[!t]
+\centering
+\caption{Complete exact red clique ($K_k$) and blue clique / independent set ($I_k$) census for Primary $\Gpri$ and Alternate $\Galt$, confirming $\omega = 5$ and $\alpha = 7$ in both graphs.}
+\label{tab:census}
+\footnotesize
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Size $k$ & Primary Red $K_k$ & Primary Blue $I_k$ & Alternate Red $K_k$ & Alternate Blue $I_k$ \\
+\midrule
+1 & $136$ & $136$ & $136$ & $136$ \\
+2 & $3{,}999$ & $5{,}181$ & $4{,}006$ & $5{,}174$ \\
+3 & $33{,}969$ & $73{,}701$ & $34{,}055$ & $73{,}395$ \\
+4 & $88{,}793$ & $432{,}000$ & $88{,}956$ & $428{,}475$ \\
+5 & $59{,}277$ & $1{,}064{,}946$ & $59{,}352$ & $1{,}050{,}983$ \\
+6 & \textbf{0} & $1{,}044{,}534$ & \textbf{0} & $1{,}025{,}060$ \\
+7 & --- & $322{,}251$ & --- & $314{,}543$ \\
+8 & --- & \textbf{0} & --- & \textbf{0} \\
+\midrule
+Goodman $T_{\mathrm{mono}}$ & \multicolumn{2}{c}{$107{,}670$ ($= 33{,}969 + 73{,}701$)} & \multicolumn{2}{c}{$107{,}450$ ($= 34{,}055 + 73{,}395$)} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Because $\Gpri$ has $3{,}999$ red edges ($43.56\%$, red degrees $33$--$66$) while $\Galt$ has $4{,}006$ red edges ($43.64\%$, red degrees $32$--$66$), the two graphs are provably non-isomorphic; they differ on $265$ of $9{,}180$ edges ($2.89\%$, including $10$ core edges, touching $117$ of $136$ vertices) and yield distinct canonical \texttt{nauty-labelg} encodings (Figure~\ref{fig:progression}). Computations with \texttt{dreadnaut} \citep{mckay2014nauty} confirm $|\mathrm{Aut}(\Gpri)| = |\mathrm{Aut}(\Galt)| = 1$ ($136$ vertex orbits each).
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_progression_and_differences.pdf}
+\caption{Lower-bound progression and witness diversity. (a)~Historical progression of $R(6,8)$ lower bounds alongside the number of edge modifications inside the 101-vertex Paley core relative to $\Gc$. (b)~Symmetric difference matrix between Primary $\Gpri$ and Alternate $\Galt$ showing $265$ differing edges ($10$ inside $\{0,\dots,100\}$ and $255$ in cross/tail positions).}
+\label{fig:progression}
+\end{figure}
+
+\section{Independent Verification, Negative Controls, and Scope}
+\label{sec:verification}
+
+Because Theorem~\ref{thm:main} rests on explicit finite witnesses, verification is fast and completely decoupled from the search engines. Both $\Gpri$ and $\Galt$---in raw $136 \times 136$ ASCII adjacency-matrix format (\texttt{.txt}) and compact \texttt{graph6} format (\texttt{.g6})---were verified by four independent implementations:
+
+\begin{enumerate}
+\item \textbf{\texttt{ramsey\_v1.py}:} Python bit-parallel branch-and-bound clique finder \citep{tomita2003,sansegundo2011} with exact bitset clique counting (\texttt{-{}-exact-count}), returning \texttt{valid: true, red\_count: 0, blue\_count: 0} on $\Gpri$ ($0.42$~s) and $\Galt$ ($0.42$~s).
+\item \textbf{\texttt{ramsey\_v2.py}:} Independent Python verifier supporting both matrix and \texttt{graph6} formats with raw-file re-verification of every reported witness clique, returning \texttt{valid: true, structurally\_valid: true, red\_count: 0, blue\_count: 0} on both matrices and both \texttt{.g6} files ($\approx 0.18$~s each).
+\item \textbf{\texttt{verifiers/indep\_cpp\_verifier.cpp}:} Standalone zero-dependency C++20 bitset verifier validating exact matrix dimensions, alphabet $\{\texttt{0},\texttt{1}\}$, zero diagonal, and symmetry before enumerating all red $K_5$, red $K_6$, blue $K_7$, and blue $K_8$ subgraphs. Rebuilt independently from source during audit with byte-identical results across all clean and mutant inputs.
+\item \textbf{Degeneracy-ordered Python set enumerator (\texttt{verifiers/verify\_all.py} and independent audit):} Uses plain Python sets and smallest-last degeneracy ordering (sharing no bitset layout or code with the three verifiers above), plus a fresh \texttt{graph6} decoder verifying exact edge-set equivalence, the complete census in Table~\ref{tab:census}, and Goodman's identity.
+\end{enumerate}
+
+\paragraph{Negative controls.}
+To rule out silent verifier defects or false positives, we tested two independent suites of invalid graphs derived from $\Gpri$ (Table~\ref{tab:mutants}): (i)~six planted-clique mutants inserting a red $K_6$ or blue $K_8$ in core, mixed, and tail vertex positions, all rejected by \texttt{ramsey\_v1.py}, \texttt{ramsey\_v2.py}, and \texttt{indep\_cpp\_verifier} ($18/18$ rejections); and (ii)~four adversarial controls constructed during independent audit, including two minimal single-edge flips---flipping edge $(0,1)$ to red ($118$ red $K_6$s) and flipping edge $(0,2)$ to blue ($288$ blue $K_8$s)---plus two planted cliques ($645$ red $K_6$s and $8{,}704$ blue $K_8$s), all rejected with identical forbidden-clique counts across all four verifiers. Every reported clique was independently re-checked directly against the raw matrix.
+
+\begin{table}[!t]
+\centering
+\caption{Summary of negative-control rejections derived from Primary $\Gpri$. All controls are rejected (exit code $\ne 0$, forbidden clique confirmed) across the tested verifiers with exact count agreement.}
+\label{tab:mutants}
+\scriptsize
+\begin{tabular}{@{}P{4.1cm}rrrp{3.1cm}@{}}
+\toprule
+Negative Control & Perturbation & Red $K_6$ & Blue $K_8$ & Verifier Outcome \\
+\midrule
+Single-edge flip $(0,1) \to \text{red}$ & 1 edge & 118 & 0 & Rejected (all 4 checkers) \\
+Single-edge flip $(0,2) \to \text{blue}$ & 1 edge & 0 & 288 & Rejected (all 4 checkers) \\
+Planted red $K_6$ (core / mixed / tail) & 3 mutants & 1,425 / 419 / 301 & 0 / 0 / 0 & Rejected ($9/9$ runs) \\
+Planted blue $K_8$ (core / mixed / tail) & 3 mutants & 0 / 0 / 0 & 10,430 / 28,845 / 79,160 & Rejected ($9/9$ runs) \\
+Audit planted red $K_6$ / blue $K_8$ & 2 mutants & 645 / 0 & 0 / 8,704 & Rejected (all 4 checkers) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Artifact integrity and clean-room scope note.}
+Table~\ref{tab:sha} lists cryptographic digests for every primary witness artifact. All deliverables are additionally locked in \texttt{MANIFEST.sha256} and verified via \texttt{python3 verifiers/verify\_all.py}.
+
+We note one narrow scope boundary surfaced by our independent audit: deleting vertex $126$ from $\Gpri$ or vertex $118$ from $\Galt$ yields a 135-vertex induced subgraph with $3{,}959$ red edges, matching the reported edge count of Mitchell's \texttt{6-8-135-1}. Because we intentionally never downloaded \texttt{6-8-135-1} in order to preserve strict clean-room provenance from $\Gc$, we did not run an isomorphism check against Mitchell's file. This has no bearing on the mathematical validity of $\Gpri$ or $\Galt$ as proofs of $R(6,8) \ge 137$.
+
+\begin{table}[!t]
+\centering
+\caption{Cryptographic SHA-256 digests of the archived witness files.}
+\label{tab:sha}
+\scriptsize
+\begin{tabular}{@{}l@{\hspace{10pt}}l@{}}
+\toprule
+File Path & SHA-256 Digest \\
+\midrule
+\texttt{witnesses/witness\_n136\_primary.txt} & \texttt{93c232b9ada226cdf4c072fd697b6bad2e4ae9cef25c7dcae51e94f0b29f9261} \\
+\texttt{witnesses/witness\_n136\_primary.g6} & \texttt{6a303ed1f2776c4791cbb51fb36508037abe8640321264d3a9587d4c60510546} \\
+\texttt{witnesses/witness\_n136\_alt.txt} & \texttt{d7f102513153250a1287e28bc8fba13f5ec5a7b1b487d38cb3617c95579d3d46} \\
+\texttt{witnesses/witness\_n136\_alt.g6} & \texttt{68cde284f18e8553a4e13e0400831404aba3e54aa326e3473f0a0c702e3eba10} \\
+\texttt{witnesses/witness\_n135\_cleanroom.txt} & \texttt{2e6c00697891939d77b1c9b6a0df86087be0caf32cf44a4cc3044f4e274553e3} \\
+\texttt{witnesses/witness\_n135\_cleanroom.g6} & \texttt{ba25e6682151f4e1df460e3446046e5ef85cfba9226b8e66435e204378cc92e9} \\
+\texttt{witnesses/n134\_min\_clauses\_226678.txt} & \texttt{9c960a4a423143ea79876122007082f6637cb7a72240376a5fdb59f9ff35f0c0} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Reproducibility, Licensing, and Acknowledgements}
+\label{sec:ack}
+
+\paragraph{Reproducibility and licensing.}
+The complete companion release---comprising both $n = 136$ witnesses, the clean-room $n = 135$ witness, the clause-minimized $n = 134$ graph, C++20 search sources (\texttt{src/r68\_diffusive\_pt.cpp}, \texttt{src/r68\_triangle\_surgery.cpp}), standalone zero-dependency verification suite (\texttt{verifiers/verify\_all.py}, \texttt{verifiers/indep\_cpp\_verifier.cpp}), figure scripts, and \texttt{MANIFEST.sha256}---is packaged for GitHub (\url{https://github.com/hamiltoneyeinc/verified-research}) and Zenodo (together with the gzipped 34,270-graph $n = 134$ catalog \texttt{n134\_catalog\_34270.g6.gz}). Running \texttt{python3 verifiers/verify\_all.py} verifies all four witnesses, compiles and runs the independent C++20 checker, executes eight negative controls, and checks \texttt{MANIFEST.sha256} in under five seconds using only the Python standard library and \texttt{g++}. Code and verifiers are released under the MIT License; witnesses, datasets, and this manuscript are released under CC-BY-4.0.
+
+\paragraph{Acknowledgements and attribution.}
+The author gratefully acknowledges \textbf{Prof.\ Brendan D.\ McKay} (Australian National University) and gives him explicit partial credit for the search-strategy guidance that led to this bound. In personal correspondence on December~18, 2026, Prof.\ McKay recommended abandoning formal UNSAT proof generation during exploration, verifying only positive outcomes, and running iterated $134 \to 133 \to 134$ all-SAT enumeration with blocking clauses and \texttt{nauty} deduplication \citep{mckay1995,mckay1997,mckay2014nauty}. Following his recommendations directly produced the 34,270-graph $n = 134$ catalog, exposed the Paley-core and $R(3,6) = 18$ tail obstructions, and motivated the core-breaking and blue-triangle surgery methods that achieved $R(6,8) \ge 137$. Prof.\ McKay is acknowledged here and credited as a contributor in the archival metadata (not listed as a co-author without his consent).
+
+We also thank Fritz Cremer for releasing $\Gc$ under CC-BY-4.0 \citep{cremer2026repo}, which served as the sole clean-room starting point for all computations in this paper, and acknowledge the authors of \texttt{nauty}, \texttt{CaDiCaL}, and \texttt{Kissat} for open-source combinatorial and SAT tooling. AI-assisted coding and combinatorial search tools were used to engineer the C++ search engines and run independent verification audits; all mathematical claims rest exclusively on the finite witnesses verified independently in Section~\ref{sec:verification}.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,55 @@
+{
+  "title": "Two Explicit 136-Vertex (6,8)-Ramsey Graphs Proving R(6,8) >= 137 via Blue-Triangle Obstruction Surgery",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "publication_date": "2026-12-18",
+  "description": "We construct and independently verify two non-isomorphic red/blue edge colorings of K_136 containing no red K_6 and no blue K_8, improving the classical two-color Ramsey lower bound to R(6,8) >= 137 (two vertices beyond Cremer's 134-vertex coloring and one vertex beyond W. Mitchell's independently published 135-vertex coloring of December 18, 2026). All constructions were performed clean-room starting from Cremer's 134-vertex coloring without downloading or inspecting prior 135-vertex witnesses.\n\nFollowing search-strategy advice from Prof. Brendan D. McKay (Australian National University), we first dropped formal UNSAT logging during exploration and enumerated 34,270 pairwise non-isomorphic 134-vertex (6,8)-Ramsey graphs via iterated 134 -> 133 -> 134 all-SAT search with nauty canonical deduplication, along with a clause-minimized 134-vertex coloring reducing one-vertex extension clauses by 27.5% (312,826 to 226,678). Moving beyond fixed-core extensions to full-graph breakout tabu with locked barrier-dissolving local surgery yielded an independent clean-room 135-vertex witness (3,970 red edges, R(6,8) >= 136). Direct extension to n = 136 stalled at 17-18 conflicts because 256 overlapping 18-vertex tail subsets faced an exact R(3,6) = 18 obstruction. Targeted blue-triangle obstruction surgery dissolved all 1,170 core blue K_5 completions on (110, 115, 126) and maintained the blue triangle permanently under R_6-weighted locked surgery, reaching E = 0 in two distinct basins: Primary (3,999 red edges, degrees 33..66, |Aut(G)| = 1, 59,277 red K_5, 322,251 blue K_7) and Alternate (4,006 red edges, degrees 32..66, |Aut(G)| = 1, 59,352 red K_5, 314,543 blue K_7, 265 edges apart).\n\nBoth n = 136 witnesses (matrix and graph6) were verified independently by four separate implementations (two Python bitset checkers, a standalone zero-dependency C++ verifier, and an independent degeneracy-ordered Python set enumerator cross-checked against Goodman's triangle formula), plus planted-clique and single-edge-flip negative controls. Grateful acknowledgement and partial credit to Prof. Brendan D. McKay for search-strategy guidance that shaped the entire discovery pipeline. Mixed-license archive: code and verifiers under MIT (LICENSE); witnesses, data, and manuscript under CC-BY-4.0 (LICENSE-DATA, NOTICE).",
+  "creators": [
+    {
+      "name": "Hamilton, Christopher",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0007-5367-8615"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "McKay, Brendan D.",
+      "affiliation": "Australian National University",
+      "type": "Other"
+    }
+  ],
+  "license": "other-open",
+  "notes": "Mixed-license archive: C++ search engines and Python/C++ verifiers under MIT (LICENSE); witness matrices, graph6 files, n = 134 catalog, and manuscript under CC-BY-4.0 (LICENSE-DATA, NOTICE). Prof. Brendan D. McKay (ANU) is gratefully acknowledged and credited as a contributor (non-author advisor) for December 18, 2026 search-strategy recommendations that guided this discovery.",
+  "keywords": [
+    "Ramsey numbers",
+    "R(6,8)",
+    "graph coloring",
+    "combinatorial search",
+    "SAT solving",
+    "nauty",
+    "computational verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-r68-n136-v1.0.0/experiments/ramsey-r68-n136",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24636965",
+      "relation": "continues",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/fritzcremer/ramsey-lower-bounds",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2610.12122",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

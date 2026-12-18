@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Two Explicit 136-Vertex (6,8)-Ramsey Graphs Proving R(6,8) >= 137 via Blue-Triangle Obstruction Surgery"
+message: "Mixed-license release: C++ search engines and Python/C++ verifiers are MIT; witness graphs, data archives, and manuscript are CC-BY-4.0. Prof. Brendan D. McKay (ANU) is gratefully acknowledged for search-strategy advice."
+type: software
+version: "1.0.0"
+date-released: "2026-12-18"
+doi: "10.5281/zenodo.25392679"
+authors:
+  - family-names: Hamilton
+    given-names: Christopher
+    orcid: "https://orcid.org/0009-0007-5367-8615"
+    email: christopherhamiltonresearch@gmail.com
+    affiliation: Independent Researcher
+repository-code: "https://github.com/hamiltoneyeinc/verified-research"
+url: "https://hamiltoneyeinc.github.io/"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Ramsey numbers
+  - R(6,8)
+  - graph coloring
+  - combinatorial search
+  - SAT solving
+  - nauty
+  - computational verification
