@@ -212,7 +212,7 @@ Every artifact in `artifacts/<board>/<instance>.json` can also be re-checked ind
 
 ## Methodology Disclosure
 
-All solvers, circuit compilations, algebraic code constructions, and optimization passes were produced inside a verifier-gated multi-model research workflow (Triharness) orchestrated by Gemini 4 Neon with parallel Codex solver lanes and Claude Fable 5.2 mathematical review seats. Every record is constructive and accepted strictly upon exact deterministic verification by QArena's official verifier and server replay.
+The solvers, circuit compilations, algebraic code constructions, and optimization passes behind these records were developed with AI tools (AI-assisted solver exploration and code generation under the author's direction). AI tools also assisted with preparing this summary. Every record is constructive and was accepted only after exact deterministic verification by QArena's official verifier and server replay. The author takes full responsibility for all claims.
 
 ## Licenses & Contact
 

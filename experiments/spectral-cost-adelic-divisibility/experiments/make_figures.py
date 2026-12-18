@@ -30,7 +30,7 @@ FIG_DIR.mkdir(parents=True, exist_ok=True)
 
 WIDTH = 6.50  # exact manuscript text width (US Letter 8.5 in - 2 * 1.0 in margins)
 
-# Clean Rule 18 academic styling (pure sans-serif + Okabe-Ito colorblind-safe palette)
+# Clean academic styling (pure sans-serif + Okabe-Ito colorblind-safe palette)
 plt.rcParams.update({
     "font.family": "sans-serif",
     "font.sans-serif": ["Liberation Sans", "DejaVu Sans"],

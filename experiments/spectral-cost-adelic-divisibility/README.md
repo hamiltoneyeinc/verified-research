@@ -119,4 +119,4 @@ python3 verifiers/oracle_b_verify.py
 }
 ```
 
-*Disclosure: This preprint has not undergone formal academic peer review. Frontier AI models assisted proof exploration, coding, drafting, and internal multi-model review; independent deterministic checkers (Lean 4 `leanchecker`, FormalGen, FLINT/Arb, PARI/GP, mpmath, and Z3) decided formal and computational verification outcomes, and the author takes sole responsibility for all claims and any remaining errors.*
+*Disclosure: This preprint has not undergone formal academic peer review. AI tools assisted with proof exploration, software implementation, verification scripting, and manuscript preparation. Independent deterministic checkers (Lean 4 `leanchecker`, FormalGen, FLINT/Arb, PARI/GP, mpmath, and Z3) decided formal and computational verification outcomes, and the author takes sole responsibility for all claims and any remaining errors.*

@@ -166,4 +166,4 @@ Verifier-gated quantum computing, fault-tolerant circuit synthesis, quantum erro
 
 - **Record Data License:** All submitted JSON artifacts and this summary ledger (`records.json`, `records.csv`) are released under **CC-BY-4.0** (see [`LICENSE-DATA`](LICENSE-DATA)).
 - **Upstream Attribution:** Every derivative cites its `CC-BY-4.0` or `Apache-2.0` source via `X-QArena-Builds-On` and is itemized in [`NOTICE`](NOTICE).
-- **Independent Verification & Disclosure:** None of this work has undergone formal academic peer review. Frontier AI models assisted algorithm design, exploration, and drafting; QArena's independent deterministic server verifiers decided every acceptance and rank.
+- **Independent Verification & Disclosure:** None of this work has undergone formal academic peer review. AI tools assisted with algorithm design, solver exploration, and drafting. QArena's independent deterministic server verifiers decided every acceptance and rank, and the author takes full responsibility for all claims.
