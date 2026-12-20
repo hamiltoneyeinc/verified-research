@@ -1,0 +1,119 @@
+{
+  "title": "Machine-Checked Dual-Encoder Book-Ramsey Verification Manifest",
+  "author": "Christopher Hamilton",
+  "orcid": "0009-0007-5367-8615",
+  "date": "2026-12-19",
+  "wording_policy": "All UNSAT claims are machine-checked via CaDiCaL LRAT proofs verified by cake_lpr (s VERIFIED UNSAT) across two independent zero-shared-code CNF encoders.",
+  "book_ramsey_4_7": {
+    "result": "R(B_4, B_7) = 22",
+    "claim_status": "first_claim",
+    "prior_open_interval": [22, 23],
+    "lower_bound_witness": "Kneser graph K(7, 2) on 21 vertices (10-regular, max red codegree 3, max blue codegree 5)",
+    "upper_bound_N": 22,
+    "degree_range": [5, 13],
+    "max_red_degree_d0_range": [9, 13],
+    "total_non_isomorphic_H_cubes": 6247,
+    "independent_cube_counts_by_d0": {
+      "9": 1015,
+      "10": 2193,
+      "11": 2410,
+      "12": 626,
+      "13": 3
+    },
+    "cube_recount_tools": ["nauty-geng -D3", "bliss canonical labeling"],
+    "main_non_petersen_cubes": 6246,
+    "petersen_cube_graph6": "ICOf@pSb?",
+    "lemma_p1_cases": {
+      "total": 15,
+      "case_a_histograms": 11,
+      "case_b_induced_c6_matchings": 4,
+      "units_per_case_n22": 44,
+      "units_per_case_n21_control": 43,
+      "case_b_acyclic_prerequisite": "Each encoder independently refutes all 2,192 non-Petersen d0 = 10 cubes in its own journal without invoking Lemma P1."
+    },
+    "encoder_1": {
+      "name": "E0-lex-slim",
+      "symmetry_breaking": "Row-major lexicographic row sort on non-origin rows",
+      "petersen_relabeled_graph6": "IsG_ohEQO",
+      "main_cubes_verified_unsat": 6246,
+      "main_verified_leaves_cnf_sha256_matched": 6263,
+      "p1_cases_verified_unsat": 15,
+      "p1_splits": 0,
+      "p1_case_times_s": {
+        "A01": 10.59, "A02": 14.87, "A03": 13.77, "A04": 13.95, "A05": 12.62,
+        "A06": 13.44, "A07": 12.56, "A08": 13.71, "A09": 11.95, "A10": 12.50,
+        "A11": 13.17, "B01": 6.14, "B02": 4.99, "B03": 4.71, "B04": 6.60
+      },
+      "p1_sum_case_s": 165.57,
+      "positive_controls": {
+        "n21_max_degree_roots_sat": 18,
+        "n21_k72_case_b_sat": 4,
+        "wrong_origin_negative_unsat": true
+      }
+    },
+    "encoder_2": {
+      "name": "E0-revlex-tot",
+      "symmetry_breaking": "Reversed-column ascending row sort + unsimplified PySAT totalizer cardinalities (zero generator-lex, zero slim offsets)",
+      "petersen_relabeled_graph6": "IEY`cPC?w",
+      "main_cubes_verified_unsat": 6246,
+      "main_verified_leaves_cnf_sha256_matched": 6258,
+      "p1_cases_verified_unsat": 15,
+      "p1_splits": 0,
+      "p1_case_times_s": {
+        "A01": 14.89, "A02": 17.69, "A03": 16.01, "A04": 21.40, "A05": 20.23,
+        "A06": 17.47, "A07": 19.79, "A08": 18.72, "A09": 16.31, "A10": 18.40,
+        "A11": 20.25, "B1": 8.03, "B2": 8.68, "B3": 8.27, "B4": 8.60
+      },
+      "p1_sum_case_s": 234.74,
+      "positive_controls": {
+        "n21_max_degree_roots_sat": 18,
+        "n21_k72_case_b_sat": 4,
+        "wrong_origin_negative_unsat": true,
+        "small_n_exhaustive_colorings_checked": 336756
+      }
+    },
+    "zero_lex_e0_lite_spot_check": {
+      "cubes_selected": 659,
+      "cubes_verified_unsat": 654,
+      "percent_verified": 99.24,
+      "leaves_cnf_sha256_matched": 654,
+      "per_d0": {
+        "9": {"verified": 8, "selected": 10},
+        "10": {"verified": 7, "selected": 10},
+        "11": {"verified": 10, "selected": 10},
+        "12": {"verified": 626, "selected": 626},
+        "13": {"verified": 3, "selected": 3}
+      },
+      "unclosed_dense_zero_lex_cubes": [
+        "d9:H?b@b_e",
+        "d9:H?`adQa",
+        "d10:I?B@cXgo_",
+        "d10:I?`@dPSo_",
+        "d10:I?bB@_wT?"
+      ],
+      "note": "All 5 unclosed zero-lex spot-check cubes are independently machine-checked UNSAT by both production encoders."
+    },
+    "total_cnf_sha256_recomputations_matched": 13205
+  },
+  "book_ramsey_2_14": {
+    "result": "R(B_2, B_14) = 31",
+    "claim_status": "independent_cake_lpr_confirmation",
+    "prior_work_credit": "Prior Lean 4 proof merged in leaps-in-bounds PR #603 (Laserbear, 2026-12-19T18:33:59Z).",
+    "prior_open_interval": [31, 33],
+    "lower_bound_witness": "Complete bipartite red graph K_{15,15} on 30 vertices (red codegree 0, blue codegree 13)",
+    "d0_range": [11, 16],
+    "cubes_n32": 37,
+    "cubes_n31": 37,
+    "production_control_b213_n29_cubes": 36,
+    "encoder_1_times_s": {
+      "b213_n29_control": 109.16,
+      "b214_n32": 24.81,
+      "b214_n31": 40.82
+    },
+    "encoder_2_core_h": {
+      "b214_n32": 0.0465,
+      "b214_n31": 1.5019
+    },
+    "cnf_provenance_leaves_matched": 110
+  }
+}
