@@ -1,0 +1,9 @@
+name = "SATReductions"
+defaultTargets = ["SATReductions"]
+
+[[require]]
+name = "mathlib"
+path = "/opt/research-tools/cache/mathlib-v4.33.1/mathlib"
+
+[[lean_lib]]
+name = "SATReductions"

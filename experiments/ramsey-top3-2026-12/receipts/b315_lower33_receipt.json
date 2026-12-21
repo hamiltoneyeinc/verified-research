@@ -1,0 +1,22 @@
+{
+  "target": "R(B_3, B_15) >= 34",
+  "source_file": "/root/.trio/projects/ramsey-top3-run-20261220/controls/book-ramsey-3-15-lower-34.yml",
+  "source_sha256": "da02a38473c8e269b05729e0d26dcbb4691f0116e1132c4191bc9daeaf4ebb04",
+  "graph6": "`lSiQafDsMPEIRTBAS\\OppCgbDY@eaP?iDR`gco?`uQBD@uWFGPAWUCqoOwWiXU_i_@iuK?eYBCG`ZgIH_xOQKJ`D",
+  "graph6_sha256": "99a15b8a78be88a8ea117234bb3f344cd0d82d4e525c44d7b04cab193e35e9b3",
+  "n_vertices": 33,
+  "n_edges": 194,
+  "degree_histogram": {
+    "11": 8,
+    "12": 25
+  },
+  "max_red_common_neighbors": 2,
+  "max_blue_common_neighbors": 14,
+  "b3_free": true,
+  "b15_free": true,
+  "verifiers": [
+    "python3_independent",
+    "gcc_c99_bitmask_independent"
+  ],
+  "status": "VERIFIED_PASS"
+}

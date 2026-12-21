@@ -1,0 +1,124 @@
+{
+  "theorem": "R(3, 20) >= 113",
+  "gate_status": "PASS",
+  "checked_est": "2026-12-20T07:47:00-05:00",
+  "pairwise_nonisomorphic": true,
+  "elementary_distinction_986_pair": {
+    "0_2_deg_hist": {
+      "17": 45,
+      "18": 66,
+      "19": 1
+    },
+    "0_5_deg_hist": {
+      "17": 44,
+      "18": 68
+    },
+    "0_2_c4_pairs": 26532,
+    "0_5_c4_pairs": 26658,
+    "0_2_aut": [
+      "112 orbits; grpsize=1; 0 gens; 1 node; maxlev=1"
+    ],
+    "0_5_aut": [
+      "94 orbits; grpsize=3; 1 gen; 3 nodes; maxlev=2"
+    ]
+  },
+  "total_single_edge_mutants_checked": 18648,
+  "priority_verdict": "NOVEL_RECORD: R(3, 20) >= 113 (three pairwise non-isomorphic 112-vertex witnesses) strictly beats both the published DS1 Rev #18 explicit lower bound (111, +2) and the BEFS formula bound (112, +1).",
+  "witnesses": [
+    {
+      "tag": "0_2",
+      "n": 112,
+      "edges": 986,
+      "k3_count": 0,
+      "alpha_exact_cpp20_tomita": 19,
+      "alpha_exact_c99_bk_pivot": 19,
+      "is19_py_verified": true,
+      "g6_sha256": "f6c0c502f0088113e79bf41ffda206f2a81b8b4399f307f05a5e7165a967bea4",
+      "txt_sha256": "947b0065e04b19b54057df1508168a4f747d6bd21eb1fdb0e51b039e3c4bbef2",
+      "g6_txt_exact_match": true,
+      "canon_g6_sha256": "2dd44893dd64cf28ade1a6437ca8373a9d939bcab209ed5f53d13758e332ece7",
+      "dreadnaut_aut": [
+        "112 orbits; grpsize=1; 0 gens; 1 node; maxlev=1"
+      ],
+      "deg_hist": {
+        "17": 45,
+        "18": 66,
+        "19": 1
+      },
+      "c4_unordered_pairs_sum": 26532,
+      "mutant_sweep": {
+        "total_pairs": 6216,
+        "add_creates_k3": 5119,
+        "add_still_k3free": 111,
+        "del_creates_is20": 950,
+        "del_still_is19": 36,
+        "wall_s": 2.3594
+      },
+      "tamper_k3_caught": true,
+      "tamper_is20_caught": true
+    },
+    {
+      "tag": "0_5",
+      "n": 112,
+      "edges": 986,
+      "k3_count": 0,
+      "alpha_exact_cpp20_tomita": 19,
+      "alpha_exact_c99_bk_pivot": 19,
+      "is19_py_verified": true,
+      "g6_sha256": "f815bc2de2290c96b31dc73078b26c7c425eaf22da612d4b21168768fa7800f9",
+      "txt_sha256": "fc45892404b6b8097f8e92d6df7c5b4c54a9a0233b99c8db6d3a3da9557d4b32",
+      "g6_txt_exact_match": true,
+      "canon_g6_sha256": "9964dcbd69bb74e5c43099c98294c2a405b3918c66189a934c8212a551f80049",
+      "dreadnaut_aut": [
+        "94 orbits; grpsize=3; 1 gen; 3 nodes; maxlev=2"
+      ],
+      "deg_hist": {
+        "17": 44,
+        "18": 68
+      },
+      "c4_unordered_pairs_sum": 26658,
+      "mutant_sweep": {
+        "total_pairs": 6216,
+        "add_creates_k3": 5122,
+        "add_still_k3free": 108,
+        "del_creates_is20": 945,
+        "del_still_is19": 41,
+        "wall_s": 2.666
+      },
+      "tamper_k3_caught": true,
+      "tamper_is20_caught": true
+    },
+    {
+      "tag": "0_48",
+      "n": 112,
+      "edges": 988,
+      "k3_count": 0,
+      "alpha_exact_cpp20_tomita": 19,
+      "alpha_exact_c99_bk_pivot": 19,
+      "is19_py_verified": true,
+      "g6_sha256": "71a203c7119e07300223a658502dd5fb885621cca919556d30d195efa08c20e9",
+      "txt_sha256": "14741ab29a6a834a9dcb99044e665440a9437687f2cced2107c14a83845bf432",
+      "g6_txt_exact_match": true,
+      "canon_g6_sha256": "04e6e611ed9f19792a93410e58a8365239712b1b3f231e3b91fff9a8c7236a6f",
+      "dreadnaut_aut": [
+        "76 orbits; grpsize=9; 2 gens; 6 nodes; maxlev=3"
+      ],
+      "deg_hist": {
+        "17": 42,
+        "18": 68,
+        "19": 2
+      },
+      "c4_unordered_pairs_sum": 27092,
+      "mutant_sweep": {
+        "total_pairs": 6216,
+        "add_creates_k3": 5121,
+        "add_still_k3free": 107,
+        "del_creates_is20": 946,
+        "del_still_is19": 42,
+        "wall_s": 2.3114
+      },
+      "tamper_k3_caught": true,
+      "tamper_is20_caught": true
+    }
+  ]
+}

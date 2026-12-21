@@ -1,0 +1,55 @@
+{
+  "ts_est": "2026-12-20T19:06:35-05:00",
+  "project_dir": "/root/.trio/projects/ramsey-top3-run-20261220/lean_sat_reductions",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "top_theorems": [
+    "SATReductions.sat_reductions_bundle",
+    "SATReductions.b315_breakthroughs_bundle",
+    "SATReductions.b315_two_zero_p2_bundle",
+    "SATReductions.b315_two_zero_p2_refine_bundle",
+    "SATReductions.b315_global_6p2_bundle",
+    "SATReductions.b315_d12_6P2_global_kill"
+  ],
+  "checker_modules": [
+    "SATReductions.BookCycles",
+    "SATReductions.BreakthroughsBridge",
+    "SATReductions.TwoZeroP2",
+    "SATReductions.TwoZeroP2Refine",
+    "SATReductions.Global6P2Kill",
+    "SATReductions"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verify_lean_passed": true,
+  "failed_checks": [],
+  "bridge_reduces_to_22_to_global_kill_verified": true,
+  "banned_stem_and_sorry_hits": 0,
+  "independent_audits": {
+    "BreakthroughsBridge": "APPROVED (claude-opus-5-5 xhigh, audits/opus_audit_bt_bridge.md)",
+    "TwoZeroP2": "APPROVED (claude-opus-5-5 xhigh, audits/opus_audit_two_zero_p2.md)",
+    "TwoZeroP2Refine": "APPROVED (claude-opus-5-5 xhigh, audits/opus_audit_two_zero_refine.md)",
+    "Global6P2Kill": "APPROVED (claude-opus-5-5 xhigh, audits/opus_audit_global_6p2_kill.md)"
+  },
+  "file_sha256": {
+    "SATReductions/BookCycles.lean": "d14d1f98a8a5953fe441cd361b2f8a84458907ca6eec54f78b77316da33a090f",
+    "SATReductions/BreakthroughsBridge.lean": "5c23875f68083541990816283c33cd7ca1ddde3b19faba1ad39dd072faab5da5",
+    "SATReductions/Clique.lean": "3d57432a9207214574da06eb8afb14b7bb838632662e8e522022c1231ebffd41",
+    "SATReductions/Core.lean": "b791f495a79c31f326254099f4dbd4f4c58fc1148b5ca8e28783f7dbea321f9d",
+    "SATReductions/Global6P2Kill.lean": "2b703b2ff21926159e9e8d77cf1008f5cc1eff80e22668a68863696d5040507a",
+    "SATReductions/Moments.lean": "6455682178c689ec9665d8f29adf9535764fcd17a65bc43fdb9af07481ea76f7",
+    "SATReductions/Nine.lean": "0afca1b13a56daa428d21777fd184e521c65e01d200868c5a7dbcd27ecf28e6e",
+    "SATReductions/Perimeter.lean": "c383a9985faede2cb364070e3a95600f6779c189960babd628393f750a759a31",
+    "SATReductions/Slack.lean": "62c572de44df2496b2f04729118aa21ab894797c44b463f8eaae7b544d617a89",
+    "SATReductions/Ten.lean": "d7db4a1cda157c770d92ede80bb50ab15a4ea170378cab98016c0b02ff0bdbe8",
+    "SATReductions/Triangles.lean": "7b813909360b3efd7edc2c9224e0a123660e85b2c5d67133a66d75c508741a4d",
+    "SATReductions/TwoZeroP2.lean": "7e97987bcc2ea87a72a05baab702adbd6870e3c6a96dc117ab4bec199b1760cf",
+    "SATReductions/TwoZeroP2Refine.lean": "3778a21ff0d0e531151a6dc8cc490e13a67352da1945a8e59f182357c76ac9f3",
+    "SATReductions/Upper.lean": "82f517a5c058170da84e6635ba0e0df95fe408ed4e01bd04a30aa0cbd8d0d545",
+    "SATReductions.lean": "feb708dad4ce2f9b74860268c7b6224c99569de87d0975d86b3a0345e816afc4",
+    "lakefile.toml": "fbf7453bab3c255e6f4de2b06c740f768e33fa3b22e7d21fea18be16103f57fa",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  }
+}

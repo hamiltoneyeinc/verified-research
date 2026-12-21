@@ -1,0 +1,38 @@
+{
+  "target": "#1 R(B_6, B_12) <= 37",
+  "status": "APPROVED_AND_LOCKED",
+  "verified_est": "2026-12-20T07:58:00-05:00",
+  "author_model": "gpt-6.3-astra (xhigh)",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "theorem": "BookRamsey612.ramsey_book_6_12_le_37",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verify_lean_o1_o5_passed": true,
+  "forbidden_grep_hits": 0,
+  "project_dir": "/root/.trio/projects/ramsey-top3-run-20261220/lean_b612",
+  "file_sha256": {
+    "BookRamsey612.lean": "0aea631cbb45931f4c455eaa938f17149e356420ae803efd9b5c558ac0129f64",
+    "DegreeBounds.lean": "b6b3b89c41d2eb08448a2aa366283b0df8d48679b79e6f2b922896fd858d0ca0",
+    "Five.lean": "2db97bfc451e7b9cb8391685b43cc0a140967a39fda7e00da05e6ee4a27afa97",
+    "HardCoreSpike.lean": "aaae138ab785230985d0ec77655c17b3fdc97a6451c0e10cc369f95b4fed42b3",
+    "IdentitiesCore.lean": "9cae19f06740d77bd2d0ac7cb34b033a68ac499dabcd5792527857d834e8ea14",
+    "Parity.lean": "90bcf50474e5703bc0c4a96940d9e6d69375517fdac7df896126dc5aa62425f5",
+    "RegularBridge.lean": "333c5f0e5249f6ccebba32f7984d33a4d39909e157e27c02052592cc837a83ce",
+    "Singleton.lean": "cd10d5af14dd9281187694af5d4de3bb0ef4d78dbfc9cd2cb9f6836111f32b92",
+    "Terminals.lean": "6c6bbafcd7fa2c46918263d2a7a20e1c4a7f98f61d11662f91bb016dd4a7ea26",
+    "Triple.lean": "251b5b3baddf630975ba410b0eb01c08892213ca95f38fc1625a3062bfb4ac06",
+    "TwoClass.lean": "09b8a9b47a0e4d702dd7305823e5bc4be990e68df43572790a6aeeadbbb041cc",
+    "lake-manifest.json": "c0166ffc137df1b4345d80971efeaeed5fabc89ef2523471ea66c1aa4bbb9b4f",
+    "lakefile.toml": "23e02e5c90644fa814e79f31a630fa5217965da9d4da996539fafd118e6c41d7",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "independent_audit": {
+    "auditor": "claude-opus-5-5 (xhigh, tool-free)",
+    "verdict": "APPROVED",
+    "audit_file": "/root/.trio/projects/ramsey-top3-run-20261220/audits/opus_audit_b612.md",
+    "name_shadowing_check": "PASS (only harmless local notation V => Fin 37 in proof files; pp.notation false + pp.fullNames true confirms core/Mathlib constants)"
+  }
+}

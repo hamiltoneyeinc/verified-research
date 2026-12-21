@@ -1,0 +1,39 @@
+name = "BookRamseySmoke"
+defaultTargets = ["BookRamsey612"]
+
+[[require]]
+name = "mathlib"
+path = "/opt/research-tools/cache/mathlib-v4.33.1/mathlib"
+
+[[lean_lib]]
+name = "BookRamsey612"
+
+[[lean_lib]]
+name = "HardCoreSpike"
+
+[[lean_lib]]
+name = "IdentitiesCore"
+
+[[lean_lib]]
+name = "Parity"
+
+[[lean_lib]]
+name = "DegreeBounds"
+
+[[lean_lib]]
+name = "RegularBridge"
+
+[[lean_lib]]
+name = "TwoClass"
+
+[[lean_lib]]
+name = "Triple"
+
+[[lean_lib]]
+name = "Five"
+
+[[lean_lib]]
+name = "Singleton"
+
+[[lean_lib]]
+name = "Terminals"
