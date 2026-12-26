@@ -27,10 +27,10 @@
   urlcolor=linkblue,
   pdftitle={Two Explicit 136-Vertex (6,8)-Ramsey Graphs Proving R(6,8) >= 137 via Blue-Triangle Obstruction Surgery},
   pdfauthor={Christopher Hamilton},
-  pdfsubject={Version 1.0.0, DOI 10.5281/zenodo.25392679; R(6,8) >= 137},
+  pdfsubject={Version 1.1.0, DOI 10.5281/zenodo.25657406 (Concept DOI 10.5281/zenodo.25392678); R(6,8) >= 137},
   pdfkeywords={Ramsey numbers, R(6,8), graph coloring, SAT solving, nauty, computational verification}
 }
-\ifdefined\pdftrailerid\pdftrailerid{ramsey-r68-n136-v1.0.0}\fi
+\ifdefined\pdftrailerid\pdftrailerid{ramsey-r68-n136-v1.1.0}\fi
 
 \newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
 \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
@@ -45,7 +45,7 @@
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small Explicit 136-Vertex $(6,8)$-Ramsey Graphs}
-\fancyhead[R]{\small Hamilton (2026), v1.0.0}
+\fancyhead[R]{\small Hamilton (2026), v1.1.0}
 \fancyfoot[C]{\small\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
 
@@ -64,14 +64,14 @@
 \small ORCID: \href{https://orcid.org/0009-0007-5367-8615}{0009-0007-5367-8615}\\
 \small \href{mailto:christopherhamiltonresearch@gmail.com}{christopherhamiltonresearch@gmail.com}}
 
-\date{December 18, 2026 (v1.0.0)\\[3pt]
-\small DOI: \href{https://doi.org/10.5281/zenodo.25392679}{10.5281/zenodo.25392679} \quad|\quad Repository: \url{https://github.com/hamiltoneyeinc/verified-research}}
+\date{December 18, 2026 (v1.1.0, revised December 26, 2026)\\[3pt]
+\small DOI (v1.1.0): \href{https://doi.org/10.5281/zenodo.25657406}{10.5281/zenodo.25657406} (Concept: \href{https://doi.org/10.5281/zenodo.25392678}{10.5281/zenodo.25392678}) \quad|\quad Repository: \url{https://github.com/hamiltoneyeinc/verified-research}}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We construct and independently verify two non-isomorphic red/blue edge colorings of $K_{136}$ containing no red $K_6$ and no blue $K_8$, establishing the improved classical Ramsey lower bound $R(6,8) \ge 137$. This improves by two vertices upon Fritz Cremer's 134-vertex coloring ($R(6,8) \ge 135$) and by one vertex upon W.~Mitchell's independently submitted 135-vertex coloring ($R(6,8) \ge 136$). All searches were performed clean-room starting from Cremer's public 134-vertex coloring without downloading or inspecting Mitchell's 135-vertex witness.
+We construct and independently verify two non-isomorphic red/blue edge colorings of $K_{136}$ containing no red $K_6$ and no blue $K_8$, establishing the classical Ramsey lower bound $R(6,8) \ge 137$ at release (December~18, 2026; subsequently superseded one day later by our 137-vertex witness proving $R(6,8) \ge 138$, DOI~\texttt{10.5281/zenodo.25435254}, Concept DOI~\texttt{10.5281/zenodo.25435253}). This improved by two vertices upon Fritz Cremer's 134-vertex coloring ($R(6,8) \ge 135$) and by one vertex upon the 135-vertex colorings establishing $R(6,8) \ge 136$ posted by \texttt{sharpbound} (\texttt{beatarxiv} \#119, December~17, 2026) and independently by W.~Mitchell (\texttt{6-8-135-1}, December~18, 2026). All searches were performed clean-room starting from Cremer's public 134-vertex coloring without downloading or inspecting either prior 135-vertex witness.
 
 The discovery pipeline directly reflects search-strategy advice generously provided by Prof.\ Brendan D.\ McKay (Australian National University), whom we gratefully acknowledge for partial credit on this result. Following his recommendations, we omitted formal unsatisfiability proof logging during exploration, enumerated $34{,}270$ pairwise non-isomorphic 134-vertex $(6,8)$-Ramsey graphs via iterated $134 \to 133 \to 134$ all-SAT search with \texttt{nauty} canonical deduplication, and reduced one-vertex extension clause loads by $27.5\%$ (from $312{,}826$ to $226{,}678$). Moving beyond fixed-core extensions to full-graph breakout tabu with locked barrier-dissolving local surgery yielded a clean-room 135-vertex witness ($3{,}970$ red edges, modifying $1$ edge of the 101-vertex Paley core). Direct extension to $n = 136$ stalled at $17$--$18$ conflicts due to an exact $R(3,6) = 18$ obstruction across $256$ overlapping 18-vertex tail subsets. Targeted blue-triangle obstruction surgery dissolved all $1{,}170$ shared core blue $K_5$ completions on $(110,115,126)$ and maintained the blue triangle permanently under $R_6$-weighted locked surgery, reaching zero conflicts in two distinct basins: $\Gpri$ ($3{,}999$ red edges, $59{,}277$ red $K_5$, $322{,}251$ blue $K_7$) and $\Galt$ ($4{,}006$ red edges, $59{,}352$ red $K_5$, $314{,}543$ blue $K_7$), differing on $265$ edges. Both witnesses (in adjacency-matrix and \texttt{graph6} formats) pass four independent verifiers, Goodman's triangle identity, and twenty-two negative-control mutant rejections.
 \end{abstract}
@@ -81,9 +81,9 @@ The discovery pipeline directly reflects search-strategy advice generously provi
 
 The classical two-color Ramsey number $R(s,t)$ is the least positive integer $n$ such that every red/blue coloring of the edges of the complete graph $K_n$ contains either a red $K_s$ or a blue $K_t$. A graph $G$ on $n$ vertices (identifying red edges with $E(G)$ and blue edges with $E(\overline{G})$) is called an \emph{$(s,t)$-Ramsey graph} if its clique number satisfies $\omega(G) < s$ and its independence number satisfies $\alpha(G) < t$; the existence of such a graph proves $R(s,t) \ge n + 1$ \citep{greenwood1955}.
 
-Revision~18 of the dynamic survey by \citet{radziszowski2026} recorded $134 \le R(6,8) \le 423$, with the lower bound $134$ established by \citet{exoo2015}. \citet{cremer2026} raised the lower bound to $R(6,8) \ge 135$ via an explicit 134-vertex coloring $\Gc$ \citep{cremer2026repo} constructed from a 101-vertex Paley core plus 33 tail vertices. In earlier work \citep{hamilton2026n134}, we proved via SAT refutation (\texttt{CaDiCaL} 3.1.0 + \texttt{cake\_lpr}) and Lean~4 that $\Gc$ admits no one-vertex extension when all existing edges are held fixed. On December~18, 2026 (03:22~UTC), \citet{mitchell2026} independently submitted a 135-vertex $(6,8)$-Ramsey graph (\texttt{6-8-135-1}, $3{,}959$ red edges) proving $R(6,8) \ge 136$.
+Revision~18 of the dynamic survey by \citet{radziszowski2026} recorded $134 \le R(6,8) \le 423$, with the lower bound $134$ established by \citet{exoo2015}. \citet{cremer2026} raised the lower bound to $R(6,8) \ge 135$ via an explicit 134-vertex coloring $\Gc$ \citep{cremer2026repo} constructed from a 101-vertex Paley core plus 33 tail vertices. In earlier work \citep{hamilton2026n134}, we proved via SAT refutation (\texttt{CaDiCaL} 3.1.0 + \texttt{cake\_lpr}) and Lean~4 that $\Gc$ admits no one-vertex extension when all existing edges are held fixed. On December~17, 2026 (15:39:37~UTC), \citet{sharpbound2026} posted a 135-vertex witness establishing $R(6,8) \ge 136$, and on December~18, 2026 (03:22:02~UTC), \citet{mitchell2026} independently submitted a 135-vertex $(6,8)$-Ramsey graph (\texttt{6-8-135-1}, $3{,}959$ red edges) proving $R(6,8) \ge 136$.
 
-This paper advances the lower bound one step further with two explicit, non-isomorphic, independently verified 136-vertex colorings.
+This paper advanced the lower bound to $R(6,8) \ge 137$ on December~18, 2026 with two explicit, non-isomorphic, independently verified 136-vertex colorings (Table~\ref{tab:progression}); our subsequent December~19--20, 2026 preprint \citep{hamilton2026day1} further raised the bound to $R(6,8) \ge 138$ via an explicit 137-vertex coloring. Revision~\texttt{v1.1.0} (December~26, 2026) adds explicit credit to \citet{sharpbound2026} ahead of \citet{mitchell2026}, records the supersession to $R(6,8) \ge 138$, and updates Figure~2(a), while leaving every witness file, verifier, and source engine byte-identical to \texttt{v1.0.0}.
 
 \begin{theorem}
 \label{thm:main}
@@ -102,10 +102,12 @@ Witness / Source & $n$ & Bound & Red edges & Red deg & Core flips & Red $K_5$ & 
 \citet{exoo2015} & 133 & $\ge 134$ & --- & --- & --- & --- & --- \\
 Cremer $\Gc$ \citep{cremer2026} & 134 & $\ge 135$ & $3{,}913$ & 36--65 & 0 & $57{,}919$ & $254{,}907$ \\
 Min-clause $n=134$ (this work) & 134 & $\ge 135$ & $3{,}991$ & 48--65 & 0 & $59{,}681$ & $166{,}997$ \\
+\citet{sharpbound2026} (\texttt{beatarxiv} \#119) & 135 & $\ge 136$ & --- & --- & --- & --- & --- \\
 \citet{mitchell2026} \texttt{6-8-135-1} & 135 & $\ge 136$ & $3{,}959$ & 37--66 & --- & $60{,}213$ & $296{,}145$ \\
 Clean-room $\Gmid$ (this work) & 135 & $\ge 136$ & $3{,}970$ & 39--65 & 1 & $60{,}369$ & $275{,}130$ \\
 \textbf{Primary $\Gpri$ (this work)} & \textbf{136} & \textbf{$\ge 137$} & \textbf{$3{,}999$} & \textbf{33--66} & \textbf{25} & \textbf{$59{,}277$} & \textbf{$322{,}251$} \\
 \textbf{Alternate $\Galt$ (this work)} & \textbf{136} & \textbf{$\ge 137$} & \textbf{$4{,}006$} & \textbf{32--66} & \textbf{27} & \textbf{$59{,}352$} & \textbf{$314{,}543$} \\
+\citet{hamilton2026day1} (subsequent) & 137 & $\ge 138$ & $4{,}080$ & 36--68 & 27 & $62{,}055$ & $305{,}240$ \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -158,7 +160,7 @@ Applied to the triple $(110,115,126)$ from an $E = 16$ state (where $(110,115,12
 \section{Structural Invariants of the Two 136-Vertex Witnesses}
 \label{sec:invariants}
 
-Both $\Gpri$ and $\Galt$ depart significantly from the rigid Paley(101) core of $\Gc$. In $\Gpri$, $917$ of $8{,}911$ edges ($10.29\%$) differ from $\Gc$ on $\{0,\dots,133\}$, touching all $134$ vertices and flipping $25$ of $5{,}050$ edges inside the core $\{0,\dots,100\}$; relative to $\Gmid$, $908$ of $9{,}045$ edges ($10.04\%$) differ ($26$ inside the core). Once the $R(3,6) = 18$ barrier collapsed, the 35-vertex tail $\{101,\dots,135\}$ relaxed to contain $495$ blue triangles in $\Gpri$ and $511$ blue triangles in $\Galt$, with the surgical triple $(110,115,126)$ remaining all blue in both colorings.
+Both $\Gpri$ and $\Galt$ depart significantly from the rigid Paley(101) core of $\Gc$ (Figure~\ref{fig:structure}). In $\Gpri$, $917$ of $8{,}911$ edges ($10.29\%$) differ from $\Gc$ on $\{0,\dots,133\}$, touching all $134$ vertices and flipping $25$ of $5{,}050$ edges inside the core $\{0,\dots,100\}$; relative to $\Gmid$, $908$ of $9{,}045$ edges ($10.04\%$) differ ($26$ inside the core). Once the $R(3,6) = 18$ barrier collapsed, the 35-vertex tail $\{101,\dots,135\}$ relaxed to contain $495$ blue triangles in $\Gpri$ and $511$ blue triangles in $\Galt$, with the surgical triple $(110,115,126)$ remaining all blue in both colorings.
 
 \begin{figure}[!t]
 \centering
@@ -201,7 +203,7 @@ Because $\Gpri$ has $3{,}999$ red edges ($43.56\%$, red degrees $33$--$66$) whil
 \begin{figure}[!t]
 \centering
 \includegraphics[width=\textwidth]{figures/fig2_progression_and_differences.pdf}
-\caption{Lower-bound progression and witness diversity. (a)~Historical progression of $R(6,8)$ lower bounds alongside the number of edge modifications inside the 101-vertex Paley core relative to $\Gc$. (b)~Symmetric difference matrix between Primary $\Gpri$ and Alternate $\Galt$ showing $265$ differing edges ($10$ inside $\{0,\dots,100\}$ and $255$ in cross/tail positions).}
+\caption{Lower-bound progression and witness diversity. (a)~Chronological progression of $R(6,8)$ lower bounds (Exoo--Tatarevic 134, Cremer 135, \texttt{sharpbound} Dec~17 and Mitchell Dec~18 at 136, Hamilton $\Gpri/\Galt$ Dec~18 at 137, and subsequent Hamilton $G_{137}$ at 138 \citealp{hamilton2026day1}), with Paley(101) core-flip annotations specific to Hamilton's clean-room witnesses relative to $\Gc$. (b)~Symmetric difference matrix between Primary $\Gpri$ and Alternate $\Galt$ showing $265$ differing edges ($10$ inside $\{0,\dots,100\}$ and $255$ in cross/tail positions).}
 \label{fig:progression}
 \end{figure}
 

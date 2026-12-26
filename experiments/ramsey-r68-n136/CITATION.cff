@@ -2,9 +2,9 @@ cff-version: 1.2.0
 title: "Two Explicit 136-Vertex (6,8)-Ramsey Graphs Proving R(6,8) >= 137 via Blue-Triangle Obstruction Surgery"
 message: "Mixed-license release: C++ search engines and Python/C++ verifiers are MIT; witness graphs, data archives, and manuscript are CC-BY-4.0. Prof. Brendan D. McKay (ANU) is gratefully acknowledged for search-strategy advice."
 type: software
-version: "1.0.0"
-date-released: "2026-12-18"
-doi: "10.5281/zenodo.25392679"
+version: "1.1.0"
+date-released: "2026-12-26"
+doi: "10.5281/zenodo.25657406"
 authors:
   - family-names: Hamilton
     given-names: Christopher

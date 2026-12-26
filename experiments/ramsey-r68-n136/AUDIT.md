@@ -41,17 +41,18 @@ Every `n = 136` witness (in both raw adjacency-matrix and `graph6` formats) pass
 - **6 planted-clique mutants** (3 red $K_6$ in core/mixed/tail; 3 blue $K_8$ in core/mixed/tail) were rejected by `ramsey_v1.py`, `ramsey_v2.py`, and `indep_cpp_verifier` (`18/18 PASS`).
 - **4 adversarial controls** constructed during independent audit — including two minimal single-edge flips (`(0, 1) -> red` creating `118` red $K_6$s; `(0, 2) -> blue` creating `288` blue $K_8$s) and two planted cliques (`645` red $K_6$s; `8,704` blue $K_8$s) — were rejected with exact clique-count agreement across all four verifiers.
 - **Non-isomorphism:** Primary (`3,999` red edges, red degree `33..66`) and Alternate (`4,006` red edges, red degree `32..66`) differ on `265 / 9,180` edges (`2.89%`, `10` in the `0..100` core) and have distinct edge counts and distinct canonical `nauty-labelg` encodings.
-- **Clean-room provenance:** Constructed strictly from Cremer's public 134-vertex coloring (`917 / 8,911` edges modified on `{0..133}`, including `25 / 5,050` in the `0..100` core) without downloading or inspecting Mitchell's `6-8-135-1` graph. Because `6-8-135-1` was never downloaded, induced 135-vertex subgraphs of Primary and Alternate were not tested for isomorphism against it; this has no bearing on the validity of either 136-vertex witness proving $R(6, 8) \ge 137$.
+- **Clean-room provenance:** Constructed strictly from Cremer's public 134-vertex coloring (`917 / 8,911` edges modified on `{0..133}`, including `25 / 5,050` in the `0..100` core) without downloading or inspecting either prior 135-vertex witness (`sharpbound`, `beatarxiv` `#119`, December 17, 2026 15:39:37 UTC; or W. Mitchell's `6-8-135-1`, December 18, 2026 03:22:02 UTC). Because neither prior 135-vertex graph was downloaded, induced 135-vertex subgraphs of Primary and Alternate were not tested for isomorphism against them; this has no bearing on the validity of either 136-vertex witness proving $R(6, 8) \ge 137$ (subsequently superseded on December 19, 2026 by our 137-vertex witness proving $R(6, 8) \ge 138$, Zenodo `10.5281/zenodo.25435254` / `v1.1.0` `10.5281/zenodo.25657403`).
 
 ## 5. Reproducing Locally
 
 ```bash
 sha256sum -c --strict MANIFEST.sha256
-g++ -O3 -std=c++20 -Wall -Wextra -Werror verifiers/indep_cpp_verifier.cpp -o /tmp/indep_cpp_verifier
-/tmp/indep_cpp_verifier witnesses/witness_n136_primary.txt 136
-/tmp/indep_cpp_verifier witnesses/witness_n136_alt.txt 136
+mkdir -p build
+g++ -O3 -std=c++20 -Wall -Wextra -Werror verifiers/indep_cpp_verifier.cpp -o build/indep_cpp_verifier
+./build/indep_cpp_verifier witnesses/witness_n136_primary.txt 136
+./build/indep_cpp_verifier witnesses/witness_n136_alt.txt 136
 python3 ../ramsey-n134-ext-unsat/verifiers/ramsey_v1.py --verify witnesses/witness_n136_primary.txt --s 6 --t 8 --n 136 --exact-count
 python3 ../ramsey-n134-ext-unsat/verifiers/ramsey_v2.py --verify witnesses/witness_n136_primary.g6 --format g6 --s 6 --t 8 --n 136 --exact-count
 ```
 
-The standalone degeneracy-ordered Python verification suite (`verify_all.py`) is also archived in the Zenodo release [`10.5281/zenodo.25392679`](https://doi.org/10.5281/zenodo.25392679).
+The standalone degeneracy-ordered Python verification suite (`verify_all.py`) is also archived in the Zenodo `v1.1.0` release [`10.5281/zenodo.25657406`](https://doi.org/10.5281/zenodo.25657406) (Concept DOI: [`10.5281/zenodo.25392678`](https://doi.org/10.5281/zenodo.25392678); supersedes `v1.0.0` `10.5281/zenodo.25392679`).
